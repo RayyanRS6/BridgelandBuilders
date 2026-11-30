@@ -169,7 +169,7 @@ export const PAGE_SEO = {
     title: 'Privacy Policy | Bridgeland Builders',
     description:
       'How Bridgeland Builders collects, uses and protects personal information from our website, forms, booking calendar, price guide, chat and texts.',
-    updated: '2026-10-15',
+    updated: '2026-11-30',
   },
   '/terms-of-service': {
     title: 'Terms of Service | Bridgeland Builders',
@@ -218,7 +218,7 @@ export const organizationRef = { '@id': ORG_ID };
 
 /**
  * Reference that also carries the name. Kept for compatibility only: do not
- * use it for author/publisher — its '@type' would re-type the GeneralContractor
+ * use it for author/publisher — its '@type' would re-type the LocalBusiness
  * entity as a plain Organization. Use organizationRef instead.
  */
 export const organizationNamed = {
@@ -306,11 +306,19 @@ function sameAsLinks() {
  * The sitewide entity: who this business is, where it works, what it does.
  * Locality-only address (service-area business). Never add aggregateRating or
  * review here — self-serving review markup on our own entity is not allowed.
+ * The business node comes first: build-seo-files.mjs writes it as its own
+ * top-level JSON-LD block.
  */
 export function buildOrganizationGraph() {
   return [
     {
-      '@type': ['GeneralContractor', 'HomeAndConstructionBusiness', 'LocalBusiness'],
+      // One plain "LocalBusiness" type, with the more specific types as
+      // additionalType. Simple SEO checkers (a third-party SEO report,
+      // November 2026) look only for "@type":"LocalBusiness" in a block's top
+      // level, and reported the old type list inside @graph as missing local
+      // business schema.
+      '@type': 'LocalBusiness',
+      additionalType: ['https://schema.org/GeneralContractor', 'https://schema.org/HomeAndConstructionBusiness'],
       '@id': ORG_ID,
       name: BUSINESS.name,
       // No legalName until the registered name is confirmed (plan §3.5, O-5).

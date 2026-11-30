@@ -115,7 +115,7 @@ export function buildPostHead(post, body = post) {
       dateModified: modified,
       mainEntityOfPage: { '@id': `${url}#webpage` },
       // A named person only when they are on the About page (people.js);
-      // otherwise the business, as a reference so the GeneralContractor
+      // otherwise the business, as a reference so the LocalBusiness
       // entity is not re-typed as a plain Organization.
       author: author ? { '@id': author['@id'] } : organizationRef,
       publisher: organizationRef,

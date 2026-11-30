@@ -36,7 +36,7 @@ import {
   GBP,
   REVIEW_STATS,
 } from '../src/data/siteConfig.js';
-import { COST_HUB_PATH, NOINDEX_ROUTES, PAGE_SEO, buildOrganizationGraph, isoWinnipeg } from '../src/data/seo.js';
+import { COST_HUB_PATH, NOINDEX_ROUTES, PAGE_SEO, buildOrganizationGraph, isoWinnipeg, organizationRef } from '../src/data/seo.js';
 import { stripInline } from '../src/lib/inlineText.js';
 
 const PUBLIC = new URL('../public/', import.meta.url);
@@ -345,12 +345,23 @@ out('llms-full.txt', doc(
 /* --------------------------------------------- sitewide JSON-LD in index */
 const indexUrl = new URL('../index.html', import.meta.url);
 let html = readFileSync(indexUrl, 'utf8');
-const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': buildOrganizationGraph() });
+// The business node as its own top-level block, then the rest (WebSite) in a
+// @graph: simple checkers read only a block's top-level "@type", so a business
+// inside @graph looked like no local business schema at all. Same nodes and
+// @ids as one @graph would have.
+const [businessNode, ...otherNodes] = buildOrganizationGraph();
+if (!businessNode || businessNode['@id'] !== organizationRef['@id']) {
+  throw new Error('build-seo-files: buildOrganizationGraph() must return the business node first');
+}
+const jsonLdScripts = [
+  { '@context': 'https://schema.org', ...businessNode },
+  { '@context': 'https://schema.org', '@graph': otherNodes },
+].map((data) => `<script type="application/ld+json">${JSON.stringify(data)}</script>`);
 // A replacer function, not a string: in a replacement string "$$" means "$",
 // which turned priceRange "$$" into "$".
 html = html.replace(
   /<!-- seo:jsonld:start -->[\s\S]*?<!-- seo:jsonld:end -->/,
-  () => `<!-- seo:jsonld:start -->\n  <script type="application/ld+json">${jsonLd}</script>\n  <!-- seo:jsonld:end -->`
+  () => `<!-- seo:jsonld:start -->\n  ${jsonLdScripts.join('\n  ')}\n  <!-- seo:jsonld:end -->`
 );
 writeFileSync(indexUrl, html);
 

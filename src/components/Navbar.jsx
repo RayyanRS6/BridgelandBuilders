@@ -85,13 +85,18 @@ export default function Navbar() {
       <nav className="navbar" id="navbar">
         <Link to="/" className="brand-logo" onClick={closeNavigation}>
           {/* WebP at the display size (1x/2x) from scripts/build-images.mjs,
-              the PNG as the fallback. */}
+              also as the fallback src: every browser the site supports reads
+              WebP, and SEO checkers that read only src count a PNG as an old
+              format. The alt is for search engines and checkers; aria-hidden
+              keeps screen readers from reading the name twice (the link's
+              text below already says it). */}
           <picture>
             <source type="image/webp" srcSet="/logo-mark-48.webp 1x, /logo-mark-96.webp 2x" />
             <img
               className="logo-mark"
-              src="/logo-mark.png"
-              alt=""
+              src="/logo-mark-96.webp"
+              alt="Bridgeland Builders logo"
+              aria-hidden="true"
               width="96"
               height="96"
               decoding="async"
