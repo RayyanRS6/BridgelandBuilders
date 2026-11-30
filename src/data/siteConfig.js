@@ -119,8 +119,9 @@ export const BBB_ACCREDITATION_CHECKED = '2026-11-05';
 // here (EXTERNAL_REDIRECTS in src/data/redirects.js) for QR codes, texts and
 // email signatures. mapsUrl is linked directly from the Google rating badge
 // (TrustStrip.jsx) and the "Read our reviews on Google" link (Testimonial.jsx).
-// The listing's map embed lives in ContactPage.jsx (the only page that shows
-// it), so its long URL stays out of every page's entry chunk.
+// The listing's map embed lives in src/components/GoogleMap.jsx (shown on
+// /contact-us and the home page), so its long URL stays out of every page's
+// entry chunk.
 export const GBP = {
   mapsUrl: 'https://maps.google.com/?cid=6390477049138999065',
   placeId: 'ChIJx06HPnAAgmoRGW83mwSJr1g',

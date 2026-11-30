@@ -37,6 +37,12 @@ export default function BlogCard({ post, featured = false }) {
   const image = cardImage(post);
   const imageSrc = image.src;
   const isTitleCard = post.image ? Boolean(post.titleCard) : Boolean(!post.hero && post.heroSrc);
+  // The image link is aria-hidden (the title link below is the one screen
+  // readers and keyboards use), so this alt is for search engines, for SEO
+  // checkers that count an empty alt as missing, and for a failed image load.
+  // Title cards use the same words as the post page (cardAlt in
+  // scripts/build-blog-data.mjs).
+  const imageAlt = isTitleCard ? `Title card: ${post.title}` : post.title;
 
   return (
     <article
@@ -57,7 +63,7 @@ export default function BlogCard({ post, featured = false }) {
             srcSet={image.srcSet}
             sizes={featured ? FEATURED_SIZES : CARD_SIZES}
             src={imageSrc}
-            alt=""
+            alt={imageAlt}
             width="800"
             height="450"
             loading="lazy"

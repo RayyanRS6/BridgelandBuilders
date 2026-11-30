@@ -105,8 +105,15 @@
   text-align: center;
 }
 
+/* The same map inside the home page's dark "Where we work" box: a little
+   shorter than on /contact-us, so it does not outweigh the text above it. */
+.service-directory-overview .contact-map {
+  aspect-ratio: 2 / 1;
+}
+
 @media (max-width: 640px) {
-  .contact-map {
+  .contact-map,
+  .service-directory-overview .contact-map {
     aspect-ratio: 4 / 3;
   }
 }

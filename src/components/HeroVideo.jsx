@@ -328,13 +328,16 @@ export default function HeroVideo() {
 
   return (
     <>
-      {/* The same frame as the video under it, so no alt: the video carries the label. */}
+      {/* The same frame as the video under it. The video carries the label for
+          screen readers, so the poster is aria-hidden; its alt is for search
+          engines and SEO checkers, which count an empty alt as missing. */}
       <Picture
         avifSrcSet={POSTER.avifSrcSet}
         srcSet={POSTER.srcSet}
         sizes={POSTER_SIZES}
         src={POSTER.src}
-        alt=""
+        alt={VIDEO_LABEL}
+        aria-hidden="true"
         width={POSTER.width}
         height={POSTER.height}
         className="hero-video-poster"

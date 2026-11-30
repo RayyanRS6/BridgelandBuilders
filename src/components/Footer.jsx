@@ -131,11 +131,11 @@ export default function Footer() {
           <div className="footer-col-brand">
             <Link to="/" className="footer-logo" aria-label="Bridgeland Builders home">
               {/* WebP at the display size (1x/2x) from scripts/build-images.mjs,
-                  the PNG as the fallback. */}
+                  also as the fallback src (see Navbar.jsx). */}
               <picture>
                 <source type="image/webp" srcSet="/logo-on-dark-220.webp 1x, /logo-on-dark-440.webp 2x" />
                 <img
-                  src="/logo-on-dark.png"
+                  src="/logo-on-dark-440.webp"
                   alt="Bridgeland Builders — bridging dreams into reality"
                   width="460"
                   height="444"
