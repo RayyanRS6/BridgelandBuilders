@@ -73,7 +73,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Hudson's Bay closure questions",
+  "faqs": [
+    {
+      "q": "How much of Winnipeg's retail space did Hudson's Bay occupy?",
+      "a": "About 2% of the city's retail footprint, according to CBRE's Winnipeg managing director in the firm's 2026 outlook. The managing director also said landlords have managed similar losses before with Sears and Target. That is a small share citywide, but a very large space for each mall to fill."
+    },
+    {
+      "q": "What is happening to the empty Hudson's Bay stores at Polo Park and St. Vital Centre?",
+      "a": "They were still open questions in November 2026. In August 2026, Polo Park's general manager told CBC the former Hudson's Bay space was a greater challenge to fill and might be subdivided for multiple tenants. At St. Vital Centre, Leyad's president told RENX in February 2026 that backfilling the vacant store was part of the purchase's appeal."
+    },
+    {
+      "q": "How is big-box space like a former Hudson's Bay store redeveloped?",
+      "a": "Often by dividing it into smaller units. JLL's January 2026 outlook, as reported by Retail Insider, expected about 64% of vacant Hudson's Bay space across Canada to go to multi-tenant layouts, typically three to five units of 15,000 to 40,000 square feet. Successful repositioning usually involves selective demolition, demising, new storefronts, flooring and finishes, and exterior work."
+    },
+    {
+      "q": "Can former department store space in Winnipeg be used for something other than retail?",
+      "a": "Yes. Not all former department store space will return to retail; owners can look at fitness and entertainment, medical and service uses, grocery, and residential, either on surplus parking or through redevelopment. A change of use begins with a building permit application and ends with an occupancy permit, and it may require code upgrades."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

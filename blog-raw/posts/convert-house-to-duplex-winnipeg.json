@@ -43,7 +43,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Duplex and suite conversion questions",
+  "faqs": [
+    {
+      "q": "Can I have more than one secondary suite on a lot in Winnipeg?",
+      "a": "Not on a single-family property. The City's suites page allows only one attached or detached suite on a single-family property. Rules depend on your lot's zoning and neighbourhood, and some uses need a conditional use approval, so check the current Winnipeg Zoning By-law or ask the City before you design."
+    },
+    {
+      "q": "Do I need a permit to convert a house to a duplex or triplex in Winnipeg?",
+      "a": "Yes. Building permits apply to a duplex or triplex conversion as to a suite, but it is a different approval. The City's change-of-use building permit form covers two-family homes, triplexes and fourplexes, asks whether you need a development permit, and wants floor plans with fire and sound separation details. Ask the City which route fits your lot."
+    },
+    {
+      "q": "What should I check before turning a basement into a legal suite in Winnipeg?",
+      "a": "Check the ceiling height, including beams or ducts that lower it, and whether egress windows are large enough for bedrooms; new openings in a foundation wall call for engineered drawings. Look for moisture and foundation cracks, since active leaks or cracks go to a specialist first. Plan for a smoke-tight barrier, fire protection, exits and sound control."
+    },
+    {
+      "q": "How do I choose a builder for adding rental units in Winnipeg?",
+      "a": "Choose a builder who can give references for permitted suite work, which you can check in the City's permit search, and walk you through zoning and permit steps before pricing. Ask for a detailed written quote with allowances listed and realistic timelines, including permit review time, and look the company up through WCB's clearance search and the Companies Office."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

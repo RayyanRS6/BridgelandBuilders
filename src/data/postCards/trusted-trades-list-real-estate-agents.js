@@ -9,7 +9,7 @@ export default {
   "excerpt": "With more listings and pickier buyers, a reliable bench of trades, including professional painters, helps Winnipeg agents prepare homes for sale.",
   "category": "Hiring a Contractor",
   "date": "2026-11-12",
-  "readMinutes": 4,
+  "readMinutes": 5,
   "image": {
     "base": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate",
     "widths": [

@@ -222,16 +222,28 @@
         "bathroom remodel contractors",
         "small bathroom renovation",
         "master bathroom remodel",
-        "shower renovation contractor",
-        "accessible home renovation"
+        "shower renovation contractor"
       ],
       "ownerConfirms": [
         "condo bathroom renovation Winnipeg",
-        "accessible bathroom renovation Winnipeg",
-        "bathtub to shower conversion Winnipeg",
-        "accessible home renovation"
+        "bathtub to shower conversion Winnipeg"
       ],
-      "note": "bathroom renovation timeline Winnipeg goes in an FAQ; no cost H2 or cost FAQ on the service page"
+      "note": "bathroom renovation timeline Winnipeg goes in an FAQ; no cost H2 or cost FAQ on the service page. 2026-12-02: the owner confirmed grab bars, walk-in showers and ramps (2026-11-30), so accessible bathroom renovation Winnipeg is no longer owner-gated, and accessible home renovation moved to /services/accessibility-renovations"
+    },
+    "/services/accessibility-renovations": {
+      "status": "live",
+      "primary": ["accessibility renovations Winnipeg"],
+      "secondary": [
+        "accessible home renovation",
+        "aging in place renovations Winnipeg",
+        "grab bar installation Winnipeg",
+        "wheelchair ramp Winnipeg"
+      ],
+      "supporting": [
+        "walk-in shower conversion Winnipeg",
+        "home accessibility tax credit renovation"
+      ],
+      "note": "service page (launched 2026-12-02) for the work the owner confirmed on 2026-11-30: grab bars, walk-in showers and ramps only. Primary and the new secondary/supporting terms are plan additions (validate volume). accessible home renovation moved here from the bathroom page. Funding facts re-checked 2026-12-02; no ramp code numbers or ramp permit rule until a current City page confirms them"
     },
     "/services/bathroom-renovations/cost": {
       "status": "live",

@@ -68,7 +68,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Tenant turnover and retention questions",
+  "faqs": [
+    {
+      "q": "How do I calculate the cost of tenant turnover for a rental unit?",
+      "a": "Add four lines from your last turnover: vacancy (monthly rent divided by 30, times the days the unit sat empty); cleaning, paint and repairs; advertising, showings and screening time; and any free rent or discount you gave to fill the unit. Then compare the total with a written quote for the upgrade you have in mind."
+    },
+    {
+      "q": "Is the Winnipeg rental market getting easier for tenants?",
+      "a": "Yes, two trends are giving tenants more choice. In its October 2026 report, liv.rent put the average unfurnished one-bedroom asking rent at $1,319, down three months in a row from a July peak of $1,353. City of Winnipeg figures show housing completions up 52.7% in the first seven months of 2026."
+    },
+    {
+      "q": "Can replacing drafty apartment windows help keep tenants in Winnipeg?",
+      "a": "It can. A new window or entry door is something tenants notice every day, and it can reduce drafts and condensation, cut outside noise and make a unit feel brighter. It also protects the building, because failing windows can let in water that damages walls and floors. In Winnipeg, cold-weather comfort problems peak from November to March."
+    },
+    {
+      "q": "Can a Manitoba apartment building get a rebate for new windows?",
+      "a": "Possibly, but not through the $100 window rebate. Efficiency Manitoba's rebate of $100 per qualifying window or door is for a primary residence, including a tenant's, and apartments are not eligible. Apartment buildings may qualify through its Building Envelope Program instead."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

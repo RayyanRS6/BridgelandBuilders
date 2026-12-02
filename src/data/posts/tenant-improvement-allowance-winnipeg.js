@@ -14,8 +14,8 @@ export default {
     "Commercial"
   ],
   "date": "2026-11-05",
-  "updated": "2026-11-05",
-  "readMinutes": 4,
+  "updated": "2026-12-02",
+  "readMinutes": 5,
   "hero": null,
   "heroSrc": "/images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-880.ffbce5ca.webp",
   "heroSrcSet": "/images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-480.9a2f42de.webp 480w, /images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-880.ffbce5ca.webp 880w, /images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-1320.2306d93f.webp 1320w",
@@ -216,7 +216,25 @@ export default {
       "x": "**Related reading:** [Tenant improvement contractor in Winnipeg](/services/commercial-renovations) · [Office fit-up planning around your lease](/blog/office-fit-up-lease-planning-winnipeg) · [Vacant Storefront Renovation: Re-Lease Winnipeg Retail](/blog/vacant-storefront-renovation-winnipeg)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Tenant improvement questions",
+  "faqs": [
+    {
+      "q": "How much is a tenant improvement allowance in Winnipeg?",
+      "a": "We could not find a published per-square-foot tenant improvement allowance figure for Winnipeg, so treat any number as specific to that building and lease. Longer lease terms generally justify larger allowances, because they give the landlord more predictable income, according to a tenant guide from PRG Real Estate, a Greater Toronto brokerage."
+    },
+    {
+      "q": "Who owns tenant improvements at the end of a commercial lease?",
+      "a": "Attached improvements usually become the landlord's property unless the lease says otherwise. The lease should also settle whether the tenant has to remove improvements at the end of the lease. Have a commercial real estate lawyer review the lease."
+    },
+    {
+      "q": "Do tenant improvements need a building permit in Winnipeg?",
+      "a": "Most tenant improvements need a City of Winnipeg building permit, though purely cosmetic work generally doesn't. A new use, such as office to clinic or retail to restaurant, is a change of use: it starts with a building permit application, then needs an occupancy permit before the space is used. Factor permit review time into the move-in date."
+    },
+    {
+      "q": "When should you get a contractor quote for tenant improvements?",
+      "a": "Before the offer to lease is finalized. A written tenant improvement quote during negotiations helps both sides agree on the allowance and timeline, and a written scope and price after a site visit lets both sides know costs before signing the lease. BDC advises getting the landlord's consent to your plans before signing."
+    }
+  ],
   "answer": "A tenant improvement allowance is money a landlord puts toward renovating leased space, usually a set amount per square foot. Who pays for the rest depends on the lease: an allowance, a turnkey build or a landlord-delivered shell plus an allowance. Settle the amount, what it covers and who pays overruns before signing.",
   "sources": [
     {

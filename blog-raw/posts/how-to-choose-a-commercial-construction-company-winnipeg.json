@@ -47,7 +47,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Commercial contractor questions",
+  "faqs": [
+    {
+      "q": "What type of contractor do I need for an office or retail renovation in Winnipeg?",
+      "a": "For an office, retail or clinic renovation, look for a commercial renovation contractor with permit and code experience. Structural changes or additions call for a general contractor working with engineers, while masonry, windows or demolition suit a specialty trade or a general contractor who coordinates those trades."
+    },
+    {
+      "q": "Should I pick the lowest bid when comparing construction quotes?",
+      "a": "Not automatically. The lowest number isn't always the cheapest job, so compare quotes line by line. Check that each includes the same work, materials and finishes, what's left as an allowance that may grow, how extra work is priced and approved through change orders, and whether there's a warranty on workmanship."
+    },
+    {
+      "q": "How can I check a construction company's permit experience in Winnipeg?",
+      "a": "Start with the City's permit search, which shows permits issued for a property, and ask for references from similar projects, ideally in the last two years. You want permit experience with the City of Winnipeg on your type of project. Treat any pressure to skip permits as a red flag."
+    },
+    {
+      "q": "What questions should I ask a commercial contractor before hiring?",
+      "a": "Ask who will be your day-to-day contact on site, how they protect occupied units and common areas, and how they handle surprises like asbestos, hidden damage or code issues. Also ask whether they will pull the permits, who books inspections and what cleanup looks like at the end of each day."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

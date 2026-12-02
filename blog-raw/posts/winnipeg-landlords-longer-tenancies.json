@@ -83,7 +83,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Longer tenancy questions",
+  "faqs": [
+    {
+      "q": "Why might Winnipeg landlords hold rental properties longer in 2027?",
+      "a": "Investors who might have sold in 2027 may have reasons to wait. The Winnipeg Regional Real Estate Board reported September 2026 sales down about 10% year over year with listings up about 14%, and the Bank of Canada raised its policy rate to 2.50% on October 28, 2026, which can make borrowing more expensive. Rents also flattened."
+    },
+    {
+      "q": "Which durable rental upgrades make sense for Winnipeg landlords planning longer tenancies?",
+      "a": "Longer tenancies shift the value from cheap, fast cosmetics to upgrades that last: durable flooring such as luxury vinyl plank, quality paint systems in scrubbable finishes, windows and doors that cut drafts and noise, and masonry and envelope repairs that help prevent the water damage that makes units unrentable."
+    },
+    {
+      "q": "Should Winnipeg landlords upgrade units while tenants still live there?",
+      "a": "It can help keep good tenants. Upgrades made while the tenant is still there build loyalty, while upgrades made only between tenants are invisible to the people who would have stayed. Comfort matters more: a drafty window or a door that will not latch is a daily reminder that the building is not cared for."
+    },
+    {
+      "q": "How much of a renovation's cost counts toward an above-guideline rent increase in Manitoba?",
+      "a": "Since October 30, 2026, when Manitoba reduced the share by 40%, only 20%, 15%, 10% or 7.5% of a capital cost counts in an above-guideline application, depending on the item. Only costs already paid or billed can be claimed, and rebates have to be listed. Have the Residential Tenancies Branch confirm how the rules apply to your building."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

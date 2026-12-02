@@ -9,7 +9,7 @@ export default {
   "excerpt": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
   "category": "Winnipeg Market News",
   "date": "2026-11-19",
-  "readMinutes": 5,
+  "readMinutes": 6,
   "image": {
     "base": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50",
     "widths": [

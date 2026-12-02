@@ -67,7 +67,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Clinic design and layout questions",
+  "faqs": [
+    {
+      "q": "What permits does a medical clinic renovation need in Winnipeg?",
+      "a": "Most medical office renovations in Winnipeg need a City building permit, applied for with the Commercial Alteration Design Summary (CADS) form, plus plumbing, electrical and mechanical permits applied for by City-licensed contractors. If the space was previously retail or general office, that may count as a change of use, which also needs an occupancy permit before you see patients."
+    },
+    {
+      "q": "What should be decided before a medical clinic floor plan is priced?",
+      "a": "Settle the clinical requirements with your clinical lead and designer: where handwashing sinks go, how instruments move through sterilization, which finishes suit your cleaning products, which equipment needs dedicated circuits, what air changes rooms need, and where walls need sound insulation. Clinical and infection-control rules come from your professional standards, health authority and policies, not your contractor."
+    },
+    {
+      "q": "Do you need approval to install an X-ray machine in a Manitoba clinic?",
+      "a": "Yes. In Manitoba, X-ray equipment must be registered, and the X-Ray Safety Regulation requires the minister's prior approval, with scaled drawings showing the shielding, before a machine goes into a permanent location. Your professional regulator and equipment suppliers may have their own requirements, so involve them early."
+    },
+    {
+      "q": "How do you renovate a medical clinic that is still seeing patients?",
+      "a": "Phase the work room by room, schedule noisy and dusty work after hours where the City's noise rules allow, use dust barriers, and keep accessible routes and washrooms open. Phased work also has to respect Manitoba's Accessible Customer Service Standard: existing accessibility features must keep working, and the public must be told when one is out of service."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

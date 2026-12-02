@@ -9,7 +9,7 @@ export default {
   "excerpt": "How Winnipeg buyers use a purchase plus improvements mortgage to renovate a fixer-upper, what lenders need, and how to get a realistic quote first.",
   "category": "Money & Rebates",
   "date": "2026-11-12",
-  "readMinutes": 4,
+  "readMinutes": 5,
   "image": {
     "base": "/images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage",
     "widths": [

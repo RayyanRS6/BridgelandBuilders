@@ -52,7 +52,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Hiring a commercial contractor",
+  "faqs": [
+    {
+      "q": "Why should you check a commercial contractor's WCB clearance in Manitoba?",
+      "a": "Because WCB Manitoba warns you might be liable for the assessment costs of a firm that isn't in good standing. Pull a clearance letter from WCB's public Clearance Request System before work starts and again before each payment, and ask the contractor for a certificate of insurance."
+    },
+    {
+      "q": "Do commercial renovations need permits in Winnipeg?",
+      "a": "Commercial renovations in Winnipeg often need a building permit, plus plumbing, electrical or mechanical permits, and a change of use starts with a building permit application, then an occupancy permit. Make sure the contractor knows the process, and treat a suggestion to skip permits to save time as a warning sign."
+    },
+    {
+      "q": "How much holdback do you keep on a commercial renovation in Manitoba?",
+      "a": "In Manitoba you keep back 7.5% of each payment, for at least 60 days after the earliest of three events: substantial performance is certified, the work is completed, or it is abandoned. On larger contracts it goes into a holdback account. Ask a lawyer how the holdback applies to your contract."
+    },
+    {
+      "q": "What should a commercial renovation quote include?",
+      "a": "A detailed scope with materials, finishes and quantities, not a single lump sum. Know which items are firm and which are allowances, since allowances for fixtures, flooring and counters can grow, and make sure any extra work is priced and approved in writing before it's done."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

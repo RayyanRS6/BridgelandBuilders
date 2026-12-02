@@ -12,7 +12,7 @@ export const BLOG_REST = [
     "excerpt": "How tenant improvement allowances work in Winnipeg office, retail and medical leases, three common TI structures and what to settle before signing.",
     "category": "Commercial",
     "date": "2026-11-05",
-    "readMinutes": 4,
+    "readMinutes": 5,
     "image": {
       "base": "/images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances",
       "widths": [
@@ -43,7 +43,7 @@ export const BLOG_REST = [
     "excerpt": "From vacant retail units to Class B office floors, Winnipeg repositioning often starts with commercial interior demolition. How to plan a strip-out.",
     "category": "Commercial",
     "date": "2026-11-05",
-    "readMinutes": 6,
+    "readMinutes": 7,
     "image": {
       "base": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step",
       "widths": [
@@ -74,7 +74,7 @@ export const BLOG_REST = [
     "excerpt": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
     "category": "Landlords & Property Managers",
     "date": "2026-11-05",
-    "readMinutes": 5,
+    "readMinutes": 6,
     "image": {
       "base": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how",
       "widths": [

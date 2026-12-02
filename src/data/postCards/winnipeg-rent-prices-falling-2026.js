@@ -9,7 +9,7 @@ export default {
   "excerpt": "In October 2026, Winnipeg's average one-bedroom asking rent fell to $1,319, a third monthly dip. Why updated units compete and why flooring comes first.",
   "category": "Winnipeg Market News",
   "date": "2026-11-19",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "image": {
     "base": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price",
     "widths": [

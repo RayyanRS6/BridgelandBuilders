@@ -14,8 +14,8 @@ export default {
     "Winnipeg Market News"
   ],
   "date": "2026-11-26",
-  "updated": "2026-11-26",
-  "readMinutes": 5,
+  "updated": "2026-12-02",
+  "readMinutes": 7,
   "hero": null,
   "heroSrc": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-880.8398ad81.webp",
   "heroSrcSet": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-480.0ebb315d.webp 480w, /images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-880.8398ad81.webp 880w, /images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-1320.686a91ea.webp 1320w",
@@ -258,7 +258,25 @@ export default {
       "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [The biggest cost factors in commercial renovation](/blog/the-biggest-cost-factors-in-commercial-renovation-projects)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Construction cost questions",
+  "faqs": [
+    {
+      "q": "Which renovation materials are most exposed to tariffs in Winnipeg?",
+      "a": "As a rough read of tariff exposure, not published data, exposure is high for steel studs, framing and structural steel, aluminum window frames, storefronts and doors, and mechanical and electrical equipment. Fasteners and hardware are medium. Lumber, drywall and masonry materials are lower, while paint and flooring vary by product origin."
+    },
+    {
+      "q": "How can I protect a renovation budget from rising construction material prices in 2026?",
+      "a": "Lock in pricing early for high-exposure items and order long-lead items such as windows, storefront systems and specialty doors first. Consider Canadian-made alternatives, though not every product has an equivalent, keep scopes tight because a change order is usually priced at current prices, and book labour early, since spring can be a busy season."
+    },
+    {
+      "q": "What should I ask renovation contractors in Winnipeg when material prices are volatile?",
+      "a": "Ask how long the quote holds and what triggers a price change, which materials in the scope carry tariff risk, whether there are alternatives with lower exposure, who supplies the windows and doors and where they are made, and how cost increases on long-lead items are handled. Clear answers show how a contractor handles cost risk."
+    },
+    {
+      "q": "How much contingency should I budget for rising construction costs?",
+      "a": "There is no single right contingency figure. Older buildings and projects with significant metal or imported content call for more. A renewed trade agreement with the United States could ease pressure on metals and imported components, while further escalation could add to it. Owners do not need to predict such outcomes, but they should build flexibility into budgets."
+    }
+  ],
   "answer": "Altus Group said in April 2026 that metals are the main material pressure on Winnipeg construction costs, and it ties that nationally to US tariffs and trade uncertainty. It says Winnipeg costs rose by 4% or more in 2025. Mechanical and electrical materials depend on metals, wood has been stable, and labour costs are rising with inflation.",
   "sources": [
     {
@@ -299,7 +317,7 @@ export default {
       "excerpt": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
       "category": "Winnipeg Market News",
       "date": "2026-11-19",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50",
         "widths": [
@@ -355,7 +373,7 @@ export default {
       "excerpt": "Is your renovation a current expense or a capital cost? A plain-language look at CRA rules for Canadian businesses and landlords, with year-end tips.",
       "category": "Money & Rebates",
       "date": "2026-11-26",
-      "readMinutes": 4,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current",
         "widths": [

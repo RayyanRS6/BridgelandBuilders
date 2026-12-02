@@ -9,7 +9,7 @@ export default {
   "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
   "category": "Landlords & Property Managers",
   "date": "2026-11-19",
-  "readMinutes": 3,
+  "readMinutes": 5,
   "image": {
     "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
     "widths": [

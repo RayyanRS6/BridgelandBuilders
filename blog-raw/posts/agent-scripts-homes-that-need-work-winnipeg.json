@@ -33,7 +33,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Questions about homes that need work",
+  "faqs": [
+    {
+      "q": "What should a real estate agent say when a buyer thinks a house needs too much work?",
+      "a": "Offer to find out what 'too much' actually costs. The agent can ask a renovation contractor to walk through and give a written quote. If the work is mostly cosmetic, that's leverage for a lower price, and the buyer chooses the finishes. Use numbers, not opinions."
+    },
+    {
+      "q": "Can you add renovation costs to a mortgage when buying a home that needs work?",
+      "a": "Sometimes. Some lenders offer purchase-plus-improvements mortgages, which add the renovation cost to your mortgage. Ask your lender whether you qualify, and get a contractor quote to support the application. It also helps to make the offer conditional on inspection, then have a contractor price anything the inspector flags before conditions are removed."
+    },
+    {
+      "q": "What should sellers fix before listing a home that needs work?",
+      "a": "Focus on what matters most: safety items, leaks, and anything that would scare a lender or insurer. A pre-listing inspection can show what's worth fixing. A few targeted updates, such as paint, lighting, hardware and flooring, can change how the home photographs, so price them against the likely price reduction of listing as-is."
+    },
+    {
+      "q": "How can Winnipeg real estate agents check a contractor before referring clients?",
+      "a": "Before referring anyone, run WCB's clearance search, look the contractor up at the Companies Office, check past job addresses in the City's permit search, and ask for references. Honest written quotes from a contractor you trust make an agent more useful to clients."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

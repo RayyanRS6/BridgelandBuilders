@@ -33,7 +33,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Office renovation cost questions",
+  "faqs": [
+    {
+      "q": "How much does an office renovation cost per square foot in Winnipeg?",
+      "a": "No reliable per-square-foot figure exists without seeing the space, including what's behind the walls, what the building requires and the hours you need to stay open. A paint-and-carpet refresh and a full reconfiguration with new walls, washrooms and HVAC can cost very different amounts, so define your scope first, then price it."
+    },
+    {
+      "q": "What are the four scope levels for an office renovation in Winnipeg?",
+      "a": "Refresh, reconfigure, full renovation and base building upgrades, roughly from lowest to highest relative cost. A refresh covers paint, carpet tile or vinyl, ceiling tiles and LED lighting; reconfiguring adds walls, doors, meeting rooms, electrical and data; a full renovation adds washrooms, a kitchenette, HVAC changes and millwork; base building upgrades add accessibility, fire separations, envelope or code upgrades."
+    },
+    {
+      "q": "How can I keep office renovation costs down?",
+      "a": "Reuse existing walls, ceilings and mechanical systems, keep kitchenettes and washrooms near existing plumbing, and choose durable mid-range finishes. Make design decisions early and avoid mid-project changes. If your lease has a tenant improvement allowance from the landlord, it can offset part of the cost."
+    },
+    {
+      "q": "What soft costs should an office renovation budget include?",
+      "a": "Budget beyond construction for design and drawings, City of Winnipeg permit fees, furniture, IT, AV and security, moving and temporary space, signage, and a contingency fund, larger for older buildings. Get the construction figure from a contractor quote, and fill in the rest from your own quotes and lease."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

@@ -53,7 +53,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Flight to quality questions",
+  "faqs": [
+    {
+      "q": "Do Skywalk office buildings in Winnipeg still perform well?",
+      "a": "Yes, by CBRE's account. Its January 2026 outlook said buildings connected to the Skywalk will continue to perform well. In a city with Winnipeg's winters, an indoor connection to parkades, restaurants and other buildings is a real advantage. Owners without one can still compete on light, layout, amenities and first impressions."
+    },
+    {
+      "q": "What are office rents for Class A, B and C space in downtown Winnipeg?",
+      "a": "CBRE's Q3 2026 net asking rates were $19.36 per square foot for downtown Class A, $15.01 for Class B and $14.29 for Class C. Across the whole market, suburbs included, CBRE reported an average net rate of $16.09 per square foot and 15.1% vacancy, with the strongest quarterly absorption since early 2024."
+    },
+    {
+      "q": "What is an office spec suite, and why do landlords build them?",
+      "a": "A spec suite is a pre-built office suite with modern finishes that small and mid-size tenants can sign for and move into sooner, without managing a fit-out, once occupancy permit rules are met. For landlords, spec suites can shorten vacancy and make it easier to show prospective tenants what the space can be."
+    },
+    {
+      "q": "Can an office building be renovated while tenants are still in it?",
+      "a": "Yes, many office renovations happen in occupied buildings. In older buildings, test suspect materials before demolition. Phase common-area upgrades so lobbies and washrooms stay usable, and tell tenants early. Within 150 metres of a home, loud work has to fit within 7 a.m. to 9 p.m. on weekdays and 9 a.m. to 9 p.m. on weekends and holidays."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

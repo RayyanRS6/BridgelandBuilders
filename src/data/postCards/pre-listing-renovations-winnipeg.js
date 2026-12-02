@@ -9,7 +9,7 @@ export default {
   "excerpt": "Selling in Winnipeg? See which pre-listing renovations buyers notice, what inspectors flag, and what to skip before you list your home.",
   "category": "Permits & Planning",
   "date": "2026-11-12",
-  "readMinutes": 4,
+  "readMinutes": 5,
   "image": {
     "base": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg",
     "widths": [

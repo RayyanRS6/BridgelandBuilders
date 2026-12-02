@@ -4,8 +4,9 @@
  *   public/sitemap.xml   — every indexable route and published post, with lastmod
  *   public/feed.xml      — RSS 2.0 feed of the published blog posts
  *   public/llms.txt      — concise site map for AI answer engines
- *   public/llms-full.txt — fuller context (services, service area, FAQs, posts'
- *                          quick answers, articles)
+ *   public/llms-full.txt — fuller context (services, service area, FAQs, quick
+ *                          answers from cost guides, service pages and posts,
+ *                          articles)
  *   index.html           — sitewide JSON-LD injected between markers
  *   prerender-routes.json
  *   src/data/entityFacts.generated.js — two siteConfig.js dates for /about-us
@@ -318,10 +319,17 @@ const plainText = (text) =>
 
 // Each published post's hand-written "Quick answer" (blog-raw `answer`, shown
 // above the article body), word for word. Posts without one are left out.
+// Before them: each live cost guide's quick answer (it leads with the price
+// range) and each service page's answer-first "What's included" paragraph
+// (`includes.desc`), also word for word as the page shows them.
 const answeredPosts = POSTS.filter((post) => String(post.answer || '').trim());
-const quickAnswers = answeredPosts
-  .map((post) => `### ${post.title}\n${SITE_URL}/blog/${post.slug}\n${plainText(post.answer)}`)
-  .join('\n\n');
+const answeredCostGuides = liveCostGuides.filter((guide) => String(guide.answer || '').trim());
+const answeredServices = PROJECTS.filter((p) => p.includes && String(p.includes.desc || '').trim());
+const quickAnswers = [
+  ...answeredCostGuides.map((guide) => `### ${costGuideTitle(guide)}\n${SITE_URL}${guide.path}\n${plainText(guide.answer)}`),
+  ...answeredServices.map((p) => `### ${stripInline(p.includes.title || navLabelFor.get(p.path) || p.slug)}\n${SITE_URL}${p.path}\n${plainText(p.includes.desc)}`),
+  ...answeredPosts.map((post) => `### ${post.title}\n${SITE_URL}/blog/${post.slug}\n${plainText(post.answer)}`),
+].join('\n\n');
 
 out('llms-full.txt', doc(
   `# ${SITE_NAME} — full reference`,
@@ -377,5 +385,5 @@ console.log(`feed.xml: ${feedItems.length} posts`);
 console.log(`noindex (prerendered, not in sitemap): ${NOINDEX_PAGES.join(', ') || 'none'}`);
 console.log(`prerender-routes.json: ${prerenderRoutes.length} routes`);
 console.log('robots: one group for all crawlers (Disallow: /api/)');
-console.log(`llms.txt + llms-full.txt written (${faqBlocks.length} FAQ blocks, ${answeredPosts.length} quick answers)`);
+console.log(`llms.txt + llms-full.txt written (${faqBlocks.length} FAQ blocks, quick answers: ${answeredCostGuides.length} cost guides, ${answeredServices.length} services, ${answeredPosts.length} posts)`);
 console.log('sitewide JSON-LD injected into index.html');

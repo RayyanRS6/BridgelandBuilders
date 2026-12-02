@@ -58,7 +58,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Dental office renovation questions",
+  "faqs": [
+    {
+      "q": "How many Canadians have received care under the Canadian Dental Care Plan?",
+      "a": "About 4.95 million, out of more than 7.6 million Canadians enrolled since launch, according to federal data as of September 30, 2026. So far in the 2026-27 benefit period, about 5 million are enrolled and about 1.36 million have had a claim approved."
+    },
+    {
+      "q": "What dental office layout problems limit how many patients a clinic can see?",
+      "a": "Common problems in clinic layouts built years ago include operatories spread too far apart, so staff walk more and see fewer patients, and sterilization areas that are too small or badly placed. Reception areas that cannot handle more patients and paperwork, and few private spaces for treatment-plan and payment conversations, also work against efficient care."
+    },
+    {
+      "q": "Can a Winnipeg dental office renovate without closing?",
+      "a": "Yes. Phased remodelling, renovating one area at a time, after hours where the City's noise rules allow or during scheduled slow periods, can keep the practice running. If a closure is needed, planning it around predictable slower periods, such as holiday weeks or summer, with design and permits completed well in advance, can limit lost revenue."
+    },
+    {
+      "q": "Do you need approval to install an X-ray machine in a Manitoba dental office?",
+      "a": "Yes. In Manitoba, installing an X-ray machine in a permanent location needs the minister's prior approval, with scaled drawings showing the shielding. Permits are usually required for the renovation too, and some changes trigger accessibility upgrades. This is general information, not legal advice: the City and the Province decide what applies to your space."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

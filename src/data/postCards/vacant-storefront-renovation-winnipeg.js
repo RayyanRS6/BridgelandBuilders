@@ -9,7 +9,7 @@ export default {
   "excerpt": "Why storefronts sit empty and the targeted retail renovations that can help Winnipeg landlords re-lease, from façades to vanilla box shells and permits.",
   "category": "Commercial",
   "date": "2026-11-05",
-  "readMinutes": 4,
+  "readMinutes": 5,
   "image": {
     "base": "/images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re",
     "widths": [

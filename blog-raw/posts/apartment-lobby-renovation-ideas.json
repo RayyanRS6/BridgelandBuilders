@@ -44,7 +44,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Lobby and common area questions",
+  "faqs": [
+    {
+      "q": "Do you need a building permit to renovate an apartment lobby in Winnipeg?",
+      "a": "Not for cosmetic work. The City's commercial alteration guide says flooring and painting need no building permit, though minor electrical, plumbing or ventilation work needs a trade permit. In larger buildings (Part 3 of the building code), significant changes to exits, lobbies used as exits, public corridors or fire separations need an architect or engineer."
+    },
+    {
+      "q": "What finishes hold up best in apartment lobbies and corridors?",
+      "a": "Commercial-grade LVP or carpet tile handles heavy traffic and is easy to replace in sections. Use scrubbable, high-durability paint finishes in corridors and lobbies, with corner guards and durable wall surfaces in high-traffic areas. Solid-core suite doors can reduce noise, but suite doors are often part of the fire separation, so check requirements before replacing them."
+    },
+    {
+      "q": "In what order should you renovate an apartment building's common areas?",
+      "a": "For many buildings, a practical approach is a three-stage refresh: first the entrance and lobby, because they affect every visit and tour; second the corridors, floor by floor, with durable flooring, fresh paint and consistent suite doors; third amenity spaces such as a lounge, package room or shared work area, if the building has room."
+    },
+    {
+      "q": "Why renovate apartment common areas instead of individual units?",
+      "a": "Because every tenant benefits. A refreshed lobby and corridors can improve how every resident or office tenant feels about the building, and every prospective tenant sees them on a tour. Shared-space projects can also be easier to schedule, since they can often be done without entering units, and work can be phased floor by floor."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

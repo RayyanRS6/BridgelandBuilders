@@ -58,7 +58,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Office upgrade questions",
+  "faqs": [
+    {
+      "q": "How does Class A office space compare with Class B in downtown Winnipeg?",
+      "a": "CBRE's Q3 2026 report has downtown Class A at 12.6% vacant with a net asking rate of $19.36 per square foot, against downtown Class B at 19.5% and $15.01. That gap between classes is the opening for owners of good older buildings, and the right office renovation can move a building up a tenant's shortlist."
+    },
+    {
+      "q": "Which office building upgrades have the fastest impact?",
+      "a": "A lobby refresh, washroom upgrades and spec suites are rated fast to make an impact, with the lobby and washrooms low to medium in relative cost and spec suites medium. Amenity space and windows and envelope are slower, rated medium. These ratings are a rough guide, not published data or a quote, and your building can change the order."
+    },
+    {
+      "q": "Can you renovate a Winnipeg office building while tenants are still in it?",
+      "a": "Yes, with phasing. Phase work by floor, do noisy work after hours, and keep exits, washrooms and elevators working. Within 150 metres of a home, the City's limits allow loud work on weekdays from 7 a.m. to 9 p.m., and on weekends and holidays from 9 a.m. to 9 p.m. Your building may set its own work-hour rules."
+    },
+    {
+      "q": "What shared amenities help an office building attract tenants?",
+      "a": "Tenants in smaller suites value shared space they can't justify leasing full-time: bookable boardrooms, a tenant lounge or café area, phone rooms and quiet rooms, and bike storage and showers. An underused main-floor suite can make a good amenity centre."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

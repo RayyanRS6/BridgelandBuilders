@@ -63,7 +63,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Rent concession questions",
+  "faqs": [
+    {
+      "q": "How much does a free month of rent cost a Winnipeg landlord?",
+      "a": "One month free on a 12-month lease cuts your effective rent by about 8.3%. As a made-up illustration, on a $1,400 unit that's like leasing at roughly $1,283. Under Manitoba's rent guideline (3% for 2027), a low starting rent is hard to recover, so a concession that keeps the face rent intact can make sense."
+    },
+    {
+      "q": "How should a landlord structure a rent concession in Manitoba?",
+      "a": "Tie a rent concession to a 12-month lease or longer, spread it over the lease rather than one free month up front, put a deadline on it to create urgency, and write the terms clearly into the lease. In Manitoba, the details of a rent discount must be in the written tenancy agreement. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "How much notice do you need to end a rent discount in Manitoba?",
+      "a": "In Manitoba, removing or reducing a rent discount takes three months' written notice, so plan the exit. Work out rent increases on the allowable rent, not the discounted rent you collect. Have the Manitoba Residential Tenancies Branch, an accountant or a lawyer confirm how the rules apply to your building."
+    },
+    {
+      "q": "What renovations help fill vacant apartments in Winnipeg?",
+      "a": "Upgrades worth pricing against a concession include new flooring and paint where the wear shows most, a kitchen refresh, a bathroom update or in-suite laundry where feasible, and a better entry, lighting and common areas. The same money that buys a month free can often go toward upgrades that make the unit competitive for years."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

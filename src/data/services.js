@@ -96,6 +96,24 @@ export const SERVICES = [
     order: 20,
   },
   {
+    // Owner confirmed grab bars, walk-in showers and ramps (2026-11-30).
+    slug: 'accessibility-renovations',
+    path: '/services/accessibility-renovations',
+    label: 'Accessibility Renovations',
+    crumb: 'Accessibility Renovation',
+    navLabel: 'Accessibility renovations',
+    summary: 'Grab bars, walk-in showers and entrance ramps that make a home safer and easier to use.',
+    cardDescription:
+      'Grab bars anchored into solid blocking, walk-in showers with a low entry where the floor allows, and entrance ramps planned around your doorway, with any permit coordinated and a free written quote.',
+    category: 'residential',
+    parent: null,
+    status: 'live',
+    projectSlug: 'accessibility-renovations',
+    estimatorKey: 'overall',
+    formType: 'Other',
+    order: 25,
+  },
+  {
     slug: 'home-additions',
     path: '/services/home-additions',
     label: 'Home Additions',

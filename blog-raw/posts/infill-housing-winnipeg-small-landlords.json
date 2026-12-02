@@ -53,7 +53,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Infill housing questions",
+  "faqs": [
+    {
+      "q": "What is infill housing in Winnipeg?",
+      "a": "Infill housing means new homes, duplexes, triplexes and small multi-unit buildings on existing residential lots. In Winnipeg, zoning changes that City Council approved on June 26, 2025 allowed two-, three- and four-unit homes as of right in many neighbourhoods."
+    },
+    {
+      "q": "When does redeveloping an older Winnipeg house make more sense than renovating it?",
+      "a": "The economics can favour redevelopment when the house has foundation, structural or major system issues, the lot is wide enough for multiple units, zoning allows a duplex, triplex or more, and the location is near transit, schools and services. A structurally sound house needing only minor updates, on a small or irregular lot, favours renovation."
+    },
+    {
+      "q": "Do I need a demolition permit to remove interior walls in Winnipeg?",
+      "a": "No. The City doesn't treat removing interior components, such as walls and partitions, as demolition, though the renovation may still need a building permit. Taking down part of a building is different: it needs a demolition permit, and the applicant must hold a City demolition contractor licence."
+    },
+    {
+      "q": "What should I check before buying a Winnipeg house to redevelop?",
+      "a": "Check what zoning allows on the lot, any easements, heritage designations or other restrictions, and the likely costs of demolition, hazardous material removal and new servicing. Ask how long permits will take and what rents the new units can achieve. Confirm zoning and permits with the City, and talk to a lawyer or accountant before you buy."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

@@ -6,7 +6,7 @@
   "metaDescription": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
   "excerpt": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
   "date": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-02",
   "cats": [
     "Winnipeg Market News"
   ],
@@ -53,7 +53,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Rate hike and renovation budget questions",
+  "faqs": [
+    {
+      "q": "How much does a quarter-point rate hike add to a renovation loan?",
+      "a": "In a made-up illustration, not a quote, each quarter-point increase adds roughly $1,700 to $1,800 in interest over the term of a $250,000 loan fully repaid over five years. An interest-only loan would cost more, about $3,100. This is general information, not financial advice, so have your lender or accountant run your own numbers."
+    },
+    {
+      "q": "Should Winnipeg owners wait for construction costs to drop before renovating?",
+      "a": "Not necessarily: when inflation is above target, waiting may not make a project cheaper. Altus Group's 2026 Cost Guide insights say Winnipeg construction costs rose by 4% or more in 2025, with metals and mechanical and electrical components leading, and nationally Altus ties those increases to US tariffs and trade uncertainty."
+    },
+    {
+      "q": "Which renovations are still worth doing after the Bank of Canada raised rates to 2.50%?",
+      "a": "Do work that protects the asset first, such as masonry repair, failing windows and doors, and water intrusion, since deferral can cost more as damage spreads. Do revenue work, like unit turns and tenant improvements, where rent or occupancy gains are clear. Defer or phase cosmetic refreshes with no rent or retention case, unless they support a sale or lease-up."
+    },
+    {
+      "q": "What should you look for in a renovation contractor when interest rates are higher?",
+      "a": "Not necessarily the cheapest bidder. Look for a contractor that puts the full scope and price in writing, holds a realistic schedule, covers several trades and communicates early when something changes. When money costs more, change orders, schedule slips and rework directly erode returns, and every extra month of construction adds carrying cost and lost rent."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

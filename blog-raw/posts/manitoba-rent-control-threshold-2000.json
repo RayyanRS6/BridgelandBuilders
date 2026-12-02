@@ -6,7 +6,7 @@
   "metaDescription": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
   "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
   "date": "2026-11-26",
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "cats": [
     "Landlords & Property Managers"
   ],
@@ -94,7 +94,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Rent control threshold questions",
+  "faqs": [
+    {
+      "q": "Are newer rental buildings exempt from rent regulation in Manitoba?",
+      "a": "Yes, if the building was first occupied after March 7, 2005. Those units are exempt for 20 years from the first occupancy permit or first tenant, whichever came first. Social housing, government-run units, co-op units, non-profit life-lease units and approved rehabilitated units are also exempt from rent regulation. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "Is a unit renting for exactly $2,000 exempt from Manitoba rent control?",
+      "a": "Ask the Residential Tenancies Branch, because the wording differs. Under the regulation, the test is whether the rent payable on December 31 of the previous year was $2,000 or more; the Branch's FAQ says more than $2,000 a month as of December 31, 2026. The new threshold applies to rent increases taking effect on or after January 1, 2027."
+    },
+    {
+      "q": "Can renovations raise the turnover rent limit on a regulated unit in Manitoba?",
+      "a": "No. Upgrades don't change the turnover rent limits, but they can help a unit compete. Units that look fresh and well finished tend to lease more easily, while worn ones may need lower rents or concessions. In a regulated unit, a lower rent can become the base for capped future increases. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "What upgrades are worth doing when a Manitoba rental unit turns over?",
+      "a": "A turnover upgrade package can include full paint, interior doors and hardware, LVP flooring, trim and minor repairs, and a kitchen and bath refresh where needed. Bundled together and scheduled by one contractor, these upgrades leave one schedule to manage between tenancies. Check for asbestos before old flooring or plaster is disturbed."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

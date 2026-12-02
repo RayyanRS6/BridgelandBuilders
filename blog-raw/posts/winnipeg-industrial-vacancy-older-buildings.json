@@ -43,7 +43,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Older industrial building questions",
+  "faqs": [
+    {
+      "q": "What is the industrial vacancy rate in Winnipeg?",
+      "a": "CBRE's 2026 outlook put Winnipeg industrial vacancy around 3.5% in January 2026. Its Q3 2026 figures put availability, a different measure, at 3.1%, or 2.8% within city limits, well below the 5.2% national rate. CBRE's Q3 figures also reported about 493,000 square feet under construction."
+    },
+    {
+      "q": "What are common problems with older industrial buildings in Winnipeg?",
+      "a": "Common issues include cracked or spalling masonry from freeze-thaw cycles, failed mortar joints that let water into walls, deteriorated parging at foundation level, old overhead and man doors that leak air, and damaged or inefficient windows. Left alone, these problems get worse: water in masonry freezes and expands, causing more damage each winter."
+    },
+    {
+      "q": "What do commercial masonry services include for an older industrial building?",
+      "a": "Typical commercial masonry work includes repointing failed mortar joints to help stop water entry, replacing spalled or cracked block and brick, repairing surface cracks, parging foundation surfaces, and cleaning and sealing, though the wrong sealer can trap moisture. A crack that is widening, leaking or offset can point to movement, so get a structural engineer's assessment first."
+    },
+    {
+      "q": "When can masonry repairs be done in Winnipeg?",
+      "a": "Most exterior masonry in Winnipeg happens between spring and fall, because mortar needs suitable temperatures to cure. Owners can plan and price work over the winter, then start as soon as conditions allow. With planning, industrial masonry work can often be done while tenants operate, phased one wall at a time to limit disruption."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

@@ -78,7 +78,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Brick repointing questions",
+  "faqs": [
+    {
+      "q": "What drives the cost of brick repointing in Winnipeg?",
+      "a": "The price depends on how much mortar has failed, what caused it, how the wall can be reached and how closely mortar and brick can be matched. Gutters, flashing or grading that let water in may need attention too, older materials may need asbestos testing, and winter work means enclosing and heating the area, which adds cost."
+    },
+    {
+      "q": "How does freeze-thaw damage brick in Winnipeg?",
+      "a": "When water gets into brick or mortar and freezes, it expands, gradually cracking and breaking down the masonry. Every winter, water in a cracked joint freezes, opens the crack further and lets in more water, so a small repointing repair today can turn into a rebuild of a wall section within a few winters."
+    },
+    {
+      "q": "What mortar should be used to repoint old brick?",
+      "a": "A mortar weaker than the brick or stone and no stronger than the existing mortar, according to National Research Council guidance. Otherwise the masonry can spall, with the face of the brick flaking or breaking off. Masonry repairs for older buildings typically include replacing spalled or broken bricks."
+    },
+    {
+      "q": "How much masonry cost counts toward an above-guideline rent increase in Manitoba?",
+      "a": "Only 7.5% of foundation and masonry cost now counts, down from 1/8 (12.5%), after Manitoba cut the share of capital costs that counts by 40% on October 30, 2026. Claims cover only costs already paid or billed. This is general information, so check your own case with the Residential Tenancies Branch, an accountant or a lawyer."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

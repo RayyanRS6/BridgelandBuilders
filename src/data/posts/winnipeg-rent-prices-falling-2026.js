@@ -14,8 +14,8 @@ export default {
     "Winnipeg Market News"
   ],
   "date": "2026-11-19",
-  "updated": "2026-11-19",
-  "readMinutes": 5,
+  "updated": "2026-12-02",
+  "readMinutes": 7,
   "hero": null,
   "heroSrc": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-880.927c0815.webp",
   "heroSrcSet": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-480.cf54eca8.webp 480w, /images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-880.927c0815.webp 880w, /images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-1320.5912f5cc.webp 1320w",
@@ -213,7 +213,25 @@ export default {
       "x": "**Related reading:** [Flooring installation in Winnipeg](/services/flooring) · [Winter Unit Turnover Checklist for Winnipeg Rentals](/blog/winter-unit-turnover-checklist-winnipeg)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Winnipeg rent questions",
+  "faqs": [
+    {
+      "q": "What is the average rent for a one-bedroom in Winnipeg?",
+      "a": "In liv.rent's October 2026 Winnipeg rent report, the average unfurnished one-bedroom asking rent was $1,319, down 0.1% month over month but still up 1.7% from a year earlier, and $34 below the July peak of $1,353. In liv.rent's August report, South Winnipeg was the most expensive area at $1,369 and St. Boniface the lowest at $1,301."
+    },
+    {
+      "q": "What flooring works best in Winnipeg rental units?",
+      "a": "For many rental units, luxury vinyl plank strikes a good balance of durability, appearance and cost. It is water-resistant, durable, fast to install and looks like wood, though the subfloor must be flat and quality varies by wear layer. It can also shorten future turns: instead of replacing carpet, the landlord cleans and moves on."
+    },
+    {
+      "q": "Can a Manitoba landlord charge a new tenant more after renovating?",
+      "a": "It depends on the building. In a complex of four or more units, a regulated unit's new tenant can't be charged more than the average rent of similar units, and upgrades won't lift it past that. With three units or fewer, the landlord sets the amount. Exempt units aren't covered. The Residential Tenancies Branch can confirm what applies."
+    },
+    {
+      "q": "Should Winnipeg landlords offer free rent or upgrade the unit instead?",
+      "a": "Upgrades can help avoid concessions. As an illustration only, not a quote, a month of free rent on a $1,319 unit costs roughly $1,300, money that could go toward flooring instead, so get a written quote to compare. Flooring is easiest to install in an empty unit, so plan scopes before a lease ends."
+    }
+  ],
   "answer": "Winnipeg one-bedroom asking rents slipped for three straight months to October 2026, by small amounts, and were still up 1.7% from a year earlier. With more supply, units have to compete. Landlords whose units photograph and show better are better placed to hold rents, and flooring is one of the most visible, durable ways to get there.",
   "sources": [
     {
@@ -269,7 +287,7 @@ export default {
       "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-19",
-      "readMinutes": 3,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
         "widths": [
@@ -297,7 +315,7 @@ export default {
       "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-26",
-      "readMinutes": 6,
+      "readMinutes": 7,
       "image": {
         "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
         "widths": [

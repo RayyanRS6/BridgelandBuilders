@@ -9,7 +9,7 @@ export default {
   "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
   "category": "Landlords & Property Managers",
   "date": "2026-11-26",
-  "readMinutes": 6,
+  "readMinutes": 7,
   "image": {
     "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
     "widths": [

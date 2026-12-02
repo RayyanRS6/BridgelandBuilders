@@ -58,7 +58,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Manitoba Hydro rate questions",
+  "faqs": [
+    {
+      "q": "How much will Manitoba Hydro rates go up in 2027 and 2028?",
+      "a": "Under Manitoba Public Utilities Board Order 43/26, average revenue increases are 3.5% on January 1, 2027 and 3.0% on January 1, 2028. The Board expects some classes, including residential, to pay about 3.8% and 3.3%. Exact percentages come from a later compliance order, and the Board's list of orders showed none as of November 5, 2026."
+    },
+    {
+      "q": "Do Manitoba Hydro rate increases affect buildings heated with natural gas?",
+      "a": "Yes, but mainly on their non-heating electricity, because gas rates are set separately. The Manitoba Hydro increases are electric rates, so buildings heated electrically, or with significant electric loads, will see electricity costs rise steadily. With increases running every year to 2028, air leakage in electrically heated buildings is becoming more expensive."
+    },
+    {
+      "q": "How do I reduce heat loss through exterior doors?",
+      "a": "Start with quick items such as weatherstripping and closer adjustments, then plan replacements for the worst doors. A complete installation includes the frame, proper insulation and sealing between the frame and the wall, a new threshold and properly adjusted hardware, because replacing only the door slab can leave the main source of leakage in place."
+    },
+    {
+      "q": "Can I get an Efficiency Manitoba rebate for a new exterior door?",
+      "a": "Doors with glazing can qualify for incentives under Efficiency Manitoba's Building Envelope Program, but a door with no glass does not. Your contractor must be registered with Efficiency Manitoba, and you need approval before you buy or install. For houses, Efficiency Manitoba offers a $100 rebate per qualifying ENERGY STAR triple-pane window or door. Check current program details first."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

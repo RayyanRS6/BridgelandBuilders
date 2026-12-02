@@ -2,5 +2,5 @@
 // (REVIEW_STATS.asOf, BBB_ACCREDITED_SINCE): do not edit, change siteConfig.js.
 // Only /about-us imports this, so the two dates stay out of the entry chunk
 // that siteConfig.js ships in.
-export const REVIEW_STATS_AS_OF = "2026-10-23";
+export const REVIEW_STATS_AS_OF = "2026-12-02";
 export const BBB_ACCREDITED_SINCE = null;

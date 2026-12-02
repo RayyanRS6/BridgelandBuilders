@@ -6,7 +6,7 @@
   "metaDescription": "How Winnipeg buyers use a purchase plus improvements mortgage to renovate a fixer-upper, what lenders need, and how to get a realistic quote first.",
   "excerpt": "How Winnipeg buyers use a purchase plus improvements mortgage to renovate a fixer-upper, what lenders need, and how to get a realistic quote first.",
   "date": "2026-11-12",
-  "updated": "2026-11-12",
+  "updated": "2026-12-02",
   "cats": [
     "Money & Rebates"
   ],
@@ -50,7 +50,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Purchase plus improvements questions",
+  "faqs": [
+    {
+      "q": "What is the maximum loan-to-value on a CMHC Improvement renovation mortgage?",
+      "a": "CMHC's 2025 fact sheet for its insured product, CMHC Improvement, lists up to 95% loan-to-value for owner-occupied homes with one or two units, 90% for three or four units, and 80% for non-owner-occupied rentals of two to four units. CMHC says additional conditions may apply and this information can change, so confirm the terms with your lender."
+    },
+    {
+      "q": "How does the contractor get paid on a purchase plus improvements mortgage?",
+      "a": "Usually from renovation funds the lender holds back at closing and releases once it confirms the work is done, sometimes with an inspection. Because that release can come after the work, ask how the contractor gets paid in the meantime and whether you'll need savings to carry the job until then."
+    },
+    {
+      "q": "Should you get a renovation quote before buying a fixer-upper in Winnipeg?",
+      "a": "Yes. Get the quote before you remove conditions: your offer should be conditional on financing and inspection, and that time can be used to have a contractor walk through and price the work. A purchase plus improvements mortgage also typically starts with a detailed contractor quote for the work before you buy."
+    },
+    {
+      "q": "What should you fix first in a Winnipeg fixer-upper?",
+      "a": "Start with the must-dos: foundation cracks, roof, electrical, plumbing, furnace and water in the basement. Windows, insulation, flooring and failing bathrooms are should-dos. Also watch for Winnipeg-specific issues: older homes on clay soil can show foundation movement, and character homes may have knob-and-tube wiring or asbestos-containing materials that need testing before demolition."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

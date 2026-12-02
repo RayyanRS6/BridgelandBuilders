@@ -48,7 +48,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Refinancing and appraisal questions",
+  "faqs": [
+    {
+      "q": "Will a lender order a new appraisal when refinancing commercial property?",
+      "a": "It may. At renewal, a lender may order a new appraisal and review the property's condition and income, and requirements vary. If the building's value has fallen, or the lender sees significant capital needs, the owner may face a lower loan amount or a requirement to fund repairs."
+    },
+    {
+      "q": "Which repairs should come first before a commercial property appraisal?",
+      "a": "Water-related repairs, such as masonry and failed windows, come first, because water damage can spread and a lender may ask about it. Exterior doors and entrances come next, for security, appearance and tenant experience, followed by common-area flooring and paint, then unit or suite upgrades that support rent and occupancy."
+    },
+    {
+      "q": "Can window and door upgrades lower operating costs for a Manitoba commercial building?",
+      "a": "They can. After a 4.0% general rate increase in 2026, Manitoba Hydro's electricity revenue increases average 3.5% in 2027 and 3.0% in 2028, and your customer class may pay more or less than that. These increases raise the cost of running electrically heated buildings with air leaks, and lower operating expenses improve net operating income, which can affect valuation."
+    },
+    {
+      "q": "Does interior condition affect a commercial property appraisal?",
+      "a": "It can. Appraisers and lenders may look at interior condition, especially in common areas and vacant units. Worn corridor flooring, damaged doors and peeling paint can suggest deferred maintenance even when systems are sound, and lenders may discount income from units that need work before they can be leased."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

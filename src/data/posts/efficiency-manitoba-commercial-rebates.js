@@ -14,8 +14,8 @@ export default {
     "Money & Rebates"
   ],
   "date": "2026-11-26",
-  "updated": "2026-11-26",
-  "readMinutes": 5,
+  "updated": "2026-12-02",
+  "readMinutes": 6,
   "hero": null,
   "heroSrc": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-880.1d10ae70.webp",
   "heroSrcSet": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-480.e945bac0.webp 480w, /images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-880.1d10ae70.webp 880w, /images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-1320.a0b2a03d.webp 1320w",
@@ -280,7 +280,25 @@ export default {
       "x": "**Related reading:** [Windows and doors installation](/services/windows-and-doors) · [Home insulation rebates in Manitoba](/blog/insulation-rebates-during-a-renovation-manitoba)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Efficiency Manitoba rebate questions",
+  "faqs": [
+    {
+      "q": "How much is the Efficiency Manitoba rebate for commercial windows?",
+      "a": "Under the Building Envelope Program, it is $150 x (1.6 - U-value) x window area in square metres, where U-value is for the whole assembly. Efficiency Manitoba's own example is 20 windows totalling 30 square metres with a U-value of 0.84, for an estimated incentive of $3,420. Products must also meet minimum thermal performance values."
+    },
+    {
+      "q": "What does Manitoba's commercial deep energy retrofit program pay?",
+      "a": "The Commercial Deep Energy Retrofit Program offers up to $12,000 toward energy modelling and a performance incentive of $2.25 to $6.00 per square foot, scaled to the percentage of energy saved. Projects in this program generally can't also claim prescriptive incentives from other Efficiency Manitoba programs for the planned upgrades, so choose your route before you apply."
+    },
+    {
+      "q": "Does Efficiency Manitoba help pay for a commercial energy audit?",
+      "a": "Yes. Efficiency Manitoba's Commercial Energy Audit Program covers up to 50% of an audit's cost, but the application must be approved before the on-site work. For larger projects, an energy assessment or energy model can show which upgrades save the most, and it's often part of the incentive process."
+    },
+    {
+      "q": "When is an Efficiency Manitoba commercial incentive paid?",
+      "a": "After the work is done, so plan to carry the full cost until then. Get written approval before you buy or install anything, complete the work while keeping invoices and specifications, then submit documentation for the incentive. Incentives and terms change, so confirm current details with Efficiency Manitoba before you finalize scope."
+    }
+  ],
   "answer": "Efficiency Manitoba commercial rebates come through several programs. The Building Envelope Program pays by formula for windows, glazed doors and insulation, and the Commercial Deep Energy Retrofit Program supports projects that cut energy use by at least 20%. Other programs cover lighting and HVAC. Get approval before you buy or install, and check that your contractor is registered.",
   "sources": [
     {

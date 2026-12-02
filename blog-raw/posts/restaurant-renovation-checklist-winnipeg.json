@@ -67,7 +67,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Restaurant renovation questions",
+  "faqs": [
+    {
+      "q": "What kind of hood does a restaurant kitchen need in Manitoba?",
+      "a": "Manitoba's guideline requires an approved Type I or Type II hood suited to the menu, so settle the menu first and consult the permit authority and your inspector on the hood and fire suppression system. Get written confirmation from the authority having jurisdiction that the ventilation system meets fire and building codes; the health permit waits for it."
+    },
+    {
+      "q": "Is turning a store into a restaurant a change of use in Winnipeg?",
+      "a": "Yes. Turning a store or office into a restaurant is a change of use, which starts with a building permit application, then an occupancy permit. It usually takes more work than taking over a former restaurant: expect new exhaust, a grease interceptor, upgraded plumbing and electrical, and code upgrades for the new use."
+    },
+    {
+      "q": "Do you have to tell the LGCA about a restaurant renovation in Manitoba?",
+      "a": "Yes, if you already hold a liquor service licence, it's your responsibility to tell the Liquor, Gaming and Cannabis Authority of Manitoba (LGCA) about major renovations. The LGCA also lists zoning, occupancy and fire safety, and health approvals among its requirements for a liquor licence, so allow for them in your timeline."
+    },
+    {
+      "q": "How do you renovate a Winnipeg restaurant while it stays open?",
+      "a": "Phase dining room work around service hours and schedule kitchen work for planned closures, ideally in slower months. Keep washrooms and exits available, protect food areas from dust, and plan loud work around the City of Winnipeg's noise hours: within 150 metres of a home, it must stop at 9 p.m."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

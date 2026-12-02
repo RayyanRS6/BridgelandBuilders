@@ -59,7 +59,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Contractor payment fraud questions",
+  "faqs": [
+    {
+      "q": "How do I spot a fake contractor invoice or payment request?",
+      "a": "Treat any change in payment details sent by email as a red flag. Criminals hack or imitate a contractor's email, sometimes from a look-alike domain, and send \"updated\" banking instructions. Before you pay any new account, call the contractor at a phone number you already have, not one in the email."
+    },
+    {
+      "q": "Is a big cash deposit a sign of a renovation scam?",
+      "a": "It can be. A reasonable deposit to order materials is normal, but a large upfront payment in cash, especially before a contract is signed, is not. Tie payments to completed stages of work, pay by traceable methods and keep receipts. Requests for e-transfers to a personal name, gift cards or cryptocurrency should also stop you cold."
+    },
+    {
+      "q": "How can I check that a contractor is legitimate in Manitoba?",
+      "a": "Check its WCB clearance, insurance, public records and references. Anyone can print a clearance letter from WCB's public Clearance Request System, so do that before work starts and before each payment. Ask for a certificate of liability insurance, search the name on the contract in the Manitoba Companies Office registry, and ask for references you can call."
+    },
+    {
+      "q": "What should I do if I think I've been targeted by contractor payment fraud?",
+      "a": "Contact your bank immediately, then report it to the Canadian Anti-Fraud Centre and your local police, because speed matters for recovering funds. In one 2024 case, the Canadian Anti-Fraud Centre helped freeze a $615,820 transfer after a spear-phishing attack on a Canadian business."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

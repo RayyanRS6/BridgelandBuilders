@@ -14,8 +14,8 @@ export default {
     "Winnipeg Market News"
   ],
   "date": "2026-11-19",
-  "updated": "2026-11-19",
-  "readMinutes": 5,
+  "updated": "2026-12-02",
+  "readMinutes": 6,
   "hero": null,
   "heroSrc": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-880.407886aa.webp",
   "heroSrcSet": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-480.3d9c756e.webp 480w, /images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-880.407886aa.webp 880w, /images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-1320.b4e1244f.webp 1320w",
@@ -192,7 +192,25 @@ export default {
       "x": "**Related reading:** [Commercial renovations](/services/commercial-renovations) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) · [Winnipeg Construction Costs 2026: Tariffs, Metals, Labour](/blog/winnipeg-construction-costs-2026)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Rate hike and renovation budget questions",
+  "faqs": [
+    {
+      "q": "How much does a quarter-point rate hike add to a renovation loan?",
+      "a": "In a made-up illustration, not a quote, each quarter-point increase adds roughly $1,700 to $1,800 in interest over the term of a $250,000 loan fully repaid over five years. An interest-only loan would cost more, about $3,100. This is general information, not financial advice, so have your lender or accountant run your own numbers."
+    },
+    {
+      "q": "Should Winnipeg owners wait for construction costs to drop before renovating?",
+      "a": "Not necessarily: when inflation is above target, waiting may not make a project cheaper. Altus Group's 2026 Cost Guide insights say Winnipeg construction costs rose by 4% or more in 2025, with metals and mechanical and electrical components leading, and nationally Altus ties those increases to US tariffs and trade uncertainty."
+    },
+    {
+      "q": "Which renovations are still worth doing after the Bank of Canada raised rates to 2.50%?",
+      "a": "Do work that protects the asset first, such as masonry repair, failing windows and doors, and water intrusion, since deferral can cost more as damage spreads. Do revenue work, like unit turns and tenant improvements, where rent or occupancy gains are clear. Defer or phase cosmetic refreshes with no rent or retention case, unless they support a sale or lease-up."
+    },
+    {
+      "q": "What should you look for in a renovation contractor when interest rates are higher?",
+      "a": "Not necessarily the cheapest bidder. Look for a contractor that puts the full scope and price in writing, holds a realistic schedule, covers several trades and communicates early when something changes. When money costs more, change orders, schedule slips and rework directly erode returns, and every extra month of construction adds carrying cost and lost rent."
+    }
+  ],
   "answer": "The Bank of Canada raised its policy rate by 25 basis points to 2.50% on October 28, 2026, and left the door open to more. Borrowing for renovations can cost more, and construction costs could keep climbing. For Winnipeg owners, the response is not to stop investing in buildings, but to be more disciplined about which projects get funded.",
   "sources": [
     {
@@ -233,7 +251,7 @@ export default {
       "excerpt": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
       "category": "Winnipeg Market News",
       "date": "2026-11-26",
-      "readMinutes": 5,
+      "readMinutes": 7,
       "image": {
         "base": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats",
         "widths": [
@@ -261,7 +279,7 @@ export default {
       "excerpt": "Is your renovation a current expense or a capital cost? A plain-language look at CRA rules for Canadian businesses and landlords, with year-end tips.",
       "category": "Money & Rebates",
       "date": "2026-11-26",
-      "readMinutes": 4,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current",
         "widths": [

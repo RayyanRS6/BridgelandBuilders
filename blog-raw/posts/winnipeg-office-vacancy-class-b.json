@@ -58,7 +58,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Class B office questions",
+  "faqs": [
+    {
+      "q": "What is the office vacancy rate in Winnipeg?",
+      "a": "It depends on the source. Wealth Professional's report has Colliers' overall Winnipeg office vacancy at 14.1% in Q3 2026, with negative absorption of 119,527 square feet. CBRE's Q3 2026 figures put overall vacancy higher, at 15.1%, but falling, with 107,000 square feet of positive net absorption, the strongest since Q1 2024."
+    },
+    {
+      "q": "When is IG Wealth Management moving out of 447 Portage Avenue in Winnipeg?",
+      "a": "IG expects its move to run to mid-2028. Wealth Professional, citing Colliers' Q3 2026 research, reported that IG plans to move from its 280,904-square-foot headquarters at 447 Portage Avenue to 360 Main Street. IG plans to sell the building and says it wants a new owner to redefine the building's purpose."
+    },
+    {
+      "q": "How can a Class B office building in Winnipeg compete for tenants?",
+      "a": "Office renovations that close the gap with Class A can make a Class B building competitive at a lower price point. Priorities include common areas first, move-in-ready spec suites, dividing large single-tenant floors into smaller suites, fixing drafty windows and dated façades, and flexible finishes that can reduce future tenant improvement costs."
+    },
+    {
+      "q": "How do you reposition a vacant Class B office floor in Winnipeg?",
+      "a": "One sensible sequence: once any suspect materials have been tested and dealt with, strip out the previous tenant's offices and ceilings so the floor shows its windows and volume. Then renovate the elevator lobby and washrooms, and build one or two spec suites, leaving the rest flexible for larger tenants. Marketing can start once the strip-out is done."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

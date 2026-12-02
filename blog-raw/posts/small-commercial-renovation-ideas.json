@@ -43,7 +43,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Small commercial renovation questions",
+  "faqs": [
+    {
+      "q": "Is there a grant for a storefront refresh in downtown Winnipeg?",
+      "a": "Possibly. The Storefront Success grant, announced in August 2026, may help eligible retailers, restaurants and cafés in its program area with entrances, signage and lighting, while funding lasts. The August 2026 release listed application deadlines including December 31, 2026 and March 31, 2027. Bridgeland Builders has no role in the program."
+    },
+    {
+      "q": "Do small commercial renovations need a permit in Winnipeg?",
+      "a": "They can. Cosmetic work such as paint and flooring generally doesn't need a permit, but the City says to get one before starting any alteration to any part of a building. In older buildings, have suspect materials such as old tile and adhesive tested for asbestos before you disturb them."
+    },
+    {
+      "q": "Can small commercial renovations be done after hours in Winnipeg?",
+      "a": "Yes, within limits. Within 150 metres of a home, the City allows loud work only from 7 a.m. to 9 p.m. on weekdays and 9 a.m. to 9 p.m. on weekends and holidays. Commercial-grade vinyl plank or carpet tile can be installed in sections, often after hours."
+    },
+    {
+      "q": "When is the best time for exterior masonry and paint repairs in Winnipeg?",
+      "a": "Exterior work waits for the warmer months, and paint needs late spring to early fall. Cracked brick, failing mortar and peeling paint hurt curb appeal and can let water in. A crack that keeps widening can be a structural question for an engineer, so have the cause checked first."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

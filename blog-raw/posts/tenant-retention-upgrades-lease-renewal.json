@@ -58,7 +58,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Lease renewal upgrade questions",
+  "faqs": [
+    {
+      "q": "Are lease renewal upgrades better than a rent discount?",
+      "a": "They can be. A rent discount lowers your income every month, while an upgrade is a one-time cost that stays with the unit and makes it easier to lease next time too. Tenants value improvements they see and use every day, which gives a good tenant a reason to stay."
+    },
+    {
+      "q": "When should a Manitoba landlord start planning renewal upgrades?",
+      "a": "About 120 days before the lease ends. Manitoba landlords must give a residential fixed-term tenant a renewal at least three months before the agreement ends, so starting early leaves time to discuss, price and schedule the work before then. Get firm pricing before making the offer, so the numbers work."
+    },
+    {
+      "q": "Is it worth turning over a rent-regulated unit in Winnipeg just to reset the rent?",
+      "a": "It has limited upside in a complex of four or more units, because rent for the new tenant is capped at the average of similar units in the complex. With three units or fewer, the landlord sets the amount, but a vacancy still costs money. Have the Residential Tenancies Branch confirm how the rules apply to your building."
+    },
+    {
+      "q": "What lease renewal upgrades can landlords offer commercial tenants?",
+      "a": "For office, retail and medical tenants, options include refreshing the suite with new carpet tile, paint and lighting, adding a meeting room or reception area, upgrading washrooms and kitchenettes in older suites, and fixing hot and cold spots. Structure them as a tenant improvement allowance tied to a longer renewal term, so the investment pays back over the lease."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

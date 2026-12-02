@@ -52,7 +52,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Hotel renovation questions",
+  "faqs": [
+    {
+      "q": "Which hotel room renovation upgrades do guests notice?",
+      "a": "Guests look closely at bathrooms, where new vanities, good lighting, fresh grout and modern fixtures change how a room feels. Reading lights, bedside charging and enough well-placed outlets are small details guests notice, and replacing worn carpet with durable hard surfaces or new carpet tile updates rooms and simplifies cleaning."
+    },
+    {
+      "q": "When can noisy hotel renovation work happen in Winnipeg?",
+      "a": "Within 150 metres of a home, the City's noise hours are 7 a.m. to 9 p.m. Monday to Friday, and 9 a.m. to 9 p.m. on weekends and holidays. In a hotel, keep noisy tasks to daytime hours, set quiet hours, seal work areas and use separate routes for crews."
+    },
+    {
+      "q": "Does a phased hotel renovation in Winnipeg need an occupancy permit?",
+      "a": "It might. The City requires an occupancy permit for substantial alterations to most buildings, and its list of who needs one includes an occupant who has to vacate a floor or wing for alterations. Ask the City early whether your phases trigger one, and plan permit time into your schedule."
+    },
+    {
+      "q": "How do you keep a hotel accessible during a renovation in Manitoba?",
+      "a": "Keep accessible rooms and routes working. If a ramp, automatic door or elevator has to go out of service, Manitoba's Accessible Customer Service Standard requires telling the public why, when it's due back and how else they can get service. Accessible rooms also belong in the renovation plan from the start."
+    }
+  ],
   "blocks": [
     {
       "t": "p",
