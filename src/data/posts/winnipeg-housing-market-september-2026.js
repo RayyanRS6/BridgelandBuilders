@@ -14,8 +14,8 @@ export default {
     "Winnipeg Market News"
   ],
   "date": "2026-11-12",
-  "updated": "2026-11-12",
-  "readMinutes": 5,
+  "updated": "2026-12-02",
+  "readMinutes": 6,
   "hero": null,
   "heroSrc": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-880.da43aae0.webp",
   "heroSrcSet": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-480.d3628825.webp 480w, /images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-880.da43aae0.webp 880w, /images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-1320.aab4d802.webp 1320w",
@@ -197,7 +197,25 @@ export default {
       "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [When to paint your house exterior in Winnipeg](/blog/exterior-painting-winnipeg-when-to-paint) · [Pre-Listing Renovations in Winnipeg: What to Fix First](/blog/pre-listing-renovations-winnipeg)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Questions for Winnipeg sellers",
+  "faqs": [
+    {
+      "q": "How many homes sold in Winnipeg in September 2026?",
+      "a": "The Winnipeg Regional Real Estate Board reported 1,250 sales in September 2026, down about 10% from a year earlier, though even with the five-year average. Active listings climbed to 4,234 and detached listings to 2,098. These figures cover the board's whole market region, not only the city."
+    },
+    {
+      "q": "How does the October 2026 rate hike affect Winnipeg home sellers?",
+      "a": "It adds pressure. On October 28, 2026, the Bank of Canada raised its policy rate to 2.50%, its first increase since July 2023, and signalled that more increases are possible. Buyers who were stretching their budgets now have less room, and they may be pickier about homes that look like they need work."
+    },
+    {
+      "q": "What exterior work is worth doing before selling a house in Winnipeg?",
+      "a": "Focus on what a buyer sees first: the front door and trim, fascia, soffit and window trim, garage door and siding touch-ups, masonry and front steps, and fences and decks that face the street. Peeling paint around windows can read as water damage, and cracked parging or crumbling steps can read as structural problems."
+    },
+    {
+      "q": "When can you paint a house exterior in Winnipeg before selling?",
+      "a": "In Winnipeg, exterior painting is done between late spring and early fall, because exterior paint needs warm, dry conditions to cure properly. The paint's label sets the exact limits. Sellers listing before then should focus on cleaning, minor touch-ups where conditions allow, and interior presentation, and price to reflect any visible exterior wear."
+    }
+  ],
   "answer": "Winnipeg-area buyers have more choice than a year ago: active listings are up 14%, while September sales fell about 10% and the detached average hit a year-to-date record. Homes that look tired from the curb can lose the first showing, so sellers should plan exterior presentation now and book outdoor work for late spring.",
   "sources": [
     {
@@ -223,7 +241,7 @@ export default {
       "excerpt": "Selling in Winnipeg? See which pre-listing renovations buyers notice, what inspectors flag, and what to skip before you list your home.",
       "category": "Permits & Planning",
       "date": "2026-11-12",
-      "readMinutes": 4,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg",
         "widths": [
@@ -251,7 +269,7 @@ export default {
       "excerpt": "With more listings and pickier buyers, a reliable bench of trades, including professional painters, helps Winnipeg agents prepare homes for sale.",
       "category": "Hiring a Contractor",
       "date": "2026-11-12",
-      "readMinutes": 4,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate",
         "widths": [

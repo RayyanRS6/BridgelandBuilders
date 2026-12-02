@@ -58,7 +58,25 @@
       "accessed": "2026-11-06"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Smart lock questions",
+  "faqs": [
+    {
+      "q": "Can a landlord change a tenant's lock to a smart lock in Manitoba?",
+      "a": "Not without the tenant's consent. Under Manitoba's Residential Tenancies Act, neither a landlord nor a tenant may change a suite's lock without the other's consent, and consent can't be unreasonably withheld. Changes to a building's entry can't unreasonably block access either. Check with the Residential Tenancies Branch."
+    },
+    {
+      "q": "How much notice must a Manitoba landlord give before entering with a smart lock code?",
+      "a": "Generally 24 hours to two weeks of written notice, according to the Residential Tenancies Branch's fact sheet, and a code does not change when a landlord can enter. The fact sheet also says landlords should go with outside contractors to let them in. From October 2026, notice also covers showing units to renters. Check with the Branch."
+    },
+    {
+      "q": "What door problems make smart locks fail in older rental buildings?",
+      "a": "Sagging or warped doors, worn or damaged frames, old bore holes and hardware cut-outs that do not match modern locks, hollow-core doors that are not strong enough for heavier hardware, and poor weatherstripping that adds friction. On poor doors, the result can be battery drain, jammed bolts, false alarms and tenant frustration."
+    },
+    {
+      "q": "What fire rules apply to smart locks on Winnipeg apartment doors?",
+      "a": "In apartment buildings, suite entry doors are often part of the fire separation, so replacing them may require fire-rated doors, frames and self-closing hardware. Check requirements with the City's permit office and ask whether new hardware or holes affect a door's rating and how the lock behaves in a fire or when the power or battery fails."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

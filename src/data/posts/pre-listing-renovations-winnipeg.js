@@ -14,8 +14,8 @@ export default {
     "Permits & Planning"
   ],
   "date": "2026-11-12",
-  "updated": "2026-11-12",
-  "readMinutes": 4,
+  "updated": "2026-12-02",
+  "readMinutes": 5,
   "hero": null,
   "heroSrc": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-880.5e2f392c.webp",
   "heroSrcSet": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-480.6abdd2e4.webp 480w, /images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-880.5e2f392c.webp 880w, /images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-1320.493990c1.webp 1320w",
@@ -139,7 +139,25 @@ export default {
       "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Checking a Winnipeg home's permit history](/blog/check-permit-history-winnipeg-house) · [Winnipeg Housing Market, September 2026: Advice for Sellers](/blog/winnipeg-housing-market-september-2026)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Pre-listing renovation questions",
+  "faqs": [
+    {
+      "q": "Should I renovate the kitchen before selling my house in Winnipeg?",
+      "a": "A refresh, not a full remodel. New cabinet hardware, lighting, a faucet and possibly counters can update a kitchen without the cost and time of a full kitchen renovation. A major remodel right before selling takes time, and you may not get the full cost back at sale."
+    },
+    {
+      "q": "What home repairs should I make before selling in Winnipeg?",
+      "a": "Fix anything an inspector will write up, such as leaky taps, cracked tile, sticking doors, missing handrails and damaged caulking, because that removes easy negotiating points. Foundation cracks in older homes on clay soil are different: a crack that is widening, offset or leaking needs a structural engineer's assessment first."
+    },
+    {
+      "q": "What pre-listing renovations can I do in winter in Winnipeg?",
+      "a": "Do interior paint, flooring and fixture updates first, since they can happen any time. Exterior painting and masonry need warmer weather, so once the cold sets in, book that work for late spring. If you list before then, price the home to reflect any visible exterior wear."
+    },
+    {
+      "q": "Are lead paint and asbestos a concern when fixing up an older Winnipeg house to sell?",
+      "a": "Yes, in older homes. Health Canada says a house built before 1960 probably has lead-based paint, and it warns against removing that paint with sanders or heat guns. Older floor tiles may contain asbestos, so have them tested before anyone lifts them."
+    }
+  ],
   "answer": "Fix what an inspector would write up first, then what buyers see in photos: fresh neutral paint, worn flooring, small kitchen and bathroom updates, a tired front door or failed window seals, and the entry. Skip major remodels and bold finishes, and make sure any work that needs a permit has one.",
   "sources": [
     {
@@ -160,7 +178,7 @@ export default {
       "excerpt": "Winnipeg-area sales fell 10% in September while listings rose 14%. What that means for sellers, and why exterior work and curb appeal may matter more.",
       "category": "Winnipeg Market News",
       "date": "2026-11-12",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september",
         "widths": [
@@ -188,7 +206,7 @@ export default {
       "excerpt": "With more listings and pickier buyers, a reliable bench of trades, including professional painters, helps Winnipeg agents prepare homes for sale.",
       "category": "Hiring a Contractor",
       "date": "2026-11-12",
-      "readMinutes": 4,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate",
         "widths": [

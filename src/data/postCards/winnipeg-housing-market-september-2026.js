@@ -9,7 +9,7 @@ export default {
   "excerpt": "Winnipeg-area sales fell 10% in September while listings rose 14%. What that means for sellers, and why exterior work and curb appeal may matter more.",
   "category": "Winnipeg Market News",
   "date": "2026-11-12",
-  "readMinutes": 5,
+  "readMinutes": 6,
   "image": {
     "base": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september",
     "widths": [

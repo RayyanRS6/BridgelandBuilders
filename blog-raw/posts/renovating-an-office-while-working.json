@@ -37,7 +37,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Office renovation questions",
+  "faqs": [
+    {
+      "q": "What are Winnipeg's construction noise hours for an office renovation?",
+      "a": "Within 150 metres of a home, the City of Winnipeg says loud work can't start before 7 a.m. on weekdays or 9 a.m. on weekends and holidays, and it has to stop by 9 p.m. Your building's own rules also apply."
+    },
+    {
+      "q": "Which parts of an office renovation should be done after hours?",
+      "a": "Work that is too loud or dusty for business hours: demolition and core drilling, flooring removal and installation, ceiling and lighting work over occupied areas, and work in reception or shared spaces. After-hours work can cost more, so compare it with the productivity you would lose during the day, and agree in writing on which tasks happen when."
+    },
+    {
+      "q": "How do you protect staff and equipment when renovating an office while working?",
+      "a": "Your contractor should provide dust barriers and floor protection, with negative air where needed; clear separation between work zones and staff areas; safe, unobstructed exits at all times; and daily cleanup of shared areas. On your side, back up IT systems, protect or move sensitive equipment, and secure confidential files in work zones."
+    },
+    {
+      "q": "Do you have to tell the public when an accessible entrance is closed during a renovation in Manitoba?",
+      "a": "Yes, if your organization has at least one employee. If an accessible entrance or washroom will be out of use during a phase, Manitoba's Accessible Customer Service Standard requires you to tell the public why, when it will be back and how else to get service."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

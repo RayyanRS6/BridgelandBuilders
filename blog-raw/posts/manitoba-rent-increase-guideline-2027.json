@@ -6,7 +6,7 @@
   "metaDescription": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
   "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
   "date": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-02",
   "cats": [
     "Landlords & Property Managers"
   ],
@@ -103,7 +103,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Rent increase guideline questions",
+  "faqs": [
+    {
+      "q": "How much notice do Manitoba landlords need to give for a rent increase?",
+      "a": "At least three months, in writing. For a January 1, 2027 increase, notice was due by September 30, 2026. Rent generally can be raised only once every 12 months, and exempt units still follow both rules. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "How much of a renovation can count toward an above-guideline rent increase in Manitoba?",
+      "a": "Since October 30, 2026, only 20%, 15%, 10% or 7.5% of a capital cost can count, depending on the item. You can only claim costs already paid or billed, and you can't apply because you plan to do work. Since October 20, 2026, tenants pay none of a proposed above-guideline increase until the Residential Tenancies Branch issues an order."
+    },
+    {
+      "q": "Can a landlord make a tenant move out to renovate in Manitoba?",
+      "a": "Only if the work needs the unit vacant, and the landlord must give written notice to move. In Winnipeg that is currently 4 months, set from CMHC's fall vacancy rate, so it can change. The notice can't end a fixed-term agreement early, and the landlord pays reasonable moving expenses up to a set maximum. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "Which renovations make financial sense for Manitoba landlords under rent control?",
+      "a": "Renovations that cut costs or reduce turnover. Windows, doors and weatherstripping can lower heating bills, durable flooring means fewer replacements over future turns, water-saving fixtures lower utility costs, and kitchen and bath refreshes at turnover support stronger leasing. Energy retrofits may qualify for Efficiency Manitoba incentives, but apply first."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

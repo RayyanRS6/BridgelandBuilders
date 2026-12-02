@@ -9,7 +9,7 @@ export default {
   "excerpt": "From vacant retail units to Class B office floors, Winnipeg repositioning often starts with commercial interior demolition. How to plan a strip-out.",
   "category": "Commercial",
   "date": "2026-11-05",
-  "readMinutes": 6,
+  "readMinutes": 7,
   "image": {
     "base": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step",
     "widths": [

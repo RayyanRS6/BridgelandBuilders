@@ -63,7 +63,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Office-to-residential conversion questions",
+  "faqs": [
+    {
+      "q": "What makes an office building hard to convert to apartments?",
+      "a": "Buildings with deep floor plates and dark interiors, few windows, tight ceiling heights, or major structural or envelope problems are harder candidates. Bedrooms generally need windows, so narrow buildings are far easier to lay out. Older Class B or C office space that struggles to compete with newer towers for office tenants can be a good candidate."
+    },
+    {
+      "q": "What does an office to residential conversion involve in Winnipeg?",
+      "a": "Nearly every system changes: new plumbing stacks and lines to every kitchen and bathroom, individual suite ventilation and comfort control, suite fire separations, sprinklers, alarms and exits, accessible suites and common areas as code requires, windows, insulation and air sealing for Winnipeg winters, and new suite walls, kitchens, bathrooms and finishes. That makes these conversions among the most complex renovations."
+    },
+    {
+      "q": "Do you need a permit to convert an office building to apartments in Winnipeg?",
+      "a": "Yes. Changing a building from office to residential is a change of use: it starts with a City of Winnipeg building permit application, then an occupancy permit, and the affected parts must meet current code for residential use, including fire safety. Zoning must also allow residential use on the site. Engage an architect and code consultant early."
+    },
+    {
+      "q": "Are there grants for office-to-residential conversions in Winnipeg?",
+      "a": "Programs have existed, but they change often. The City's Vacant Building Grant accepted conversions to housing from office use, but intake closed August 17, 2026. The City's Heritage & Economic Development Incentive lists new downtown residential projects of at least five units, though its page doesn't say whether it is taking applications. Check current programs before budgeting."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

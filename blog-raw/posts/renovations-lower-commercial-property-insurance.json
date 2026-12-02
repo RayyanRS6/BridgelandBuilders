@@ -42,7 +42,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Insurance and renovation questions",
+  "faqs": [
+    {
+      "q": "Which renovations reduce water damage risk in a commercial building?",
+      "a": "Replacing plumbing supply lines and water heaters reduces the risk of leaks and water damage, leak sensors and automatic shutoff valves reduce the risk of small leaks becoming major claims, and backwater valves and sump pumps reduce the risk of basement flooding during heavy rain or spring melt."
+    },
+    {
+      "q": "What insurance do you need during a commercial renovation?",
+      "a": "Larger projects may need builder's risk or course-of-construction coverage, so ask your insurer about coverage during construction. Notify your insurer of the scope and schedule first, since some policies require it, and check vacancy clauses: if the building or units will be empty during work, coverage may be limited after a certain number of days."
+    },
+    {
+      "q": "What records should you give your insurance broker after a renovation?",
+      "a": "Give your broker the year and scope of each upgrade, with invoices and permits, photos of the work, and updated system ages for the roof, heating, plumbing and electrical. Underwriters can only rate what they know about, and an outdated system age in your insurer's file means your upgrades may not be counted."
+    },
+    {
+      "q": "How much can renovations lower commercial property insurance?",
+      "a": "We found no published figure for how much risk-reducing upgrades lower a premium, so treat a saving as something to confirm, not a promise. Ask your broker which specific improvements earn a credit or better terms with your carrier, get it in writing, and start renewal conversations well before your renewal date so recent upgrades are counted."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

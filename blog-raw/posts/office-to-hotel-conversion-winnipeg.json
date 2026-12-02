@@ -73,7 +73,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Office-to-hotel conversion questions",
+  "faqs": [
+    {
+      "q": "Which Winnipeg office buildings can be converted into hotels?",
+      "a": "Good candidates often have narrow floor plates, because guests expect a window in every room, plus a regular column grid, operable or replaceable windows, adequate elevators and stairs, and sound structure and envelope. A good location helps, such as near the convention centre, arenas, Broadway or the Exchange. Deep, square floors are harder to convert."
+    },
+    {
+      "q": "What should owners do before committing to an office-to-hotel conversion?",
+      "a": "Commission a feasibility study covering structure, envelope, exits, accessibility, zoning and the hotel market before signing up an operator or a financing package, because the biggest risk is discovering a deal-breaker after the money is committed. Involve hotel renovation contractors before you commit; a contractor's walk-through can help identify demolition scope, envelope condition, site issues and phasing options."
+    },
+    {
+      "q": "What does converting an office building into a hotel involve?",
+      "a": "A typical office-to-hotel conversion includes full interior demolition, window replacement, masonry and façade repair, new room layouts with framing, doors and acoustic separation, finishes, lobby and public areas, and building systems. A change of use like this starts with a building permit application, then an occupancy permit. In an older building, test suspect materials for asbestos before demolition starts."
+    },
+    {
+      "q": "How much does it cost to convert an office building into a hotel?",
+      "a": "Costs vary widely depending on the building, and the largest variables are usually window replacement, building systems and the extent of demolition and structural work. Winnipeg construction costs rose by 4% or more in 2025, according to Altus Group's 2026 Cost Guide insights. Owners should build realistic contingencies and timelines into their feasibility studies."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

@@ -9,7 +9,7 @@ export default {
   "excerpt": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
   "category": "Winnipeg Market News",
   "date": "2026-11-26",
-  "readMinutes": 5,
+  "readMinutes": 7,
   "image": {
     "base": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats",
     "widths": [

@@ -14,8 +14,8 @@ export default {
     "Commercial"
   ],
   "date": "2026-11-05",
-  "updated": "2026-11-05",
-  "readMinutes": 4,
+  "updated": "2026-12-02",
+  "readMinutes": 5,
   "hero": null,
   "heroSrc": "/images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-880.3c42ca99.webp",
   "heroSrcSet": "/images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-480.aa7f2a03.webp 480w, /images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-880.3c42ca99.webp 880w, /images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-1320.ae1bd04f.webp 1320w",
@@ -199,7 +199,25 @@ export default {
       "x": "**Related reading:** [Retail renovation in Winnipeg](/services/retail-renovations) · [Occupancy permits and change of use](/blog/occupancy-permit-change-of-use-winnipeg)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Vacant storefront questions",
+  "faqs": [
+    {
+      "q": "What does a vanilla box retail space include?",
+      "a": "A vanilla box is a clean, neutral space a small retailer can finish themselves. It typically includes smooth painted walls, a finished ceiling, basic lighting, a working accessible washroom, HVAC in good repair, an electrical panel and outlets ready for tenant use, and flooring ready for finishes. It can shorten the tenant's fit-out."
+    },
+    {
+      "q": "Should a Winnipeg landlord split a large retail unit to lease it faster?",
+      "a": "It can help if demand is for smaller shops, and if a neighbour wants to expand, combining units may be the answer. Either way, check the permits first: the City of Winnipeg calls for an occupancy permit when a unit's size changes, and new walls between tenants generally need a registered architect or engineer."
+    },
+    {
+      "q": "Do I need a permit to renovate a retail store in Winnipeg?",
+      "a": "Most retail renovations need a City of Winnipeg building permit. Cosmetic work such as flooring and painting generally doesn't, though any electrical, plumbing or ventilation work needs a trade permit, and any change to a sign needs its own permit. Plan permit time into your leasing timeline."
+    },
+    {
+      "q": "Can a landlord use the Storefront Success grant for a vacant storefront?",
+      "a": "The Province's release doesn't mention landlords. Businesses apply through CentreVenture, so ask CentreVenture whether and how a landlord fits in. In its downtown program area, the grant's priorities include businesses occupying previously vacant storefronts. As of November 2026, the remaining deadlines were December 31, 2026 and March 31, 2027, and funding could run out sooner."
+    }
+  ],
   "answer": "A vacant storefront renovation helps prospective tenants picture their business in the space. Start with the storefront, then offer a clean, code-ready unit and a clear tenant improvement package. Work beyond cosmetic changes usually needs a City of Winnipeg building permit, and a change of use also needs an occupancy permit before the space is used.",
   "sources": [
     {

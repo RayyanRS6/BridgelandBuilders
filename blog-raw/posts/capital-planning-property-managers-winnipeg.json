@@ -6,7 +6,7 @@
   "metaDescription": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
   "excerpt": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
   "date": "2026-11-05",
-  "updated": "2026-11-05",
+  "updated": "2026-12-02",
   "cats": [
     "Landlords & Property Managers"
   ],
@@ -43,7 +43,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Capital planning questions",
+  "faqs": [
+    {
+      "q": "How can Winnipeg property managers use maintenance data to build a capital plan?",
+      "a": "A data-driven approach typically follows four steps: collect two to three years of work orders, complaints and turnover data; group issues by location and type, such as windows, doors, floors and masonry; cost the repeat repairs and compare them with the cost of replacement; then rank projects by payback, risk and tenant impact."
+    },
+    {
+      "q": "What should a capital expenditure plan for a building show owners?",
+      "a": "Owners will want to see what the problem is costing now, what the fix will cost, when it will pay back in reduced repairs, energy savings or better retention, and what happens if the work is deferred. Pairing that analysis with written contractor quotes gives owners more confidence to commit."
+    },
+    {
+      "q": "Which capital projects have the clearest maintenance data trail?",
+      "a": "Often windows, doors and flooring, because failures generate work orders and complaints. Replacing windows with failed seals or frames can reduce condensation and comfort complaints. Replacing worn entry, suite and service doors can cut repair calls and improve security, though suite doors are often part of the fire separation, so check requirements first."
+    },
+    {
+      "q": "What are common mistakes in data-driven capital planning?",
+      "a": "Work orders closed without notes make it hard to see patterns, complaints recorded only by phone or in emails are easy to miss, and utility data that is not normalized for weather can be misleading. Standard categories for work orders, a single place to log complaints and regular reviews of the data help fix these problems."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

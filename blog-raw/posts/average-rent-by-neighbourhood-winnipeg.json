@@ -64,7 +64,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Winnipeg rent and renovation questions",
+  "faqs": [
+    {
+      "q": "What is the average rent in St. Boniface, Winnipeg?",
+      "a": "In August 2026, St. Boniface had the lowest average asking rent for an unfurnished one-bedroom in liv.rent's monthly rent reports, at $1,301, while South Winnipeg had the highest, at $1,369. That gap moves from month to month, so use it as a guide and not as a revenue forecast."
+    },
+    {
+      "q": "Should rental renovations in Winnipeg differ by neighbourhood?",
+      "a": "Yes. A St. Boniface unit does not need to look like a new South Winnipeg building; it needs to look better than the units renters are comparing it with. Typical scope in a higher-rent submarket is full paint, durable flooring and new interior doors and hardware; in a lower-rent one, a paint refresh, targeted repairs and common-area improvements."
+    },
+    {
+      "q": "Can a Manitoba landlord raise the rent after renovating a unit between tenants?",
+      "a": "It depends. For a regulated unit in a complex of four or more, new-tenant rent is capped at the average for similar units in the complex; in a complex of three or fewer, the landlord picks the rent. Exempt units sit outside this rule. Have the Manitoba Residential Tenancies Branch confirm how the rules apply to your building."
+    },
+    {
+      "q": "Should you test for lead and asbestos before painting an older rental unit?",
+      "a": "Yes. Health Canada says a home built before 1960 probably has lead-based paint and warns against sanders and heat guns on it, and it lists plaster, paint and spackling among materials that may contain asbestos. Test before you sand or patch, and fix the cause of water stains or cracked plaster rather than painting over them."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

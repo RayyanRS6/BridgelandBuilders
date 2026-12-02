@@ -48,7 +48,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Medical clinic space questions",
+  "faqs": [
+    {
+      "q": "Where are Manitoba's new clinics in Winnipeg?",
+      "a": "In early November 2026, the province's New Clinics Are Open list for Winnipeg included the Misericordia Health Centre Minor Injury and Illness Clinic at 99 Cornish Avenue, the Minor Treatment Clinic at Health Sciences Centre, 700 William Avenue, and extended-hours primary care clinics at Grace, Concordia and Victoria hospitals. Hours can change, so check the province's page."
+    },
+    {
+      "q": "What's involved in converting retail or office space into a medical clinic?",
+      "a": "It typically involves interior demolition of existing fit-outs, new layouts with exam rooms, treatment rooms, waiting areas and staff spaces, cleanable flooring such as sheet vinyl or commercial LVP, durable, cleanable paint, wider doors and accessible entrances, and plumbing, electrical and ventilation work. A change of use means a building permit application first, then an occupancy permit."
+    },
+    {
+      "q": "How should a clinic be designed for evening and weekend hours?",
+      "a": "Clinics open evenings and weekends need extra attention to security, with well-lit entrances, secure doors and controlled access after hours. They also need finishes that withstand more hours of use, clear signage for patients unfamiliar with the clinic, and waiting areas that work for longer waits."
+    },
+    {
+      "q": "What should landlords check before leasing space to a medical clinic in Winnipeg?",
+      "a": "Confirm zoning and permitted uses, check accessibility at entrances, washrooms and corridors, plan for plumbing in exam rooms and assess finishes for cleanability. Budget realistically, since exam-room plumbing, power and ventilation can go beyond a standard office fit-out, and allow time for permits and specialty trades. Have a lawyer review the lease, and confirm permits with the City."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

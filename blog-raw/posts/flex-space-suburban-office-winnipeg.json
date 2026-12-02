@@ -43,7 +43,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Flex and suburban office questions",
+  "faqs": [
+    {
+      "q": "What is flex space, and what businesses is it good for?",
+      "a": "Flex space combines office areas with warehouse, workshop or showroom space under one roof. It can suit trades and service companies that need an office plus storage for vehicles and equipment, distributors and wholesalers with sales offices and inventory, professional services firms that want easy parking, and medical, dental and wellness providers who want accessible, ground-floor space."
+    },
+    {
+      "q": "How tight is office warehouse and industrial space in Winnipeg?",
+      "a": "Industrial space was tight in CBRE's Q3 2026 figures, with Winnipeg industrial availability at 3.1%, or 2.8% within city limits. That can keep pressure on space that offers both office and warehouse functions. CBRE also said future supply was focused on suburban flex-office, with Waters Business Park and The Refinery District in the pipeline."
+    },
+    {
+      "q": "Can an older suburban office building in Winnipeg be updated instead of building new?",
+      "a": "Often, yes. Not every suburban opportunity requires new construction, and many older office or light-industrial buildings can be updated. The work can include interior demolition after testing any suspect materials, new entrances and storefronts, flooring, painting and lighting, window and door replacements, and masonry repair. A conversion starts with a building and location that already exist."
+    },
+    {
+      "q": "What should a business consider before leasing suburban office space in Winnipeg?",
+      "a": "Calculate total occupancy cost, not just rent, because parking, utilities and commuting matter. Think about growth, including whether the space can expand or be partly subleased, and budget for fit-out. Check zoning and permits for your intended use; a change of use starts with a building permit application, then an occupancy permit."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

@@ -63,7 +63,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Portage Place redevelopment questions",
+  "faqs": [
+    {
+      "q": "What is being built in the Portage Place redevelopment?",
+      "a": "The plan includes a Red River Co-op grocery store expected to open in 2029, a health centre bringing clinical services downtown, and a 15-storey residential tower with about 40% of units designated affordable. That's according to Global News in June 2026 and earlier announcements; True North Real Estate Development leads the project."
+    },
+    {
+      "q": "When should owners near Portage Place plan façade upgrades?",
+      "a": "Owners should not wait until 2029. Portage Place's major components are years away, but façade projects take time to design, approve and schedule, and much of the work depends on Winnipeg's construction season. Planning over the winter lets work start in spring, with upgraded buildings ready as the area changes."
+    },
+    {
+      "q": "What does an exterior façade renovation include?",
+      "a": "Depending on the building, a façade project might include masonry repair and repointing, stucco repair and refinishing, window and entrance replacement, especially at street level, exterior painting of trim, storefronts and previously painted surfaces, and storefront upgrades. Façade work also protects the building, because water entering through failed masonry or windows causes interior damage."
+    },
+    {
+      "q": "What façade repair mistakes should building owners avoid?",
+      "a": "Sealing old brick with the wrong product can trap moisture and accelerate damage, and National Research Council guidance warns that masonry can spall if repointing mortar is stronger than the existing mortar, or isn't weaker than the brick or stone. Cosmetic cleaning without repairing failed joints only hides the problem."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

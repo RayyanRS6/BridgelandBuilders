@@ -9,7 +9,7 @@ export default {
   "excerpt": "Is your renovation a current expense or a capital cost? A plain-language look at CRA rules for Canadian businesses and landlords, with year-end tips.",
   "category": "Money & Rebates",
   "date": "2026-11-26",
-  "readMinutes": 4,
+  "readMinutes": 6,
   "image": {
     "base": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current",
     "widths": [

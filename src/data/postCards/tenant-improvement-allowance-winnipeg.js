@@ -9,7 +9,7 @@ export default {
   "excerpt": "How tenant improvement allowances work in Winnipeg office, retail and medical leases, three common TI structures and what to settle before signing.",
   "category": "Commercial",
   "date": "2026-11-05",
-  "readMinutes": 4,
+  "readMinutes": 5,
   "image": {
     "base": "/images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances",
     "widths": [

@@ -6,7 +6,7 @@
   "metaDescription": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
   "excerpt": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
   "date": "2026-11-26",
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "cats": [
     "Money & Rebates"
   ],
@@ -88,7 +88,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Efficiency Manitoba rebate questions",
+  "faqs": [
+    {
+      "q": "How much is the Efficiency Manitoba rebate for commercial windows?",
+      "a": "Under the Building Envelope Program, it is $150 x (1.6 - U-value) x window area in square metres, where U-value is for the whole assembly. Efficiency Manitoba's own example is 20 windows totalling 30 square metres with a U-value of 0.84, for an estimated incentive of $3,420. Products must also meet minimum thermal performance values."
+    },
+    {
+      "q": "What does Manitoba's commercial deep energy retrofit program pay?",
+      "a": "The Commercial Deep Energy Retrofit Program offers up to $12,000 toward energy modelling and a performance incentive of $2.25 to $6.00 per square foot, scaled to the percentage of energy saved. Projects in this program generally can't also claim prescriptive incentives from other Efficiency Manitoba programs for the planned upgrades, so choose your route before you apply."
+    },
+    {
+      "q": "Does Efficiency Manitoba help pay for a commercial energy audit?",
+      "a": "Yes. Efficiency Manitoba's Commercial Energy Audit Program covers up to 50% of an audit's cost, but the application must be approved before the on-site work. For larger projects, an energy assessment or energy model can show which upgrades save the most, and it's often part of the incentive process."
+    },
+    {
+      "q": "When is an Efficiency Manitoba commercial incentive paid?",
+      "a": "After the work is done, so plan to carry the full cost until then. Get written approval before you buy or install anything, complete the work while keeping invoices and specifications, then submit documentation for the incentive. Incentives and terms change, so confirm current details with Efficiency Manitoba before you finalize scope."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

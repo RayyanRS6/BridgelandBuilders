@@ -42,7 +42,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Restaurant and bar renovation questions",
+  "faqs": [
+    {
+      "q": "Do I need a permit to renovate a restaurant in Winnipeg?",
+      "a": "Often, yes. Many hospitality renovations in Winnipeg need City of Winnipeg building, plumbing or electrical permits. Changes to occupancy loads, exits, washrooms or kitchens may also involve fire or public health approvals, and floor plans for a food premises go for public health review before any construction or renovation."
+    },
+    {
+      "q": "Do I have to tell the liquor authority about a bar renovation in Manitoba?",
+      "a": "Yes, for major renovations. Serving alcohol takes a liquor service licence from the Liquor, Gaming and Cannabis Authority of Manitoba, and licensees must notify the authority of major renovations. Confirm the requirements early so approvals don't delay your reopening."
+    },
+    {
+      "q": "How do you phase a restaurant or bar renovation?",
+      "a": "Match each job to the downtime it needs. Painting, lighting and flooring sections can be done after close or on closed days, while a bar top, washroom fixtures or seating changes fit a short closure in a slow week. Kitchen work, layout changes and full washroom renovations suit a longer closure in your slowest period."
+    },
+    {
+      "q": "What upgrades make a big difference in a bar or café renovation?",
+      "a": "Bar and service areas, seating and layout, lighting and acoustics, washrooms, flooring, and entrances and patios are high-impact upgrades. A new bar top, back bar, lighting and better workflow behind the bar can improve service speed and guest experience, and durable, slip-resistant flooring stands up to boots, salt and spills through a Winnipeg winter."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

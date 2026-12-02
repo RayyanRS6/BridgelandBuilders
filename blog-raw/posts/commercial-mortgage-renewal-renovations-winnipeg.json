@@ -48,7 +48,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Renewal and sale questions",
+  "faqs": [
+    {
+      "q": "What renovations should you do before selling a commercial building in Winnipeg?",
+      "a": "It depends on who is likely to buy. Owner-occupiers may want move-in-ready space, while investors want leased income and low deferred maintenance. Developers may care more about land and zoning than finishes, so heavy renovation may not pay. Accessibility upgrades and flexible layouts can widen the buyer pool."
+    },
+    {
+      "q": "What should a commercial owner do 18 months before a mortgage renewal?",
+      "a": "Review leases, vacancies and building condition, and ask your lender what it will want to see. Get a building condition assessment if you don't have a recent one, since some lenders ask for one. By 12 months out, aim to have vacant-unit renovations, common-area upgrades and envelope repairs done."
+    },
+    {
+      "q": "Which renovations lower a commercial building's operating costs before a renewal?",
+      "a": "Windows, doors, air sealing and LED lighting can lower operating expenses, which matters because lenders and buyers usually look at net operating income: rent collected minus operating costs. For these energy items, Efficiency Manitoba commercial rebates may cover part of the cost, if the project qualifies and you have approval before the work starts."
+    },
+    {
+      "q": "How does deferred maintenance affect a commercial mortgage renewal in Winnipeg?",
+      "a": "Deferred maintenance can become a deduction from value, or a lender requirement, and lenders may look closely at older buildings. Clearing due-diligence issues such as masonry repairs, the exterior envelope and life-safety items can mean fewer lender conditions or price cuts. Talk to your lender, accountant or lawyer about your own renewal."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

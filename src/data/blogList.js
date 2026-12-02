@@ -36,7 +36,7 @@ export const BLOG_LIST = [
     "excerpt": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
     "category": "Money & Rebates",
     "date": "2026-11-26",
-    "readMinutes": 5,
+    "readMinutes": 6,
     "image": {
       "base": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial",
       "widths": [
@@ -67,7 +67,7 @@ export const BLOG_LIST = [
     "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
     "category": "Landlords & Property Managers",
     "date": "2026-11-26",
-    "readMinutes": 6,
+    "readMinutes": 7,
     "image": {
       "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
       "widths": [
@@ -98,7 +98,7 @@ export const BLOG_LIST = [
     "excerpt": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
     "category": "Winnipeg Market News",
     "date": "2026-11-26",
-    "readMinutes": 5,
+    "readMinutes": 7,
     "image": {
       "base": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats",
       "widths": [
@@ -129,7 +129,7 @@ export const BLOG_LIST = [
     "excerpt": "Is your renovation a current expense or a capital cost? A plain-language look at CRA rules for Canadian businesses and landlords, with year-end tips.",
     "category": "Money & Rebates",
     "date": "2026-11-26",
-    "readMinutes": 4,
+    "readMinutes": 6,
     "image": {
       "base": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current",
       "widths": [
@@ -160,7 +160,7 @@ export const BLOG_LIST = [
     "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
     "category": "Landlords & Property Managers",
     "date": "2026-11-19",
-    "readMinutes": 3,
+    "readMinutes": 5,
     "image": {
       "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
       "widths": [
@@ -191,7 +191,7 @@ export const BLOG_LIST = [
     "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
     "category": "Landlords & Property Managers",
     "date": "2026-11-19",
-    "readMinutes": 6,
+    "readMinutes": 8,
     "image": {
       "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
       "widths": [
@@ -222,7 +222,7 @@ export const BLOG_LIST = [
     "excerpt": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
     "category": "Winnipeg Market News",
     "date": "2026-11-19",
-    "readMinutes": 5,
+    "readMinutes": 6,
     "image": {
       "base": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50",
       "widths": [
@@ -253,7 +253,7 @@ export const BLOG_LIST = [
     "excerpt": "In October 2026, Winnipeg's average one-bedroom asking rent fell to $1,319, a third monthly dip. Why updated units compete and why flooring comes first.",
     "category": "Winnipeg Market News",
     "date": "2026-11-19",
-    "readMinutes": 5,
+    "readMinutes": 7,
     "image": {
       "base": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price",
       "widths": [
@@ -284,7 +284,7 @@ export const BLOG_LIST = [
     "excerpt": "Selling in Winnipeg? See which pre-listing renovations buyers notice, what inspectors flag, and what to skip before you list your home.",
     "category": "Permits & Planning",
     "date": "2026-11-12",
-    "readMinutes": 4,
+    "readMinutes": 5,
     "image": {
       "base": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg",
       "widths": [
@@ -315,7 +315,7 @@ export const BLOG_LIST = [
     "excerpt": "How Winnipeg buyers use a purchase plus improvements mortgage to renovate a fixer-upper, what lenders need, and how to get a realistic quote first.",
     "category": "Money & Rebates",
     "date": "2026-11-12",
-    "readMinutes": 4,
+    "readMinutes": 5,
     "image": {
       "base": "/images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage",
       "widths": [
@@ -346,7 +346,7 @@ export const BLOG_LIST = [
     "excerpt": "Winnipeg-area sales fell 10% in September while listings rose 14%. What that means for sellers, and why exterior work and curb appeal may matter more.",
     "category": "Winnipeg Market News",
     "date": "2026-11-12",
-    "readMinutes": 5,
+    "readMinutes": 6,
     "image": {
       "base": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september",
       "widths": [
@@ -377,7 +377,7 @@ export const BLOG_LIST = [
     "excerpt": "With more listings and pickier buyers, a reliable bench of trades, including professional painters, helps Winnipeg agents prepare homes for sale.",
     "category": "Hiring a Contractor",
     "date": "2026-11-12",
-    "readMinutes": 4,
+    "readMinutes": 5,
     "image": {
       "base": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate",
       "widths": [
@@ -408,7 +408,7 @@ export const BLOG_LIST = [
     "excerpt": "Why storefronts sit empty and the targeted retail renovations that can help Winnipeg landlords re-lease, from façades to vanilla box shells and permits.",
     "category": "Commercial",
     "date": "2026-11-05",
-    "readMinutes": 4,
+    "readMinutes": 5,
     "image": {
       "base": "/images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re",
       "widths": [

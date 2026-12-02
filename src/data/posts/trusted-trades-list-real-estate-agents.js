@@ -14,8 +14,8 @@ export default {
     "Hiring a Contractor"
   ],
   "date": "2026-11-12",
-  "updated": "2026-11-12",
-  "readMinutes": 4,
+  "updated": "2026-12-02",
+  "readMinutes": 5,
   "hero": null,
   "heroSrc": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-880.4e9b342c.webp",
   "heroSrcSet": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-480.2b9dda80.webp 480w, /images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-880.4e9b342c.webp 880w, /images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-1320.42030d4f.webp 1320w",
@@ -204,7 +204,25 @@ export default {
       "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Winnipeg Renovation Show: questions to ask contractors](/blog/winnipeg-renovation-show-questions-to-ask)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Trusted trades list questions",
+  "faqs": [
+    {
+      "q": "How should real estate agents vet trades before referring them in Winnipeg?",
+      "a": "Run WCB's clearance search, check the Companies Office, look up past job addresses in the City's permit search, confirm insurance and ask for references. It also helps to try a new trade on a simple job before recommending them widely, and to get feedback from clients after every job."
+    },
+    {
+      "q": "Should real estate agents disclose referral relationships with contractors?",
+      "a": "Yes. Agents should disclose relationships with any trades they refer, in line with their brokerage's rules, and let sellers choose by recommending more than one option where possible. They should make it clear the contract is between the seller and the trade, and should not take responsibility for the work."
+    },
+    {
+      "q": "What should agents look for in professional painters in Winnipeg before a listing?",
+      "a": "Look for proper preparation, meaning patching, sanding and priming, clean lines that look sharp in photos, and reliability, so photos and listing dates hold. A poor paint job can do more harm than good. On older homes, ask how the crew plans around lead paint, because Health Canada says a house built before 1960 probably has lead-based paint."
+    },
+    {
+      "q": "When should agents book trades for a spring listing in Winnipeg?",
+      "a": "Book early, because spring is usually a busy listing season and trades can book up early. Interior painting can be done over the winter, but exterior painting and masonry need to wait for warmer weather, so book those early for the first suitable weeks, usually in late spring."
+    }
+  ],
   "answer": "A trusted trades list is a short, vetted bench of painters, flooring installers, door and window installers, masons and general renovators that an agent can suggest to sellers before listing. With more listings and pickier buyers, it helps sellers get pre-listing work moving, as long as agents vet each trade, disclose referral relationships and let sellers choose.",
   "sources": [
     {
@@ -230,7 +248,7 @@ export default {
       "excerpt": "Selling in Winnipeg? See which pre-listing renovations buyers notice, what inspectors flag, and what to skip before you list your home.",
       "category": "Permits & Planning",
       "date": "2026-11-12",
-      "readMinutes": 4,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg",
         "widths": [
@@ -258,7 +276,7 @@ export default {
       "excerpt": "Winnipeg-area sales fell 10% in September while listings rose 14%. What that means for sellers, and why exterior work and curb appeal may matter more.",
       "category": "Winnipeg Market News",
       "date": "2026-11-12",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september",
         "widths": [

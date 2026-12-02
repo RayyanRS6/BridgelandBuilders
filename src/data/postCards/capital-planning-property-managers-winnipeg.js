@@ -9,7 +9,7 @@ export default {
   "excerpt": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
   "category": "Landlords & Property Managers",
   "date": "2026-11-05",
-  "readMinutes": 5,
+  "readMinutes": 6,
   "image": {
     "base": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how",
     "widths": [

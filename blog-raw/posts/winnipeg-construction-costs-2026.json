@@ -6,7 +6,7 @@
   "metaDescription": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
   "excerpt": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
   "date": "2026-11-26",
-  "updated": "2026-11-26",
+  "updated": "2026-12-02",
   "cats": [
     "Winnipeg Market News"
   ],
@@ -54,7 +54,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Construction cost questions",
+  "faqs": [
+    {
+      "q": "Which renovation materials are most exposed to tariffs in Winnipeg?",
+      "a": "As a rough read of tariff exposure, not published data, exposure is high for steel studs, framing and structural steel, aluminum window frames, storefronts and doors, and mechanical and electrical equipment. Fasteners and hardware are medium. Lumber, drywall and masonry materials are lower, while paint and flooring vary by product origin."
+    },
+    {
+      "q": "How can I protect a renovation budget from rising construction material prices in 2026?",
+      "a": "Lock in pricing early for high-exposure items and order long-lead items such as windows, storefront systems and specialty doors first. Consider Canadian-made alternatives, though not every product has an equivalent, keep scopes tight because a change order is usually priced at current prices, and book labour early, since spring can be a busy season."
+    },
+    {
+      "q": "What should I ask renovation contractors in Winnipeg when material prices are volatile?",
+      "a": "Ask how long the quote holds and what triggers a price change, which materials in the scope carry tariff risk, whether there are alternatives with lower exposure, who supplies the windows and doors and where they are made, and how cost increases on long-lead items are handled. Clear answers show how a contractor handles cost risk."
+    },
+    {
+      "q": "How much contingency should I budget for rising construction costs?",
+      "a": "There is no single right contingency figure. Older buildings and projects with significant metal or imported content call for more. A renewed trade agreement with the United States could ease pressure on metals and imported components, while further escalation could add to it. Owners do not need to predict such outcomes, but they should build flexibility into budgets."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

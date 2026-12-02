@@ -37,7 +37,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Commercial renovation process questions",
+  "faqs": [
+    {
+      "q": "Do commercial renovations in Winnipeg need a permit?",
+      "a": "Most commercial renovations in Winnipeg need a City of Winnipeg building permit, and many also need plumbing, electrical or mechanical permits, which are applied for by City-licensed contractors. For a change of use, the first step is a building permit application, then an occupancy permit, which has to be issued before you use the space."
+    },
+    {
+      "q": "Do you need an architect for a commercial renovation in Winnipeg?",
+      "a": "Sometimes. The City says structural work, life-safety changes and walls between tenants generally need a registered architect or professional engineer. Depending on the project, design may involve an architect, interior designer or engineer, with drawings developed far enough to price accurately and apply for permits. Ask whether your contractor prepares drawings or builds to ones you supply."
+    },
+    {
+      "q": "What should you expect during the construction stage of a commercial renovation?",
+      "a": "Typical stages are protection of finished areas and dust control; demolition, after asbestos testing in older buildings and any abatement needed; framing and mechanical, electrical and plumbing rough-ins; inspections; drywall, ceilings and finishes; then fixtures, millwork and equipment. You should get regular updates and a single point of contact."
+    },
+    {
+      "q": "Can a business stay open during a commercial renovation?",
+      "a": "It can. If your business stays open, work may be phased by area or done after hours. Your contractor should plan around customers, staff and other tenants, and keep exits, fire systems and washrooms usable."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

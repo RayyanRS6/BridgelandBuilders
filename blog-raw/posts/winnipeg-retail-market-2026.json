@@ -68,7 +68,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Winnipeg retail market questions",
+  "faqs": [
+    {
+      "q": "Where is Winnipeg retail growing in 2026?",
+      "a": "Retail Insider's February 2026 review found significant activity at Costco Westport, opened November 13, 2025; the Stockyards retail hub planned for the Water Tower District; Polo Park, with new tenants and about 3,700 rental units planned; St. Vital Centre, under new ownership; and Kildonan Place, with a $30-million redevelopment."
+    },
+    {
+      "q": "What do new retail tenants in Winnipeg expect from a space?",
+      "a": "National and regional retailers arriving in Winnipeg often expect a strong storefront with clear signage, glazing and entrances, a clean shell or turnkey space, durable flooring for heavy foot traffic, accessible entrances and washrooms that meet code, and a fast opening date, because a store earns nothing until it opens and rent may already be running."
+    },
+    {
+      "q": "How can Winnipeg landlords attract independent retail tenants?",
+      "a": "Offer a turnkey space, or recommend a contractor to deliver the fit-out, because independent and local retailers often lack the design standards and construction teams national chains bring. Delivering finished floors, painted walls, updated washrooms and a working storefront means the tenant only needs to add fixtures and signage."
+    },
+    {
+      "q": "How can landlords control retail renovation costs in Winnipeg?",
+      "a": "Standardize finishes across units to reduce cost and lead times, phase work so revenue starts sooner, choose durable materials that reduce future turnover costs, and get written scopes and quotes before committing to tenant allowances. Altus Group's 2026 Cost Guide insights say Winnipeg construction costs rose by 4% or more in 2025."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

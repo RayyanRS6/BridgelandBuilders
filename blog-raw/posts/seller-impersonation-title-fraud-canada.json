@@ -44,7 +44,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Seller impersonation and title fraud questions",
+  "faqs": [
+    {
+      "q": "Which properties do seller impersonation fraudsters target?",
+      "a": "Canadian Press reporting from January 2023 described fraudsters targeting properties with low or no mortgages, with some cases involving owners living abroad. They created fake identification in the owner's name and sometimes paid actors to list the property and push for a quick sale. Those cases were in Ontario and British Columbia; the story does not mention Manitoba."
+    },
+    {
+      "q": "How do real estate agents verify a seller to prevent title fraud?",
+      "a": "Start with your brokerage's procedures and your regulator's rules. Verify identity in person where possible, or through a trusted verification service, check title and ownership history for recent changes, and confirm contact details independently. For absentee owners, additional steps such as notarized documents or video verification may be required."
+    },
+    {
+      "q": "How can property managers spot renovation payment fraud?",
+      "a": "Watch for payment redirection, where a fraudster poses as a contractor and emails new banking details; fake contractors using a real company's name to take a deposit; and fake invoices for work that was never done. Match invoices to contracts and completed work before payment, and confirm banking changes by phone using a number already on file."
+    },
+    {
+      "q": "How do you verify a renovation contractor before paying in Winnipeg?",
+      "a": "Search the business name in the Manitoba Companies Office registry, ask for references and past job addresses you can look up in the City's permit search, and pull a clearance letter from WCB's public Clearance Request System. Ask for a certificate of liability insurance you can confirm with the insurer or broker."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

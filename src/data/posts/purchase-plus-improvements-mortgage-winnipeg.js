@@ -14,8 +14,8 @@ export default {
     "Money & Rebates"
   ],
   "date": "2026-11-12",
-  "updated": "2026-11-12",
-  "readMinutes": 4,
+  "updated": "2026-12-02",
+  "readMinutes": 5,
   "hero": null,
   "heroSrc": "/images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-880.c739b6f5.webp",
   "heroSrcSet": "/images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-480.719705a4.webp 480w, /images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-880.c739b6f5.webp 880w, /images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-1320.4f52ddd7.webp 1320w",
@@ -178,7 +178,25 @@ export default {
       "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [Home renovation financing options in Canada](/blog/home-renovation-financing-canada) · [Pre-Listing Renovations in Winnipeg: What to Fix First](/blog/pre-listing-renovations-winnipeg)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Purchase plus improvements questions",
+  "faqs": [
+    {
+      "q": "What is the maximum loan-to-value on a CMHC Improvement renovation mortgage?",
+      "a": "CMHC's 2025 fact sheet for its insured product, CMHC Improvement, lists up to 95% loan-to-value for owner-occupied homes with one or two units, 90% for three or four units, and 80% for non-owner-occupied rentals of two to four units. CMHC says additional conditions may apply and this information can change, so confirm the terms with your lender."
+    },
+    {
+      "q": "How does the contractor get paid on a purchase plus improvements mortgage?",
+      "a": "Usually from renovation funds the lender holds back at closing and releases once it confirms the work is done, sometimes with an inspection. Because that release can come after the work, ask how the contractor gets paid in the meantime and whether you'll need savings to carry the job until then."
+    },
+    {
+      "q": "Should you get a renovation quote before buying a fixer-upper in Winnipeg?",
+      "a": "Yes. Get the quote before you remove conditions: your offer should be conditional on financing and inspection, and that time can be used to have a contractor walk through and price the work. A purchase plus improvements mortgage also typically starts with a detailed contractor quote for the work before you buy."
+    },
+    {
+      "q": "What should you fix first in a Winnipeg fixer-upper?",
+      "a": "Start with the must-dos: foundation cracks, roof, electrical, plumbing, furnace and water in the basement. Windows, insulation, flooring and failing bathrooms are should-dos. Also watch for Winnipeg-specific issues: older homes on clay soil can show foundation movement, and character homes may have knob-and-tube wiring or asbestos-containing materials that need testing before demolition."
+    }
+  ],
   "answer": "A purchase plus improvements mortgage adds the cost of planned renovations to your mortgage, so you finance a fixer-upper and the work with one loan. The lender bases it on the home's value after the improvements, usually holds back the renovation funds, and releases them once the work is confirmed. Ask your lender or broker what applies.",
   "sources": [
     {

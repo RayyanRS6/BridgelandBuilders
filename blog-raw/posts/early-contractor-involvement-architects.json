@@ -43,7 +43,25 @@
       "accessed": "2026-11-04"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Early contractor involvement questions",
+  "faqs": [
+    {
+      "q": "What is early contractor involvement in construction?",
+      "a": "Early contractor involvement means bringing a contractor in during design, rather than at tender, so architects get real-world input while it is still cheap to change course. A good construction partner can give cost feedback, investigate existing conditions, advise on sequencing, flag long-lead and tariff-exposed items, and suggest alternatives that achieve the design intent at lower cost or risk."
+    },
+    {
+      "q": "How can architects bring a contractor in early on a project?",
+      "a": "There are several engagement models. Under a pre-construction services agreement, the contractor is paid for estimating, constructability reviews and investigations. Under construction management, the contractor is engaged through design and construction. A site walk against the drawings lets the contractor check them against the building and raise conflicts before work starts. Each has different implications for procurement and fees."
+    },
+    {
+      "q": "Is it worth paying for pre-construction services on a renovation?",
+      "a": "In a volatile market, paying for early contractor input can help protect the overall budget. Some clients see pre-construction services as an extra cost, but architects can point to the cost of redesign after a failed tender, the risk of hidden conditions in renovation work and the value of early ordering for long-lead items."
+    },
+    {
+      "q": "What should Winnipeg architects look for in a construction partner?",
+      "a": "Look for renovation experience, so the contractor understands existing-building risks, and multi-trade capability to price and deliver several scopes. Clear written pricing should set out the scope, allowances and how changes are priced. The contractor should respect design intent, suggesting alternatives without compromising the concept, and know Winnipeg permits, suppliers and conditions."
+    }
+  ],
   "blocks": [
     {
       "t": "h2",

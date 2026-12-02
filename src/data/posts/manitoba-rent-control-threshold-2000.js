@@ -14,8 +14,8 @@ export default {
     "Landlords & Property Managers"
   ],
   "date": "2026-11-26",
-  "updated": "2026-11-26",
-  "readMinutes": 6,
+  "updated": "2026-12-02",
+  "readMinutes": 7,
   "hero": null,
   "heroSrc": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-880.dcfebaa0.webp",
   "heroSrcSet": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-480.9867f566.webp 480w, /images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-880.dcfebaa0.webp 880w, /images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-1320.8b284eea.webp 1320w",
@@ -249,7 +249,25 @@ export default {
       "x": "**Related reading:** [Windows and exterior doors](/services/windows-and-doors) · [Basement suite rental income in Winnipeg](/blog/basement-suite-rental-income-winnipeg) · [Manitoba Rent Increase Guideline 2027: A Landlord's Guide](/blog/manitoba-rent-increase-guideline-2027)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Rent control threshold questions",
+  "faqs": [
+    {
+      "q": "Are newer rental buildings exempt from rent regulation in Manitoba?",
+      "a": "Yes, if the building was first occupied after March 7, 2005. Those units are exempt for 20 years from the first occupancy permit or first tenant, whichever came first. Social housing, government-run units, co-op units, non-profit life-lease units and approved rehabilitated units are also exempt from rent regulation. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "Is a unit renting for exactly $2,000 exempt from Manitoba rent control?",
+      "a": "Ask the Residential Tenancies Branch, because the wording differs. Under the regulation, the test is whether the rent payable on December 31 of the previous year was $2,000 or more; the Branch's FAQ says more than $2,000 a month as of December 31, 2026. The new threshold applies to rent increases taking effect on or after January 1, 2027."
+    },
+    {
+      "q": "Can renovations raise the turnover rent limit on a regulated unit in Manitoba?",
+      "a": "No. Upgrades don't change the turnover rent limits, but they can help a unit compete. Units that look fresh and well finished tend to lease more easily, while worn ones may need lower rents or concessions. In a regulated unit, a lower rent can become the base for capped future increases. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "What upgrades are worth doing when a Manitoba rental unit turns over?",
+      "a": "A turnover upgrade package can include full paint, interior doors and hardware, LVP flooring, trim and minor repairs, and a kitchen and bath refresh where needed. Bundled together and scheduled by one contractor, these upgrades leave one schedule to manage between tenancies. Check for asbestos before old flooring or plaster is disturbed."
+    }
+  ],
   "answer": "On January 1, 2027, Manitoba raises the rent threshold for exemption from rent guidelines from $1,670 to $2,000 a month, bringing more units under the 3% guideline. At turnover, the rent rule for regulated units depends on the building: complexes of four or more units are capped at the average of similar units, while smaller complexes can set the amount.",
   "sources": [
     {
@@ -330,7 +348,7 @@ export default {
       "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-19",
-      "readMinutes": 3,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
         "widths": [
@@ -358,7 +376,7 @@ export default {
       "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-19",
-      "readMinutes": 6,
+      "readMinutes": 8,
       "image": {
         "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
         "widths": [
@@ -386,7 +404,7 @@ export default {
       "excerpt": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-05",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how",
         "widths": [

@@ -110,7 +110,7 @@ export const BBB_ACCREDITED_SINCE = null;
 // us, decides whether it still holds, so re-check the profile monthly, with
 // REVIEW_STATS, and update this date: the SEO audit warns once it is over 35
 // days old (scripts/audit-seo.mjs), as it does for REVIEW_STATS.asOf.
-export const BBB_ACCREDITATION_CHECKED = '2026-11-05';
+export const BBB_ACCREDITATION_CHECKED = '2026-12-02';
 
 // Google Business Profile, confirmed by the owner 2026-10-13 (same listing:
 // ludocid 6390477049138999065). reviewUrl is Google's write-a-review form for
@@ -135,11 +135,11 @@ export const GBP = {
 // (competitor review: "a live Google review count and star rating"), so the
 // trust strip (src/components/TrustStrip.jsx) shows it as text with the count
 // and a link to the profile. Re-read the profile before changing a number,
-// and update asOf with it (last checked on Google Maps 2026-10-23).
+// and update asOf with it (last checked on Google Maps 2026-12-02).
 export const REVIEW_STATS = {
   rating: 5.0,
   count: 4,
-  asOf: '2026-10-23',
+  asOf: '2026-12-02',
   source: 'Google',
   url: GBP.mapsUrl,
 };

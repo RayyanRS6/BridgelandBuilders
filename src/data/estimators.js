@@ -39,6 +39,7 @@ export const PROJECT_ESTIMATORS = {
   'basement-suites': ESTIMATOR_URLS.basement,
   // General contracting and the additional services use the overall estimator.
   'general-contracting': ESTIMATOR_URLS.overall,
+  'accessibility-renovations': ESTIMATOR_URLS.overall,
   'windows-and-doors': ESTIMATOR_URLS.overall,
   'exterior-painting': ESTIMATOR_URLS.overall,
   'masonry-stucco': ESTIMATOR_URLS.overall,

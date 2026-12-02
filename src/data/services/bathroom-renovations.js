@@ -70,7 +70,7 @@ export default {
     { title: 'Powder room & guest bathroom', text: 'A two-piece powder room or a guest bath with a shower. Compact rooms need careful fixture placement, good lighting and a fan that actually clears the air.' },
     { title: 'Walk-in shower installation', text: 'A tiled walk-in shower with a sloped base, a waterproofing membrane and glass. A low or curbless entry is possible where the floor structure allows it.' },
     { title: 'Tub replacement or tub-to-shower', text: 'We can replace a bathtub with a new one, or convert a tub alcove into a walk-in shower where the drain and the space allow. If it’s your home’s only tub, think about whether you’ll miss it.' },
-    { title: 'Easier-access updates', text: 'We can add [wall blocking for grab bars](/blog/which-bathroom-remodel-upgrades-offer-the-best-return-on-investment-for-canadian-homeowners), a low-threshold shower, a comfort-height toilet and lever taps as part of a renovation, so the room stays easy to use as needs change.' },
+    { title: 'Easier-access updates', text: 'We can add [wall blocking for grab bars](/blog/which-bathroom-remodel-upgrades-offer-the-best-return-on-investment-for-canadian-homeowners), a low-threshold shower, a comfort-height toilet and lever taps as part of a renovation, so the room stays easy to use as needs change. See our [accessibility renovations](/services/accessibility-renovations) for grab bars and ramps on their own.' },
   ],
 
   local: {
@@ -141,7 +141,7 @@ export default {
       `Bathroom renovations in Winnipeg with proper waterproofing under the tile. Most take ${TIMELINES.bathroom.short}. Start with a free on-site visit and a written quote.`,
     serviceType: 'Bathroom renovation',
     primaryKeyword: 'bathroom renovation Winnipeg',
-    updated: '2026-10-23',
+    updated: '2026-12-02',
   },
 
   // Live pages only are shown; drafts appear when they launch.

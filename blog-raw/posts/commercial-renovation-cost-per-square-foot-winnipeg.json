@@ -33,7 +33,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Commercial renovation cost questions",
+  "faqs": [
+    {
+      "q": "Which types of commercial renovation cost the most per square foot in Winnipeg?",
+      "a": "Restaurants sit at the top of a rough general order, not published data, followed by medical or dental clinics, retail fit-outs, office fit-outs and, at the lower end, cosmetic refreshes. Restaurants and clinics need far more plumbing, ventilation and specialty work than offices, though any one project can break that order."
+    },
+    {
+      "q": "What hidden costs should you budget for in a Winnipeg commercial renovation?",
+      "a": "Plan for asbestos testing and abatement in older Winnipeg buildings before demolition, code upgrades the renovation triggers, such as accessibility, fire separations and exits, and electrical service upgrades for equipment-heavy uses. Add after-hours premiums if you can't close during the work, and set aside a contingency fund for surprises, with a larger one in older buildings."
+    },
+    {
+      "q": "How do you get an accurate quote for a commercial renovation in Winnipeg?",
+      "a": "Ask for a site visit, not just a phone estimate, and bring a clear brief: how many people, what rooms, what equipment and what hours you need to stay open. Share any drawings or photos of the existing space, compare line items, not just totals, and ask what's excluded, since design, permits, furniture, IT and signage are often separate."
+    },
+    {
+      "q": "How can you keep commercial renovation costs down?",
+      "a": "Reuse existing walls, ceilings and mechanical where possible, choose durable mid-range finishes over premium ones, keep plumbing fixtures near existing lines, and decide early to avoid mid-project changes. The schedule matters too: after-hours or phased work to keep a business open can cost more."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

@@ -14,8 +14,8 @@ export default {
     "Landlords & Property Managers"
   ],
   "date": "2026-11-19",
-  "updated": "2026-11-19",
-  "readMinutes": 3,
+  "updated": "2026-12-02",
+  "readMinutes": 5,
   "hero": null,
   "heroSrc": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-880.31f92b81.webp",
   "heroSrcSet": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-480.e5763651.webp 480w, /images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-880.31f92b81.webp 880w, /images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-1320.d0942f83.webp 1320w",
@@ -164,7 +164,25 @@ export default {
       "x": "**Related reading:** [Flooring installation service](/services/flooring) · [Basement suite rental income in Winnipeg](/blog/basement-suite-rental-income-winnipeg) · [Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter](/blog/winnipeg-rent-prices-falling-2026)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Winter turnover questions",
+  "faqs": [
+    {
+      "q": "When should a Manitoba landlord do a walk-through before a tenant moves out?",
+      "a": "Ideally 30 to 60 days before move-out, so damage and wear can be noted and materials ordered early. Manitoba limits when a landlord can enter, so get the tenant's agreement first, or give written notice where the rules allow it. The Residential Tenancies Branch can explain what applies."
+    },
+    {
+      "q": "What flooring should replace worn carpet in a Winnipeg rental unit?",
+      "a": "Replace worn carpet with luxury vinyl plank. It handles salt, slush and boots better and can last through multiple turns. In older buildings, test old tile and adhesive for asbestos before they come up."
+    },
+    {
+      "q": "Can you renovate a rental unit in winter in Winnipeg?",
+      "a": "Yes, for interior work. Winter is a good time for kitchens, bathrooms, flooring and paint, because the work is indoors and less affected by the cold. Save exterior work like masonry, painting and siding for the warmer months. Appliances, windows, doors and custom counters can be slow to arrive in winter, so order them early."
+    },
+    {
+      "q": "What should Winnipeg property managers fix in common areas before winter showings?",
+      "a": "Keep entrances clear of snow and ice and well lit, use durable entry mats, clean salt stains on lobby floors, and repair damaged entry doors, mailboxes and hallway flooring. Prospects judge the building before they see the unit."
+    }
+  ],
   "answer": "A winter unit turnover checklist starts before the resident moves out: walk the unit early, book trades and order long-lead items. Then fix heat and drafts first, followed by paint, flooring, kitchen and bath touch-ups, lighting and safety items. Standardized finishes and back-to-back trades help keep the turn short.",
   "sources": [
     {
@@ -185,7 +203,7 @@ export default {
       "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-26",
-      "readMinutes": 6,
+      "readMinutes": 7,
       "image": {
         "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
         "widths": [
@@ -213,7 +231,7 @@ export default {
       "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-19",
-      "readMinutes": 6,
+      "readMinutes": 8,
       "image": {
         "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
         "widths": [
@@ -241,7 +259,7 @@ export default {
       "excerpt": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-05",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how",
         "widths": [

@@ -6,7 +6,7 @@
   "metaDescription": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
   "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
   "date": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-02",
   "cats": [
     "Landlords & Property Managers"
   ],
@@ -34,7 +34,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Winter turnover questions",
+  "faqs": [
+    {
+      "q": "When should a Manitoba landlord do a walk-through before a tenant moves out?",
+      "a": "Ideally 30 to 60 days before move-out, so damage and wear can be noted and materials ordered early. Manitoba limits when a landlord can enter, so get the tenant's agreement first, or give written notice where the rules allow it. The Residential Tenancies Branch can explain what applies."
+    },
+    {
+      "q": "What flooring should replace worn carpet in a Winnipeg rental unit?",
+      "a": "Replace worn carpet with luxury vinyl plank. It handles salt, slush and boots better and can last through multiple turns. In older buildings, test old tile and adhesive for asbestos before they come up."
+    },
+    {
+      "q": "Can you renovate a rental unit in winter in Winnipeg?",
+      "a": "Yes, for interior work. Winter is a good time for kitchens, bathrooms, flooring and paint, because the work is indoors and less affected by the cold. Save exterior work like masonry, painting and siding for the warmer months. Appliances, windows, doors and custom counters can be slow to arrive in winter, so order them early."
+    },
+    {
+      "q": "What should Winnipeg property managers fix in common areas before winter showings?",
+      "a": "Keep entrances clear of snow and ice and well lit, use durable entry mats, clean salt stains on lobby floors, and repair damaged entry doors, mailboxes and hallway flooring. Prospects judge the building before they see the unit."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

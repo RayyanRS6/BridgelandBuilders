@@ -57,7 +57,25 @@
       "accessed": "2026-11-05"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Commercial contractor vetting questions",
+  "faqs": [
+    {
+      "q": "How do I find commercial contractors in Winnipeg?",
+      "a": "Start with referrals from property managers, commercial real estate agents, architects and other business owners who renovated recently; a referral from someone with a similar project is still the best starting point. You can also search your project type plus Winnipeg, looking past the ads, and check the member lists of local construction and home builders' associations."
+    },
+    {
+      "q": "Can I use ChatGPT to find a commercial renovation contractor?",
+      "a": "You can use it for names, but not as a recommendation. Tools like ChatGPT can suggest names, but they draw on what's publicly written online, so treat their suggestions as a starting list and verify everything. Ask for references and run public-record checks, such as the Manitoba Companies Office registry."
+    },
+    {
+      "q": "Why check a commercial contractor's WCB clearance and insurance in Manitoba?",
+      "a": "If you hire a firm that isn't in good standing, you might be liable for its assessment costs, WCB Manitoba warns. Pull a clearance letter from WCB's public Clearance Request System before work starts and before each payment. Ask for a certificate of insurance naming you as certificate holder, and confirm it with the insurer or broker."
+    },
+    {
+      "q": "What should I ask a commercial renovation contractor before signing?",
+      "a": "Ask how they will keep your business open during construction, what permits you will need and how long review usually takes, what surprises they typically find in buildings like yours, and who your single point of contact on site will be. Also ask how many commercial jobs like yours they've finished recently."
+    }
+  ],
   "blocks": [
     {
       "t": "p",

@@ -14,8 +14,8 @@ export default {
     "Commercial"
   ],
   "date": "2026-11-05",
-  "updated": "2026-11-05",
-  "readMinutes": 6,
+  "updated": "2026-12-02",
+  "readMinutes": 7,
   "hero": null,
   "heroSrc": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-880.c87d25f3.webp",
   "heroSrcSet": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-480.3b109ed7.webp 480w, /images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-880.c87d25f3.webp 880w, /images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-1320.7228bc67.webp 1320w",
@@ -247,7 +247,25 @@ export default {
       "x": "**Related reading:** [Interior demolition in Winnipeg](/services/demolition) · [Asbestos testing before renovating in Manitoba](/blog/asbestos-testing-before-renovating-manitoba)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Commercial demolition questions",
+  "faqs": [
+    {
+      "q": "What is the difference between an interior strip-out and selective demolition?",
+      "a": "An interior strip-out removes fit-outs, ceilings and finishes, typically on office floors and in retail units. Selective demolition removes specific elements while protecting others, typically in occupied buildings or spaces keeping some finishes. Demolishing a whole building or part of one is different work, with its own permit and licence rules."
+    },
+    {
+      "q": "Should landlords strip out vacant commercial space before leasing it?",
+      "a": "It can be worth it for space likely to be re-leased in a different configuration. Tenants can see the space's potential rather than the previous tenant's layout, the tenant's fit-out can start sooner, conditions are known before lease terms are set, and tenant allowance budgets are more accurate. The trade-off is the upfront cost."
+    },
+    {
+      "q": "How much notice is needed before asbestos work in Manitoba?",
+      "a": "The employer or the owner must notify Manitoba Workplace Safety and Health 5 to 10 days before work that may release asbestos-containing material, and an employer can't start until the work has a serial number. The Province says asbestos-containing material was used in buildings built or renovated before 1990, so have suspect materials tested before they are disturbed."
+    },
+    {
+      "q": "What approvals does removing a load-bearing wall need in a Winnipeg commercial space?",
+      "a": "It needs drawings sealed by an architect or engineer: the City of Winnipeg's commercial permit form says any change to a building's structural systems needs them. The renovation may also need a building permit, since the City says construction projects on commercial properties need permits. Confirm how the rules apply to your project with the City."
+    }
+  ],
   "answer": "Commercial interior demolition, or a strip-out, removes a previous tenant's walls, ceilings, flooring and fixtures so the next stage starts clean. In Winnipeg, removing only interior components is not a demolition under City rules, though the renovation may need a building permit. Test older materials first: asbestos work needs provincial notice and specialists.",
   "sources": [
     {

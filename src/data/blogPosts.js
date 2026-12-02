@@ -33,8 +33,8 @@ export const BLOG_POSTS = [
       "Money & Rebates"
     ],
     "date": "2026-11-26",
-    "updated": "2026-11-26",
-    "readMinutes": 5,
+    "updated": "2026-12-02",
+    "readMinutes": 6,
     "hero": null,
     "heroSrc": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-880.1d10ae70.webp",
     "heroSrcSet": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-480.e945bac0.webp 480w, /images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-880.1d10ae70.webp 880w, /images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial-1320.a0b2a03d.webp 1320w",
@@ -300,7 +300,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Windows and doors installation](/services/windows-and-doors) · [Home insulation rebates in Manitoba](/blog/insulation-rebates-during-a-renovation-manitoba)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Efficiency Manitoba rebate questions",
+    "faqs": [
+      {
+        "q": "How much is the Efficiency Manitoba rebate for commercial windows?",
+        "a": "Under the Building Envelope Program, it is $150 x (1.6 - U-value) x window area in square metres, where U-value is for the whole assembly. Efficiency Manitoba's own example is 20 windows totalling 30 square metres with a U-value of 0.84, for an estimated incentive of $3,420. Products must also meet minimum thermal performance values."
+      },
+      {
+        "q": "What does Manitoba's commercial deep energy retrofit program pay?",
+        "a": "The Commercial Deep Energy Retrofit Program offers up to $12,000 toward energy modelling and a performance incentive of $2.25 to $6.00 per square foot, scaled to the percentage of energy saved. Projects in this program generally can't also claim prescriptive incentives from other Efficiency Manitoba programs for the planned upgrades, so choose your route before you apply."
+      },
+      {
+        "q": "Does Efficiency Manitoba help pay for a commercial energy audit?",
+        "a": "Yes. Efficiency Manitoba's Commercial Energy Audit Program covers up to 50% of an audit's cost, but the application must be approved before the on-site work. For larger projects, an energy assessment or energy model can show which upgrades save the most, and it's often part of the incentive process."
+      },
+      {
+        "q": "When is an Efficiency Manitoba commercial incentive paid?",
+        "a": "After the work is done, so plan to carry the full cost until then. Get written approval before you buy or install anything, complete the work while keeping invoices and specifications, then submit documentation for the incentive. Incentives and terms change, so confirm current details with Efficiency Manitoba before you finalize scope."
+      }
+    ],
     "answer": "Efficiency Manitoba commercial rebates come through several programs. The Building Envelope Program pays by formula for windows, glazed doors and insulation, and the Commercial Deep Energy Retrofit Program supports projects that cut energy use by at least 20%. Other programs cover lighting and HVAC. Get approval before you buy or install, and check that your contractor is registered.",
     "sources": [
       {
@@ -382,8 +400,8 @@ export const BLOG_POSTS = [
       "Landlords & Property Managers"
     ],
     "date": "2026-11-26",
-    "updated": "2026-11-26",
-    "readMinutes": 6,
+    "updated": "2026-12-02",
+    "readMinutes": 7,
     "hero": null,
     "heroSrc": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-880.dcfebaa0.webp",
     "heroSrcSet": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-480.9867f566.webp 480w, /images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-880.dcfebaa0.webp 880w, /images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control-1320.8b284eea.webp 1320w",
@@ -618,7 +636,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Windows and exterior doors](/services/windows-and-doors) · [Basement suite rental income in Winnipeg](/blog/basement-suite-rental-income-winnipeg) · [Manitoba Rent Increase Guideline 2027: A Landlord's Guide](/blog/manitoba-rent-increase-guideline-2027)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Rent control threshold questions",
+    "faqs": [
+      {
+        "q": "Are newer rental buildings exempt from rent regulation in Manitoba?",
+        "a": "Yes, if the building was first occupied after March 7, 2005. Those units are exempt for 20 years from the first occupancy permit or first tenant, whichever came first. Social housing, government-run units, co-op units, non-profit life-lease units and approved rehabilitated units are also exempt from rent regulation. Confirm with the Residential Tenancies Branch."
+      },
+      {
+        "q": "Is a unit renting for exactly $2,000 exempt from Manitoba rent control?",
+        "a": "Ask the Residential Tenancies Branch, because the wording differs. Under the regulation, the test is whether the rent payable on December 31 of the previous year was $2,000 or more; the Branch's FAQ says more than $2,000 a month as of December 31, 2026. The new threshold applies to rent increases taking effect on or after January 1, 2027."
+      },
+      {
+        "q": "Can renovations raise the turnover rent limit on a regulated unit in Manitoba?",
+        "a": "No. Upgrades don't change the turnover rent limits, but they can help a unit compete. Units that look fresh and well finished tend to lease more easily, while worn ones may need lower rents or concessions. In a regulated unit, a lower rent can become the base for capped future increases. Confirm with the Residential Tenancies Branch."
+      },
+      {
+        "q": "What upgrades are worth doing when a Manitoba rental unit turns over?",
+        "a": "A turnover upgrade package can include full paint, interior doors and hardware, LVP flooring, trim and minor repairs, and a kitchen and bath refresh where needed. Bundled together and scheduled by one contractor, these upgrades leave one schedule to manage between tenancies. Check for asbestos before old flooring or plaster is disturbed."
+      }
+    ],
     "answer": "On January 1, 2027, Manitoba raises the rent threshold for exemption from rent guidelines from $1,670 to $2,000 a month, bringing more units under the 3% guideline. At turnover, the rent rule for regulated units depends on the building: complexes of four or more units are capped at the average of similar units, while smaller complexes can set the amount.",
     "sources": [
       {
@@ -705,8 +741,8 @@ export const BLOG_POSTS = [
       "Winnipeg Market News"
     ],
     "date": "2026-11-26",
-    "updated": "2026-11-26",
-    "readMinutes": 5,
+    "updated": "2026-12-02",
+    "readMinutes": 7,
     "hero": null,
     "heroSrc": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-880.8398ad81.webp",
     "heroSrcSet": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-480.0ebb315d.webp 480w, /images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-880.8398ad81.webp 880w, /images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats-1320.686a91ea.webp 1320w",
@@ -950,7 +986,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [The biggest cost factors in commercial renovation](/blog/the-biggest-cost-factors-in-commercial-renovation-projects)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Construction cost questions",
+    "faqs": [
+      {
+        "q": "Which renovation materials are most exposed to tariffs in Winnipeg?",
+        "a": "As a rough read of tariff exposure, not published data, exposure is high for steel studs, framing and structural steel, aluminum window frames, storefronts and doors, and mechanical and electrical equipment. Fasteners and hardware are medium. Lumber, drywall and masonry materials are lower, while paint and flooring vary by product origin."
+      },
+      {
+        "q": "How can I protect a renovation budget from rising construction material prices in 2026?",
+        "a": "Lock in pricing early for high-exposure items and order long-lead items such as windows, storefront systems and specialty doors first. Consider Canadian-made alternatives, though not every product has an equivalent, keep scopes tight because a change order is usually priced at current prices, and book labour early, since spring can be a busy season."
+      },
+      {
+        "q": "What should I ask renovation contractors in Winnipeg when material prices are volatile?",
+        "a": "Ask how long the quote holds and what triggers a price change, which materials in the scope carry tariff risk, whether there are alternatives with lower exposure, who supplies the windows and doors and where they are made, and how cost increases on long-lead items are handled. Clear answers show how a contractor handles cost risk."
+      },
+      {
+        "q": "How much contingency should I budget for rising construction costs?",
+        "a": "There is no single right contingency figure. Older buildings and projects with significant metal or imported content call for more. A renewed trade agreement with the United States could ease pressure on metals and imported components, while further escalation could add to it. Owners do not need to predict such outcomes, but they should build flexibility into budgets."
+      }
+    ],
     "answer": "Altus Group said in April 2026 that metals are the main material pressure on Winnipeg construction costs, and it ties that nationally to US tariffs and trade uncertainty. It says Winnipeg costs rose by 4% or more in 2025. Mechanical and electrical materials depend on metals, wood has been stable, and labour costs are rising with inflation.",
     "sources": [
       {
@@ -997,8 +1051,8 @@ export const BLOG_POSTS = [
       "Money & Rebates"
     ],
     "date": "2026-11-26",
-    "updated": "2026-11-26",
-    "readMinutes": 4,
+    "updated": "2026-12-02",
+    "readMinutes": 6,
     "hero": null,
     "heroSrc": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-880.14580032.webp",
     "heroSrcSet": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-480.67bec0c5.webp 480w, /images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-880.14580032.webp 880w, /images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-1320.6c4c4540.webp 1320w",
@@ -1185,7 +1239,29 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Commercial renovations](/services/commercial-renovations) · [Home renovation grants and tax credits in Manitoba](/blog/manitoba-renovation-tax-credits-rebates) · [Bank of Canada Rate Hike: What 2.50% Means for Renovations](/blog/bank-of-canada-rate-hike-renovation-budgets)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Renovation tax questions",
+    "faqs": [
+      {
+        "q": "How does the CRA decide if a renovation is a capital expense?",
+        "a": "The Canada Revenue Agency's rental income guide uses four tests: whether the expense gives a lasting benefit, whether it maintains or improves the property, whether it's for a part of the property or a separate asset, and its value relative to the property, which isn't decisive on its own. Confirm your situation with your accountant."
+      },
+      {
+        "q": "Which capital cost allowance classes apply to renovations?",
+        "a": "Classes that can apply include Class 1, for most buildings acquired after 1987 unless they belong in another class; Class 13, for many capital improvements a tenant makes to leased property; and Class 8, for furniture, household appliances, some fixtures and machinery. First-year deduction rules have changed several times in recent years, so ask your accountant."
+      },
+      {
+        "q": "Are repairs to make a newly bought rental property fit for use a capital expense?",
+        "a": "Yes. Repairs that put a used property you just acquired into suitable condition for use are capital, and capital costs are generally deducted over time through capital cost allowance (CCA). You can't use CCA to create or increase a rental loss. Confirm your situation with your accountant."
+      },
+      {
+        "q": "Can you claim GST input tax credits on renovations?",
+        "a": "If you're a GST registrant, you can generally recover the GST paid on renovations related to your commercial activities, including commercial rentals. Long-term residential rents (one month or more) are exempt, so you generally can't claim credits on costs for those units. Capital real property has its own rules, so ask your accountant."
+      },
+      {
+        "q": "Do contractors charge Manitoba Retail Sales Tax on renovations?",
+        "a": "Manitoba Finance says contractors should not charge Retail Sales Tax (RST) on their billings for construction, installation, maintenance or repair of real property. They pay RST on their materials. Other goods and work can be taxed differently, and input tax credits recover GST, not RST, so ask your accountant."
+      }
+    ],
     "answer": "A repair that restores something to its original condition is usually a current expense, generally deducted in the year you incur it. An improvement that gives a lasting benefit or makes the property better than before is usually capital, generally deducted over time through capital cost allowance. This is general information: confirm yours with your accountant.",
     "sources": [
       {
@@ -1222,8 +1298,8 @@ export const BLOG_POSTS = [
       "Landlords & Property Managers"
     ],
     "date": "2026-11-19",
-    "updated": "2026-11-19",
-    "readMinutes": 3,
+    "updated": "2026-12-02",
+    "readMinutes": 5,
     "hero": null,
     "heroSrc": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-880.31f92b81.webp",
     "heroSrcSet": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-480.e5763651.webp 480w, /images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-880.31f92b81.webp 880w, /images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-1320.d0942f83.webp 1320w",
@@ -1373,7 +1449,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Flooring installation service](/services/flooring) · [Basement suite rental income in Winnipeg](/blog/basement-suite-rental-income-winnipeg) · [Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter](/blog/winnipeg-rent-prices-falling-2026)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Winter turnover questions",
+    "faqs": [
+      {
+        "q": "When should a Manitoba landlord do a walk-through before a tenant moves out?",
+        "a": "Ideally 30 to 60 days before move-out, so damage and wear can be noted and materials ordered early. Manitoba limits when a landlord can enter, so get the tenant's agreement first, or give written notice where the rules allow it. The Residential Tenancies Branch can explain what applies."
+      },
+      {
+        "q": "What flooring should replace worn carpet in a Winnipeg rental unit?",
+        "a": "Replace worn carpet with luxury vinyl plank. It handles salt, slush and boots better and can last through multiple turns. In older buildings, test old tile and adhesive for asbestos before they come up."
+      },
+      {
+        "q": "Can you renovate a rental unit in winter in Winnipeg?",
+        "a": "Yes, for interior work. Winter is a good time for kitchens, bathrooms, flooring and paint, because the work is indoors and less affected by the cold. Save exterior work like masonry, painting and siding for the warmer months. Appliances, windows, doors and custom counters can be slow to arrive in winter, so order them early."
+      },
+      {
+        "q": "What should Winnipeg property managers fix in common areas before winter showings?",
+        "a": "Keep entrances clear of snow and ice and well lit, use durable entry mats, clean salt stains on lobby floors, and repair damaged entry doors, mailboxes and hallway flooring. Prospects judge the building before they see the unit."
+      }
+    ],
     "answer": "A winter unit turnover checklist starts before the resident moves out: walk the unit early, book trades and order long-lead items. Then fix heat and drafts first, followed by paint, flooring, kitchen and bath touch-ups, lighting and safety items. Standardized finishes and back-to-back trades help keep the turn short.",
     "sources": [
       {
@@ -1400,8 +1494,8 @@ export const BLOG_POSTS = [
       "Landlords & Property Managers"
     ],
     "date": "2026-11-19",
-    "updated": "2026-11-19",
-    "readMinutes": 6,
+    "updated": "2026-12-02",
+    "readMinutes": 8,
     "hero": null,
     "heroSrc": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-880.00c30be1.webp",
     "heroSrcSet": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-480.c1b743ab.webp 480w, /images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-880.00c30be1.webp 880w, /images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-1320.3f007b2b.webp 1320w",
@@ -1607,7 +1701,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Secondary suite rules in Winnipeg](/blog/secondary-suite-rules-winnipeg) · [Manitoba's $2,000 Rent Control Threshold: What Changes](/blog/manitoba-rent-control-threshold-2000)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Rent increase guideline questions",
+    "faqs": [
+      {
+        "q": "How much notice do Manitoba landlords need to give for a rent increase?",
+        "a": "At least three months, in writing. For a January 1, 2027 increase, notice was due by September 30, 2026. Rent generally can be raised only once every 12 months, and exempt units still follow both rules. Confirm with the Residential Tenancies Branch."
+      },
+      {
+        "q": "How much of a renovation can count toward an above-guideline rent increase in Manitoba?",
+        "a": "Since October 30, 2026, only 20%, 15%, 10% or 7.5% of a capital cost can count, depending on the item. You can only claim costs already paid or billed, and you can't apply because you plan to do work. Since October 20, 2026, tenants pay none of a proposed above-guideline increase until the Residential Tenancies Branch issues an order."
+      },
+      {
+        "q": "Can a landlord make a tenant move out to renovate in Manitoba?",
+        "a": "Only if the work needs the unit vacant, and the landlord must give written notice to move. In Winnipeg that is currently 4 months, set from CMHC's fall vacancy rate, so it can change. The notice can't end a fixed-term agreement early, and the landlord pays reasonable moving expenses up to a set maximum. Confirm with the Residential Tenancies Branch."
+      },
+      {
+        "q": "Which renovations make financial sense for Manitoba landlords under rent control?",
+        "a": "Renovations that cut costs or reduce turnover. Windows, doors and weatherstripping can lower heating bills, durable flooring means fewer replacements over future turns, water-saving fixtures lower utility costs, and kitchen and bath refreshes at turnover support stronger leasing. Energy retrofits may qualify for Efficiency Manitoba incentives, but apply first."
+      }
+    ],
     "answer": "Manitoba's 2027 rent increase guideline is 3%, effective January 1, 2027. The exemption threshold rises from $1,670 to $2,000 a month, so more units fall under the guideline. Landlords can still apply for more, but only part of paid or billed capital costs counts, and that share was cut by 40% in October 2026.",
     "sources": [
       {
@@ -1704,8 +1816,8 @@ export const BLOG_POSTS = [
       "Winnipeg Market News"
     ],
     "date": "2026-11-19",
-    "updated": "2026-11-19",
-    "readMinutes": 5,
+    "updated": "2026-12-02",
+    "readMinutes": 6,
     "hero": null,
     "heroSrc": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-880.407886aa.webp",
     "heroSrcSet": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-480.3d9c756e.webp 480w, /images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-880.407886aa.webp 880w, /images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-1320.b4e1244f.webp 1320w",
@@ -1883,7 +1995,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Commercial renovations](/services/commercial-renovations) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) · [Winnipeg Construction Costs 2026: Tariffs, Metals, Labour](/blog/winnipeg-construction-costs-2026)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Rate hike and renovation budget questions",
+    "faqs": [
+      {
+        "q": "How much does a quarter-point rate hike add to a renovation loan?",
+        "a": "In a made-up illustration, not a quote, each quarter-point increase adds roughly $1,700 to $1,800 in interest over the term of a $250,000 loan fully repaid over five years. An interest-only loan would cost more, about $3,100. This is general information, not financial advice, so have your lender or accountant run your own numbers."
+      },
+      {
+        "q": "Should Winnipeg owners wait for construction costs to drop before renovating?",
+        "a": "Not necessarily: when inflation is above target, waiting may not make a project cheaper. Altus Group's 2026 Cost Guide insights say Winnipeg construction costs rose by 4% or more in 2025, with metals and mechanical and electrical components leading, and nationally Altus ties those increases to US tariffs and trade uncertainty."
+      },
+      {
+        "q": "Which renovations are still worth doing after the Bank of Canada raised rates to 2.50%?",
+        "a": "Do work that protects the asset first, such as masonry repair, failing windows and doors, and water intrusion, since deferral can cost more as damage spreads. Do revenue work, like unit turns and tenant improvements, where rent or occupancy gains are clear. Defer or phase cosmetic refreshes with no rent or retention case, unless they support a sale or lease-up."
+      },
+      {
+        "q": "What should you look for in a renovation contractor when interest rates are higher?",
+        "a": "Not necessarily the cheapest bidder. Look for a contractor that puts the full scope and price in writing, holds a realistic schedule, covers several trades and communicates early when something changes. When money costs more, change orders, schedule slips and rework directly erode returns, and every extra month of construction adds carrying cost and lost rent."
+      }
+    ],
     "answer": "The Bank of Canada raised its policy rate by 25 basis points to 2.50% on October 28, 2026, and left the door open to more. Borrowing for renovations can cost more, and construction costs could keep climbing. For Winnipeg owners, the response is not to stop investing in buildings, but to be more disciplined about which projects get funded.",
     "sources": [
       {
@@ -1930,8 +2060,8 @@ export const BLOG_POSTS = [
       "Winnipeg Market News"
     ],
     "date": "2026-11-19",
-    "updated": "2026-11-19",
-    "readMinutes": 5,
+    "updated": "2026-12-02",
+    "readMinutes": 7,
     "hero": null,
     "heroSrc": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-880.927c0815.webp",
     "heroSrcSet": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-480.cf54eca8.webp 480w, /images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-880.927c0815.webp 880w, /images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-1320.5912f5cc.webp 1320w",
@@ -2130,7 +2260,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Flooring installation in Winnipeg](/services/flooring) · [Winter Unit Turnover Checklist for Winnipeg Rentals](/blog/winter-unit-turnover-checklist-winnipeg)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Winnipeg rent questions",
+    "faqs": [
+      {
+        "q": "What is the average rent for a one-bedroom in Winnipeg?",
+        "a": "In liv.rent's October 2026 Winnipeg rent report, the average unfurnished one-bedroom asking rent was $1,319, down 0.1% month over month but still up 1.7% from a year earlier, and $34 below the July peak of $1,353. In liv.rent's August report, South Winnipeg was the most expensive area at $1,369 and St. Boniface the lowest at $1,301."
+      },
+      {
+        "q": "What flooring works best in Winnipeg rental units?",
+        "a": "For many rental units, luxury vinyl plank strikes a good balance of durability, appearance and cost. It is water-resistant, durable, fast to install and looks like wood, though the subfloor must be flat and quality varies by wear layer. It can also shorten future turns: instead of replacing carpet, the landlord cleans and moves on."
+      },
+      {
+        "q": "Can a Manitoba landlord charge a new tenant more after renovating?",
+        "a": "It depends on the building. In a complex of four or more units, a regulated unit's new tenant can't be charged more than the average rent of similar units, and upgrades won't lift it past that. With three units or fewer, the landlord sets the amount. Exempt units aren't covered. The Residential Tenancies Branch can confirm what applies."
+      },
+      {
+        "q": "Should Winnipeg landlords offer free rent or upgrade the unit instead?",
+        "a": "Upgrades can help avoid concessions. As an illustration only, not a quote, a month of free rent on a $1,319 unit costs roughly $1,300, money that could go toward flooring instead, so get a written quote to compare. Flooring is easiest to install in an empty unit, so plan scopes before a lease ends."
+      }
+    ],
     "answer": "Winnipeg one-bedroom asking rents slipped for three straight months to October 2026, by small amounts, and were still up 1.7% from a year earlier. With more supply, units have to compete. Landlords whose units photograph and show better are better placed to hold rents, and flooring is one of the most visible, durable ways to get there.",
     "sources": [
       {
@@ -2192,8 +2340,8 @@ export const BLOG_POSTS = [
       "Permits & Planning"
     ],
     "date": "2026-11-12",
-    "updated": "2026-11-12",
-    "readMinutes": 4,
+    "updated": "2026-12-02",
+    "readMinutes": 5,
     "hero": null,
     "heroSrc": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-880.5e2f392c.webp",
     "heroSrcSet": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-480.6abdd2e4.webp 480w, /images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-880.5e2f392c.webp 880w, /images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-1320.493990c1.webp 1320w",
@@ -2318,7 +2466,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Checking a Winnipeg home's permit history](/blog/check-permit-history-winnipeg-house) · [Winnipeg Housing Market, September 2026: Advice for Sellers](/blog/winnipeg-housing-market-september-2026)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Pre-listing renovation questions",
+    "faqs": [
+      {
+        "q": "Should I renovate the kitchen before selling my house in Winnipeg?",
+        "a": "A refresh, not a full remodel. New cabinet hardware, lighting, a faucet and possibly counters can update a kitchen without the cost and time of a full kitchen renovation. A major remodel right before selling takes time, and you may not get the full cost back at sale."
+      },
+      {
+        "q": "What home repairs should I make before selling in Winnipeg?",
+        "a": "Fix anything an inspector will write up, such as leaky taps, cracked tile, sticking doors, missing handrails and damaged caulking, because that removes easy negotiating points. Foundation cracks in older homes on clay soil are different: a crack that is widening, offset or leaking needs a structural engineer's assessment first."
+      },
+      {
+        "q": "What pre-listing renovations can I do in winter in Winnipeg?",
+        "a": "Do interior paint, flooring and fixture updates first, since they can happen any time. Exterior painting and masonry need warmer weather, so once the cold sets in, book that work for late spring. If you list before then, price the home to reflect any visible exterior wear."
+      },
+      {
+        "q": "Are lead paint and asbestos a concern when fixing up an older Winnipeg house to sell?",
+        "a": "Yes, in older homes. Health Canada says a house built before 1960 probably has lead-based paint, and it warns against removing that paint with sanders or heat guns. Older floor tiles may contain asbestos, so have them tested before anyone lifts them."
+      }
+    ],
     "answer": "Fix what an inspector would write up first, then what buyers see in photos: fresh neutral paint, worn flooring, small kitchen and bathroom updates, a tired front door or failed window seals, and the entry. Skip major remodels and bold finishes, and make sure any work that needs a permit has one.",
     "sources": [
       {
@@ -2345,8 +2511,8 @@ export const BLOG_POSTS = [
       "Money & Rebates"
     ],
     "date": "2026-11-12",
-    "updated": "2026-11-12",
-    "readMinutes": 4,
+    "updated": "2026-12-02",
+    "readMinutes": 5,
     "hero": null,
     "heroSrc": "/images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-880.c739b6f5.webp",
     "heroSrcSet": "/images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-480.719705a4.webp 480w, /images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-880.c739b6f5.webp 880w, /images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-1320.4f52ddd7.webp 1320w",
@@ -2510,7 +2676,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [Home renovation financing options in Canada](/blog/home-renovation-financing-canada) · [Pre-Listing Renovations in Winnipeg: What to Fix First](/blog/pre-listing-renovations-winnipeg)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Purchase plus improvements questions",
+    "faqs": [
+      {
+        "q": "What is the maximum loan-to-value on a CMHC Improvement renovation mortgage?",
+        "a": "CMHC's 2025 fact sheet for its insured product, CMHC Improvement, lists up to 95% loan-to-value for owner-occupied homes with one or two units, 90% for three or four units, and 80% for non-owner-occupied rentals of two to four units. CMHC says additional conditions may apply and this information can change, so confirm the terms with your lender."
+      },
+      {
+        "q": "How does the contractor get paid on a purchase plus improvements mortgage?",
+        "a": "Usually from renovation funds the lender holds back at closing and releases once it confirms the work is done, sometimes with an inspection. Because that release can come after the work, ask how the contractor gets paid in the meantime and whether you'll need savings to carry the job until then."
+      },
+      {
+        "q": "Should you get a renovation quote before buying a fixer-upper in Winnipeg?",
+        "a": "Yes. Get the quote before you remove conditions: your offer should be conditional on financing and inspection, and that time can be used to have a contractor walk through and price the work. A purchase plus improvements mortgage also typically starts with a detailed contractor quote for the work before you buy."
+      },
+      {
+        "q": "What should you fix first in a Winnipeg fixer-upper?",
+        "a": "Start with the must-dos: foundation cracks, roof, electrical, plumbing, furnace and water in the basement. Windows, insulation, flooring and failing bathrooms are should-dos. Also watch for Winnipeg-specific issues: older homes on clay soil can show foundation movement, and character homes may have knob-and-tube wiring or asbestos-containing materials that need testing before demolition."
+      }
+    ],
     "answer": "A purchase plus improvements mortgage adds the cost of planned renovations to your mortgage, so you finance a fixer-upper and the work with one loan. The lender bases it on the home's value after the improvements, usually holds back the renovation funds, and releases them once the work is confirmed. Ask your lender or broker what applies.",
     "sources": [
       {
@@ -2552,8 +2736,8 @@ export const BLOG_POSTS = [
       "Winnipeg Market News"
     ],
     "date": "2026-11-12",
-    "updated": "2026-11-12",
-    "readMinutes": 5,
+    "updated": "2026-12-02",
+    "readMinutes": 6,
     "hero": null,
     "heroSrc": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-880.da43aae0.webp",
     "heroSrcSet": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-480.d3628825.webp 480w, /images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-880.da43aae0.webp 880w, /images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-1320.aab4d802.webp 1320w",
@@ -2736,7 +2920,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [When to paint your house exterior in Winnipeg](/blog/exterior-painting-winnipeg-when-to-paint) · [Pre-Listing Renovations in Winnipeg: What to Fix First](/blog/pre-listing-renovations-winnipeg)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Questions for Winnipeg sellers",
+    "faqs": [
+      {
+        "q": "How many homes sold in Winnipeg in September 2026?",
+        "a": "The Winnipeg Regional Real Estate Board reported 1,250 sales in September 2026, down about 10% from a year earlier, though even with the five-year average. Active listings climbed to 4,234 and detached listings to 2,098. These figures cover the board's whole market region, not only the city."
+      },
+      {
+        "q": "How does the October 2026 rate hike affect Winnipeg home sellers?",
+        "a": "It adds pressure. On October 28, 2026, the Bank of Canada raised its policy rate to 2.50%, its first increase since July 2023, and signalled that more increases are possible. Buyers who were stretching their budgets now have less room, and they may be pickier about homes that look like they need work."
+      },
+      {
+        "q": "What exterior work is worth doing before selling a house in Winnipeg?",
+        "a": "Focus on what a buyer sees first: the front door and trim, fascia, soffit and window trim, garage door and siding touch-ups, masonry and front steps, and fences and decks that face the street. Peeling paint around windows can read as water damage, and cracked parging or crumbling steps can read as structural problems."
+      },
+      {
+        "q": "When can you paint a house exterior in Winnipeg before selling?",
+        "a": "In Winnipeg, exterior painting is done between late spring and early fall, because exterior paint needs warm, dry conditions to cure properly. The paint's label sets the exact limits. Sellers listing before then should focus on cleaning, minor touch-ups where conditions allow, and interior presentation, and price to reflect any visible exterior wear."
+      }
+    ],
     "answer": "Winnipeg-area buyers have more choice than a year ago: active listings are up 14%, while September sales fell about 10% and the detached average hit a year-to-date record. Homes that look tired from the curb can lose the first showing, so sellers should plan exterior presentation now and book outdoor work for late spring.",
     "sources": [
       {
@@ -2768,8 +2970,8 @@ export const BLOG_POSTS = [
       "Hiring a Contractor"
     ],
     "date": "2026-11-12",
-    "updated": "2026-11-12",
-    "readMinutes": 4,
+    "updated": "2026-12-02",
+    "readMinutes": 5,
     "hero": null,
     "heroSrc": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-880.4e9b342c.webp",
     "heroSrcSet": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-480.2b9dda80.webp 480w, /images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-880.4e9b342c.webp 880w, /images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-1320.42030d4f.webp 1320w",
@@ -2959,7 +3161,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Winnipeg Renovation Show: questions to ask contractors](/blog/winnipeg-renovation-show-questions-to-ask)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Trusted trades list questions",
+    "faqs": [
+      {
+        "q": "How should real estate agents vet trades before referring them in Winnipeg?",
+        "a": "Run WCB's clearance search, check the Companies Office, look up past job addresses in the City's permit search, confirm insurance and ask for references. It also helps to try a new trade on a simple job before recommending them widely, and to get feedback from clients after every job."
+      },
+      {
+        "q": "Should real estate agents disclose referral relationships with contractors?",
+        "a": "Yes. Agents should disclose relationships with any trades they refer, in line with their brokerage's rules, and let sellers choose by recommending more than one option where possible. They should make it clear the contract is between the seller and the trade, and should not take responsibility for the work."
+      },
+      {
+        "q": "What should agents look for in professional painters in Winnipeg before a listing?",
+        "a": "Look for proper preparation, meaning patching, sanding and priming, clean lines that look sharp in photos, and reliability, so photos and listing dates hold. A poor paint job can do more harm than good. On older homes, ask how the crew plans around lead paint, because Health Canada says a house built before 1960 probably has lead-based paint."
+      },
+      {
+        "q": "When should agents book trades for a spring listing in Winnipeg?",
+        "a": "Book early, because spring is usually a busy listing season and trades can book up early. Interior painting can be done over the winter, but exterior painting and masonry need to wait for warmer weather, so book those early for the first suitable weeks, usually in late spring."
+      }
+    ],
     "answer": "A trusted trades list is a short, vetted bench of painters, flooring installers, door and window installers, masons and general renovators that an agent can suggest to sellers before listing. With more listings and pickier buyers, it helps sellers get pre-listing work moving, as long as agents vet each trade, disclose referral relationships and let sellers choose.",
     "sources": [
       {
@@ -2991,8 +3211,8 @@ export const BLOG_POSTS = [
       "Commercial"
     ],
     "date": "2026-11-05",
-    "updated": "2026-11-05",
-    "readMinutes": 4,
+    "updated": "2026-12-02",
+    "readMinutes": 5,
     "hero": null,
     "heroSrc": "/images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-880.3c42ca99.webp",
     "heroSrcSet": "/images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-480.aa7f2a03.webp 480w, /images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-880.3c42ca99.webp 880w, /images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-1320.ae1bd04f.webp 1320w",
@@ -3177,7 +3397,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Retail renovation in Winnipeg](/services/retail-renovations) · [Occupancy permits and change of use](/blog/occupancy-permit-change-of-use-winnipeg)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Vacant storefront questions",
+    "faqs": [
+      {
+        "q": "What does a vanilla box retail space include?",
+        "a": "A vanilla box is a clean, neutral space a small retailer can finish themselves. It typically includes smooth painted walls, a finished ceiling, basic lighting, a working accessible washroom, HVAC in good repair, an electrical panel and outlets ready for tenant use, and flooring ready for finishes. It can shorten the tenant's fit-out."
+      },
+      {
+        "q": "Should a Winnipeg landlord split a large retail unit to lease it faster?",
+        "a": "It can help if demand is for smaller shops, and if a neighbour wants to expand, combining units may be the answer. Either way, check the permits first: the City of Winnipeg calls for an occupancy permit when a unit's size changes, and new walls between tenants generally need a registered architect or engineer."
+      },
+      {
+        "q": "Do I need a permit to renovate a retail store in Winnipeg?",
+        "a": "Most retail renovations need a City of Winnipeg building permit. Cosmetic work such as flooring and painting generally doesn't, though any electrical, plumbing or ventilation work needs a trade permit, and any change to a sign needs its own permit. Plan permit time into your leasing timeline."
+      },
+      {
+        "q": "Can a landlord use the Storefront Success grant for a vacant storefront?",
+        "a": "The Province's release doesn't mention landlords. Businesses apply through CentreVenture, so ask CentreVenture whether and how a landlord fits in. In its downtown program area, the grant's priorities include businesses occupying previously vacant storefronts. As of November 2026, the remaining deadlines were December 31, 2026 and March 31, 2027, and funding could run out sooner."
+      }
+    ],
     "answer": "A vacant storefront renovation helps prospective tenants picture their business in the space. Start with the storefront, then offer a clean, code-ready unit and a clear tenant improvement package. Work beyond cosmetic changes usually needs a City of Winnipeg building permit, and a change of use also needs an occupancy permit before the space is used.",
     "sources": [
       {
@@ -3224,8 +3462,8 @@ export const BLOG_POSTS = [
       "Commercial"
     ],
     "date": "2026-11-05",
-    "updated": "2026-11-05",
-    "readMinutes": 4,
+    "updated": "2026-12-02",
+    "readMinutes": 5,
     "hero": null,
     "heroSrc": "/images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-880.ffbce5ca.webp",
     "heroSrcSet": "/images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-480.9a2f42de.webp 480w, /images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-880.ffbce5ca.webp 880w, /images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-1320.2306d93f.webp 1320w",
@@ -3427,7 +3665,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Tenant improvement contractor in Winnipeg](/services/commercial-renovations) · [Office fit-up planning around your lease](/blog/office-fit-up-lease-planning-winnipeg) · [Vacant Storefront Renovation: Re-Lease Winnipeg Retail](/blog/vacant-storefront-renovation-winnipeg)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Tenant improvement questions",
+    "faqs": [
+      {
+        "q": "How much is a tenant improvement allowance in Winnipeg?",
+        "a": "We could not find a published per-square-foot tenant improvement allowance figure for Winnipeg, so treat any number as specific to that building and lease. Longer lease terms generally justify larger allowances, because they give the landlord more predictable income, according to a tenant guide from PRG Real Estate, a Greater Toronto brokerage."
+      },
+      {
+        "q": "Who owns tenant improvements at the end of a commercial lease?",
+        "a": "Attached improvements usually become the landlord's property unless the lease says otherwise. The lease should also settle whether the tenant has to remove improvements at the end of the lease. Have a commercial real estate lawyer review the lease."
+      },
+      {
+        "q": "Do tenant improvements need a building permit in Winnipeg?",
+        "a": "Most tenant improvements need a City of Winnipeg building permit, though purely cosmetic work generally doesn't. A new use, such as office to clinic or retail to restaurant, is a change of use: it starts with a building permit application, then needs an occupancy permit before the space is used. Factor permit review time into the move-in date."
+      },
+      {
+        "q": "When should you get a contractor quote for tenant improvements?",
+        "a": "Before the offer to lease is finalized. A written tenant improvement quote during negotiations helps both sides agree on the allowance and timeline, and a written scope and price after a site visit lets both sides know costs before signing the lease. BDC advises getting the landlord's consent to your plans before signing."
+      }
+    ],
     "answer": "A tenant improvement allowance is money a landlord puts toward renovating leased space, usually a set amount per square foot. Who pays for the rest depends on the lease: an allowance, a turnkey build or a landlord-delivered shell plus an allowance. Settle the amount, what it covers and who pays overruns before signing.",
     "sources": [
       {
@@ -3473,8 +3729,8 @@ export const BLOG_POSTS = [
       "Commercial"
     ],
     "date": "2026-11-05",
-    "updated": "2026-11-05",
-    "readMinutes": 6,
+    "updated": "2026-12-02",
+    "readMinutes": 7,
     "hero": null,
     "heroSrc": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-880.c87d25f3.webp",
     "heroSrcSet": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-480.3b109ed7.webp 480w, /images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-880.c87d25f3.webp 880w, /images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-1320.7228bc67.webp 1320w",
@@ -3707,7 +3963,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Interior demolition in Winnipeg](/services/demolition) · [Asbestos testing before renovating in Manitoba](/blog/asbestos-testing-before-renovating-manitoba)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Commercial demolition questions",
+    "faqs": [
+      {
+        "q": "What is the difference between an interior strip-out and selective demolition?",
+        "a": "An interior strip-out removes fit-outs, ceilings and finishes, typically on office floors and in retail units. Selective demolition removes specific elements while protecting others, typically in occupied buildings or spaces keeping some finishes. Demolishing a whole building or part of one is different work, with its own permit and licence rules."
+      },
+      {
+        "q": "Should landlords strip out vacant commercial space before leasing it?",
+        "a": "It can be worth it for space likely to be re-leased in a different configuration. Tenants can see the space's potential rather than the previous tenant's layout, the tenant's fit-out can start sooner, conditions are known before lease terms are set, and tenant allowance budgets are more accurate. The trade-off is the upfront cost."
+      },
+      {
+        "q": "How much notice is needed before asbestos work in Manitoba?",
+        "a": "The employer or the owner must notify Manitoba Workplace Safety and Health 5 to 10 days before work that may release asbestos-containing material, and an employer can't start until the work has a serial number. The Province says asbestos-containing material was used in buildings built or renovated before 1990, so have suspect materials tested before they are disturbed."
+      },
+      {
+        "q": "What approvals does removing a load-bearing wall need in a Winnipeg commercial space?",
+        "a": "It needs drawings sealed by an architect or engineer: the City of Winnipeg's commercial permit form says any change to a building's structural systems needs them. The renovation may also need a building permit, since the City says construction projects on commercial properties need permits. Confirm how the rules apply to your project with the City."
+      }
+    ],
     "answer": "Commercial interior demolition, or a strip-out, removes a previous tenant's walls, ceilings, flooring and fixtures so the next stage starts clean. In Winnipeg, removing only interior components is not a demolition under City rules, though the renovation may need a building permit. Test older materials first: asbestos work needs provincial notice and specialists.",
     "sources": [
       {
@@ -3784,8 +4058,8 @@ export const BLOG_POSTS = [
       "Landlords & Property Managers"
     ],
     "date": "2026-11-05",
-    "updated": "2026-11-05",
-    "readMinutes": 5,
+    "updated": "2026-12-02",
+    "readMinutes": 6,
     "hero": null,
     "heroSrc": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how-880.e468107e.webp",
     "heroSrcSet": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how-480.18b6c8b8.webp 480w, /images/blog/capital-planning-property-managers/data-driven-capital-planning-how-880.e468107e.webp 880w, /images/blog/capital-planning-property-managers/data-driven-capital-planning-how-1320.10f7cd1a.webp 1320w",
@@ -4011,7 +4285,25 @@ export const BLOG_POSTS = [
         "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
       }
     ],
-    "faqs": [],
+    "faqsTitle": "Capital planning questions",
+    "faqs": [
+      {
+        "q": "How can Winnipeg property managers use maintenance data to build a capital plan?",
+        "a": "A data-driven approach typically follows four steps: collect two to three years of work orders, complaints and turnover data; group issues by location and type, such as windows, doors, floors and masonry; cost the repeat repairs and compare them with the cost of replacement; then rank projects by payback, risk and tenant impact."
+      },
+      {
+        "q": "What should a capital expenditure plan for a building show owners?",
+        "a": "Owners will want to see what the problem is costing now, what the fix will cost, when it will pay back in reduced repairs, energy savings or better retention, and what happens if the work is deferred. Pairing that analysis with written contractor quotes gives owners more confidence to commit."
+      },
+      {
+        "q": "Which capital projects have the clearest maintenance data trail?",
+        "a": "Often windows, doors and flooring, because failures generate work orders and complaints. Replacing windows with failed seals or frames can reduce condensation and comfort complaints. Replacing worn entry, suite and service doors can cut repair calls and improve security, though suite doors are often part of the fire separation, so check requirements first."
+      },
+      {
+        "q": "What are common mistakes in data-driven capital planning?",
+        "a": "Work orders closed without notes make it hard to see patterns, complaints recorded only by phone or in emails are easy to miss, and utility data that is not normalized for weather can be misleading. Standard categories for work orders, a single place to log complaints and regular reviews of the data help fix these problems."
+      }
+    ],
     "answer": "Capital planning for property managers starts with data you already collect. Higher interest rates and rising construction costs leave less room for guesswork, so use maintenance logs, complaints, turnover records and utility bills to find repeat problems. Then rank projects by payback, risk and tenant impact, and present a plan owners can approve with confidence.",
     "sources": [
       {

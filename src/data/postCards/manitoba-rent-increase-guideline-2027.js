@@ -9,7 +9,7 @@ export default {
   "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
   "category": "Landlords & Property Managers",
   "date": "2026-11-19",
-  "readMinutes": 6,
+  "readMinutes": 8,
   "image": {
     "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
     "widths": [

@@ -14,8 +14,8 @@ export default {
     "Money & Rebates"
   ],
   "date": "2026-11-26",
-  "updated": "2026-11-26",
-  "readMinutes": 4,
+  "updated": "2026-12-02",
+  "readMinutes": 6,
   "hero": null,
   "heroSrc": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-880.14580032.webp",
   "heroSrcSet": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-480.67bec0c5.webp 480w, /images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-880.14580032.webp 880w, /images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-1320.6c4c4540.webp 1320w",
@@ -201,7 +201,29 @@ export default {
       "x": "**Related reading:** [Commercial renovations](/services/commercial-renovations) · [Home renovation grants and tax credits in Manitoba](/blog/manitoba-renovation-tax-credits-rebates) · [Bank of Canada Rate Hike: What 2.50% Means for Renovations](/blog/bank-of-canada-rate-hike-renovation-budgets)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Renovation tax questions",
+  "faqs": [
+    {
+      "q": "How does the CRA decide if a renovation is a capital expense?",
+      "a": "The Canada Revenue Agency's rental income guide uses four tests: whether the expense gives a lasting benefit, whether it maintains or improves the property, whether it's for a part of the property or a separate asset, and its value relative to the property, which isn't decisive on its own. Confirm your situation with your accountant."
+    },
+    {
+      "q": "Which capital cost allowance classes apply to renovations?",
+      "a": "Classes that can apply include Class 1, for most buildings acquired after 1987 unless they belong in another class; Class 13, for many capital improvements a tenant makes to leased property; and Class 8, for furniture, household appliances, some fixtures and machinery. First-year deduction rules have changed several times in recent years, so ask your accountant."
+    },
+    {
+      "q": "Are repairs to make a newly bought rental property fit for use a capital expense?",
+      "a": "Yes. Repairs that put a used property you just acquired into suitable condition for use are capital, and capital costs are generally deducted over time through capital cost allowance (CCA). You can't use CCA to create or increase a rental loss. Confirm your situation with your accountant."
+    },
+    {
+      "q": "Can you claim GST input tax credits on renovations?",
+      "a": "If you're a GST registrant, you can generally recover the GST paid on renovations related to your commercial activities, including commercial rentals. Long-term residential rents (one month or more) are exempt, so you generally can't claim credits on costs for those units. Capital real property has its own rules, so ask your accountant."
+    },
+    {
+      "q": "Do contractors charge Manitoba Retail Sales Tax on renovations?",
+      "a": "Manitoba Finance says contractors should not charge Retail Sales Tax (RST) on their billings for construction, installation, maintenance or repair of real property. They pay RST on their materials. Other goods and work can be taxed differently, and input tax credits recover GST, not RST, so ask your accountant."
+    }
+  ],
   "answer": "A repair that restores something to its original condition is usually a current expense, generally deducted in the year you incur it. An improvement that gives a lasting benefit or makes the property better than before is usually capital, generally deducted over time through capital cost allowance. This is general information: confirm yours with your accountant.",
   "sources": [
     {
@@ -260,7 +282,7 @@ export default {
       "excerpt": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
       "category": "Winnipeg Market News",
       "date": "2026-11-26",
-      "readMinutes": 5,
+      "readMinutes": 7,
       "image": {
         "base": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats",
         "widths": [
@@ -288,7 +310,7 @@ export default {
       "excerpt": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
       "category": "Winnipeg Market News",
       "date": "2026-11-19",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50",
         "widths": [

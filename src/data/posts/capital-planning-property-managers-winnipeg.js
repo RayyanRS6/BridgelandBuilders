@@ -14,8 +14,8 @@ export default {
     "Landlords & Property Managers"
   ],
   "date": "2026-11-05",
-  "updated": "2026-11-05",
-  "readMinutes": 5,
+  "updated": "2026-12-02",
+  "readMinutes": 6,
   "hero": null,
   "heroSrc": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how-880.e468107e.webp",
   "heroSrcSet": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how-480.18b6c8b8.webp 480w, /images/blog/capital-planning-property-managers/data-driven-capital-planning-how-880.e468107e.webp 880w, /images/blog/capital-planning-property-managers/data-driven-capital-planning-how-1320.10f7cd1a.webp 1320w",
@@ -240,7 +240,25 @@ export default {
       "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Capital planning questions",
+  "faqs": [
+    {
+      "q": "How can Winnipeg property managers use maintenance data to build a capital plan?",
+      "a": "A data-driven approach typically follows four steps: collect two to three years of work orders, complaints and turnover data; group issues by location and type, such as windows, doors, floors and masonry; cost the repeat repairs and compare them with the cost of replacement; then rank projects by payback, risk and tenant impact."
+    },
+    {
+      "q": "What should a capital expenditure plan for a building show owners?",
+      "a": "Owners will want to see what the problem is costing now, what the fix will cost, when it will pay back in reduced repairs, energy savings or better retention, and what happens if the work is deferred. Pairing that analysis with written contractor quotes gives owners more confidence to commit."
+    },
+    {
+      "q": "Which capital projects have the clearest maintenance data trail?",
+      "a": "Often windows, doors and flooring, because failures generate work orders and complaints. Replacing windows with failed seals or frames can reduce condensation and comfort complaints. Replacing worn entry, suite and service doors can cut repair calls and improve security, though suite doors are often part of the fire separation, so check requirements first."
+    },
+    {
+      "q": "What are common mistakes in data-driven capital planning?",
+      "a": "Work orders closed without notes make it hard to see patterns, complaints recorded only by phone or in emails are easy to miss, and utility data that is not normalized for weather can be misleading. Standard categories for work orders, a single place to log complaints and regular reviews of the data help fix these problems."
+    }
+  ],
   "answer": "Capital planning for property managers starts with data you already collect. Higher interest rates and rising construction costs leave less room for guesswork, so use maintenance logs, complaints, turnover records and utility bills to find repeat problems. Then rank projects by payback, risk and tenant impact, and present a plan owners can approve with confidence.",
   "sources": [
     {
@@ -271,7 +289,7 @@ export default {
       "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-19",
-      "readMinutes": 3,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
         "widths": [
@@ -299,7 +317,7 @@ export default {
       "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-19",
-      "readMinutes": 6,
+      "readMinutes": 8,
       "image": {
         "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
         "widths": [
@@ -327,7 +345,7 @@ export default {
       "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-26",
-      "readMinutes": 6,
+      "readMinutes": 7,
       "image": {
         "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
         "widths": [

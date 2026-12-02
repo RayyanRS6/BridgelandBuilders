@@ -14,8 +14,8 @@ export default {
     "Landlords & Property Managers"
   ],
   "date": "2026-11-19",
-  "updated": "2026-11-19",
-  "readMinutes": 6,
+  "updated": "2026-12-02",
+  "readMinutes": 8,
   "hero": null,
   "heroSrc": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-880.00c30be1.webp",
   "heroSrcSet": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-480.c1b743ab.webp 480w, /images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-880.00c30be1.webp 880w, /images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-1320.3f007b2b.webp 1320w",
@@ -220,7 +220,25 @@ export default {
       "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Secondary suite rules in Winnipeg](/blog/secondary-suite-rules-winnipeg) · [Manitoba's $2,000 Rent Control Threshold: What Changes](/blog/manitoba-rent-control-threshold-2000)"
     }
   ],
-  "faqs": [],
+  "faqsTitle": "Rent increase guideline questions",
+  "faqs": [
+    {
+      "q": "How much notice do Manitoba landlords need to give for a rent increase?",
+      "a": "At least three months, in writing. For a January 1, 2027 increase, notice was due by September 30, 2026. Rent generally can be raised only once every 12 months, and exempt units still follow both rules. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "How much of a renovation can count toward an above-guideline rent increase in Manitoba?",
+      "a": "Since October 30, 2026, only 20%, 15%, 10% or 7.5% of a capital cost can count, depending on the item. You can only claim costs already paid or billed, and you can't apply because you plan to do work. Since October 20, 2026, tenants pay none of a proposed above-guideline increase until the Residential Tenancies Branch issues an order."
+    },
+    {
+      "q": "Can a landlord make a tenant move out to renovate in Manitoba?",
+      "a": "Only if the work needs the unit vacant, and the landlord must give written notice to move. In Winnipeg that is currently 4 months, set from CMHC's fall vacancy rate, so it can change. The notice can't end a fixed-term agreement early, and the landlord pays reasonable moving expenses up to a set maximum. Confirm with the Residential Tenancies Branch."
+    },
+    {
+      "q": "Which renovations make financial sense for Manitoba landlords under rent control?",
+      "a": "Renovations that cut costs or reduce turnover. Windows, doors and weatherstripping can lower heating bills, durable flooring means fewer replacements over future turns, water-saving fixtures lower utility costs, and kitchen and bath refreshes at turnover support stronger leasing. Energy retrofits may qualify for Efficiency Manitoba incentives, but apply first."
+    }
+  ],
   "answer": "Manitoba's 2027 rent increase guideline is 3%, effective January 1, 2027. The exemption threshold rises from $1,670 to $2,000 a month, so more units fall under the guideline. Landlords can still apply for more, but only part of paid or billed capital costs counts, and that share was cut by 40% in October 2026.",
   "sources": [
     {
@@ -311,7 +329,7 @@ export default {
       "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-19",
-      "readMinutes": 3,
+      "readMinutes": 5,
       "image": {
         "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
         "widths": [
@@ -339,7 +357,7 @@ export default {
       "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-26",
-      "readMinutes": 6,
+      "readMinutes": 7,
       "image": {
         "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
         "widths": [
@@ -367,7 +385,7 @@ export default {
       "excerpt": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
       "category": "Landlords & Property Managers",
       "date": "2026-11-05",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how",
         "widths": [

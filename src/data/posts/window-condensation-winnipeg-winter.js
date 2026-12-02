@@ -353,7 +353,7 @@ export default {
       "excerpt": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
       "category": "Money & Rebates",
       "date": "2026-11-26",
-      "readMinutes": 5,
+      "readMinutes": 6,
       "image": {
         "base": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial",
         "widths": [

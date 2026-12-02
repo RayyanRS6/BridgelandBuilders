@@ -87,13 +87,13 @@ export const PAGE_SEO = {
     title: 'Renovation Services in Winnipeg | Bridgeland Builders',
     description:
       'Renovation services in Winnipeg for homes and businesses: kitchens, bathrooms, basements, whole homes, additions, commercial fit-ups, flooring and more.',
-    updated: '2026-10-23',
+    updated: '2026-12-02',
   },
   '/about-us': {
     title: 'About Bridgeland Builders | Winnipeg Renovation Contractor',
     description:
       `Bridgeland Builders renovates homes and businesses in Winnipeg and nearby communities, with over ${EXPERIENCE_YEARS} years of combined experience and ${PROJECT_COUNT}+ projects.`,
-    updated: '2026-10-23',
+    updated: '2026-12-02',
   },
   '/our-process': {
     title: 'Our Renovation Process | Bridgeland Builders Winnipeg',
@@ -105,7 +105,7 @@ export const PAGE_SEO = {
     title: 'Renovation Projects & Ideas | Bridgeland Builders Winnipeg',
     description:
       'Design ideas for kitchen, bathroom, basement, whole-home and commercial renovations, with links to each service and how to book a free on-site visit.',
-    updated: '2026-10-23',
+    updated: '2026-12-02',
   },
   '/faqs': {
     title: 'Winnipeg Renovation FAQs | Bridgeland Builders',
@@ -138,7 +138,7 @@ export const PAGE_SEO = {
     title: 'Service Areas: Winnipeg & Nearby | Bridgeland Builders',
     description:
       `Renovation contractor serving Winnipeg and communities within about an hour: ${NEARBY_AREAS_TEXT_SHORT}.`,
-    updated: '2026-10-15',
+    updated: '2026-12-02',
   },
   // How guides, cost pages and service pages are written, sourced and reviewed
   // (plan §11.3). Page content: src/data/editorialPolicy.js.
