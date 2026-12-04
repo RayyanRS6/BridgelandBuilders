@@ -237,7 +237,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
+      "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value](/blog/commercial-property-appraisal-capital-projects) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
     }
   ],
   "faqsTitle": "Capital planning questions",

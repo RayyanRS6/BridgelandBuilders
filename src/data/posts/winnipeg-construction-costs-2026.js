@@ -255,7 +255,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [The biggest cost factors in commercial renovation](/blog/the-biggest-cost-factors-in-commercial-renovation-projects)"
+      "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [The biggest cost factors in commercial renovation](/blog/the-biggest-cost-factors-in-commercial-renovation-projects) · [Early Contractor Involvement: Guide for Winnipeg Architects](/blog/early-contractor-involvement-architects)"
     }
   ],
   "faqsTitle": "Construction cost questions",

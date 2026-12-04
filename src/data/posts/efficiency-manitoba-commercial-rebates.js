@@ -369,6 +369,34 @@ export default {
   ],
   "related": [
     {
+      "slug": "commercial-property-appraisal-capital-projects",
+      "title": "Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value",
+      "excerpt": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
+      "category": "Commercial",
+      "date": "2026-12-04",
+      "readMinutes": 6,
+      "image": {
+        "base": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "0f0c714f",
+          "fe36a86a",
+          "4de52c47"
+        ],
+        "avif": [
+          "9d9e68b6",
+          "902a69ea",
+          "621ed5c9"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "window-condensation-winnipeg-winter",
       "title": "Window Condensation in Winter: Humidity, Frost and Failed Seals in Winnipeg",
       "excerpt": "Frost and water on the inside of your windows are usually a humidity problem first. Using Natural Resources Canada's humidity table and Health Canada's moisture advice, this guide explains how humid a Winnipeg house can be in a cold snap, what fog between the panes means and when replacement makes sense.",
@@ -419,34 +447,6 @@ export default {
           "5478c4c1",
           "80688f99",
           "70228dd9"
-        ],
-        "main": 1
-      },
-      "titleCard": true
-    },
-    {
-      "slug": "window-and-door-replacement-winnipeg",
-      "title": "Window and Door Replacement in Winnipeg: Permits, Glass and Rebates",
-      "excerpt": "Replacing windows and doors is one of the more straightforward upgrades for a Winnipeg home, as long as you know when the City needs a permit, what the labels mean and how the rebate works. Here is the short version, checked against official sources.",
-      "category": "Permits & Planning",
-      "date": "2026-10-13",
-      "readMinutes": 8,
-      "image": {
-        "base": "/images/blog/window-and-door-replacement-winnipeg/title-card-window-and-door",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "361346b2",
-          "6d48e5d6",
-          "5ed3c5b7"
-        ],
-        "avif": [
-          "ae94dcd2",
-          "35d0a738",
-          "9bd3384b"
         ],
         "main": 1
       },

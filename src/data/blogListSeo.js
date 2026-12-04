@@ -9,6 +9,34 @@
 /** The newest published posts (blog-raw status "published"), newest first. */
 export const BLOG_NODE_POSTS = [
   {
+    "slug": "early-contractor-involvement-architects",
+    "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects",
+    "metaDescription": "A design that looks affordable at concept can blow the budget at tender. How early contractor involvement can help Winnipeg architects protect budgets.",
+    "date": "2026-12-04",
+    "ogImage": "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-1200x630.60c63907.jpg"
+  },
+  {
+    "slug": "commercial-mortgage-renewal-renovations-winnipeg",
+    "title": "Renovations Before a Commercial Mortgage Renewal or Sale",
+    "metaDescription": "Lenders and buyers look closely at building condition. Which commercial building renovations in Winnipeg strengthen your position before a renewal or sale.",
+    "date": "2026-12-04",
+    "ogImage": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-1200x630.c048a21c.jpg"
+  },
+  {
+    "slug": "commercial-property-appraisal-capital-projects",
+    "title": "Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value",
+    "metaDescription": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
+    "date": "2026-12-04",
+    "ogImage": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-1200x630.b29f34c3.jpg"
+  },
+  {
+    "slug": "agent-scripts-homes-that-need-work-winnipeg",
+    "title": "7 Real Estate Agent Scripts for Homes That Need Work",
+    "metaDescription": "Seven scripts Winnipeg real estate agents can use when buyers or sellers say a home needs too much work, plus how to get a written renovation quote.",
+    "date": "2026-12-04",
+    "ogImage": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1200x630.acf643c6.jpg"
+  },
+  {
     "slug": "efficiency-manitoba-commercial-rebates",
     "title": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
     "metaDescription": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
@@ -119,33 +147,5 @@ export const BLOG_NODE_POSTS = [
     "metaDescription": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
     "date": "2026-11-05",
     "ogImage": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how-1200x630.a89d87ff.jpg"
-  },
-  {
-    "slug": "basement-suite-rental-income-winnipeg",
-    "title": "Basement Suite Rental Income in Winnipeg: Rules, Rent and Payback",
-    "metaDescription": "Renting out a Winnipeg basement suite: permits, code ceiling heights, egress and fire separation, CMHC rent figures, and a payback calculator.",
-    "date": "2026-10-23",
-    "ogImage": "/images/blog/basement-suite-rental-income-winnipeg/title-card-basement-suite-rental-1200x630.89b9628c.jpg"
-  },
-  {
-    "slug": "asbestos-testing-before-renovating-manitoba",
-    "title": "Asbestos Testing Before Renovating in Manitoba: Vermiculite and the 2025 Rules",
-    "metaDescription": "When to test for asbestos before renovating in Manitoba, what to do about vermiculite insulation, and what the Province’s 2025 asbestos rule changes mean.",
-    "date": "2026-10-15",
-    "ogImage": "/images/blog/asbestos-testing-before-renovating/title-card-asbestos-testing-before-1200x630.85e7027f.jpg"
-  },
-  {
-    "slug": "builders-lien-holdback-manitoba",
-    "title": "Builders' Liens and the 7.5% Holdback in Manitoba: A Homeowner's Guide to Paying a Contractor",
-    "metaDescription": "How Manitoba's 7.5% builders' lien holdback works on a renovation: the 60-day period, substantial performance, liens, holdback accounts and prompt payment.",
-    "date": "2026-10-15",
-    "ogImage": "/images/blog/builders-lien-holdback-manitoba/title-card-builders-liens-and-the-7-1200x630.9da2ce8b.jpg"
-  },
-  {
-    "slug": "check-permit-history-winnipeg-house",
-    "title": "Checking a Winnipeg Home’s Permit History: Open Permits, Unpermitted Work and Permit Amnesty",
-    "metaDescription": "Check a Winnipeg home’s permit history: the City’s free permit search, open permits and orders, what each status means, and how Permit Amnesty works.",
-    "date": "2026-10-15",
-    "ogImage": "/images/blog/check-permit-history-winnipeg-house/title-card-checking-a-winnipeg-homes-1200x630.8eb4b6d0.jpg"
   }
 ];

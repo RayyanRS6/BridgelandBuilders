@@ -10,6 +10,146 @@
 /** Published posts only (blog-raw status "published"), newest first, card and ranking fields. */
 export const BLOG_CARDS = [
   {
+    "slug": "early-contractor-involvement-architects",
+    "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects",
+    "excerpt": "A design that looks affordable at concept can blow the budget at tender. How early contractor involvement can help Winnipeg architects protect budgets.",
+    "category": "Commercial",
+    "date": "2026-12-04",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "9351a864",
+        "f57f3a05",
+        "c946a7d6"
+      ],
+      "avif": [
+        "98d1c095",
+        "d403feab",
+        "a7bd3fa7"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ],
+    "services": [
+      "/services/general-contracting"
+    ],
+    "cluster": "commercial-planning"
+  },
+  {
+    "slug": "commercial-mortgage-renewal-renovations-winnipeg",
+    "title": "Renovations Before a Commercial Mortgage Renewal or Sale",
+    "excerpt": "Lenders and buyers look closely at building condition. Which commercial building renovations in Winnipeg strengthen your position before a renewal or sale.",
+    "category": "Commercial",
+    "date": "2026-12-04",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "eea485d3",
+        "9d331107",
+        "c6df1a2c"
+      ],
+      "avif": [
+        "ba98b92b",
+        "27799cf9",
+        "17c73a89"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ],
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "cluster": "commercial-costs"
+  },
+  {
+    "slug": "commercial-property-appraisal-capital-projects",
+    "title": "Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value",
+    "excerpt": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
+    "category": "Commercial",
+    "date": "2026-12-04",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "0f0c714f",
+        "fe36a86a",
+        "4de52c47"
+      ],
+      "avif": [
+        "9d9e68b6",
+        "902a69ea",
+        "621ed5c9"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ],
+    "services": [
+      "/services/windows-and-doors"
+    ],
+    "cluster": "commercial-costs"
+  },
+  {
+    "slug": "agent-scripts-homes-that-need-work-winnipeg",
+    "title": "7 Real Estate Agent Scripts for Homes That Need Work",
+    "excerpt": "Seven scripts Winnipeg real estate agents can use when buyers or sellers say a home needs too much work, plus how to get a written renovation quote.",
+    "category": "Hiring a Contractor",
+    "date": "2026-12-04",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "23d79ad5",
+        "41f7011b",
+        "45825717"
+      ],
+      "avif": [
+        "9ddbcd12",
+        "307a8e15",
+        "a68c065b"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Hiring a Contractor"
+    ],
+    "services": [
+      "/services/whole-home-renovations"
+    ],
+    "cluster": "home-sellers"
+  },
+  {
     "slug": "efficiency-manitoba-commercial-rebates",
     "title": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
     "excerpt": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",

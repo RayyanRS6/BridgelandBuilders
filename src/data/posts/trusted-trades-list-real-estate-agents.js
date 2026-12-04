@@ -201,7 +201,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Winnipeg Renovation Show: questions to ask contractors](/blog/winnipeg-renovation-show-questions-to-ask)"
+      "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Winnipeg Renovation Show: questions to ask contractors](/blog/winnipeg-renovation-show-questions-to-ask) · [7 Real Estate Agent Scripts for Homes That Need Work](/blog/agent-scripts-homes-that-need-work-winnipeg)"
     }
   ],
   "faqsTitle": "Trusted trades list questions",
@@ -299,32 +299,32 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "exterior-painting-winnipeg-when-to-paint",
-      "title": "When to Paint Your House Exterior in Winnipeg",
-      "excerpt": "Winnipeg's painting season is short, and the weather decides more than the calendar does. Here is how to time an exterior paint job, prepare the surfaces properly and avoid the mistakes that make paint fail early.",
-      "category": "Permits & Planning",
-      "date": "2026-10-13",
-      "readMinutes": 7,
+      "slug": "agent-scripts-homes-that-need-work-winnipeg",
+      "title": "7 Real Estate Agent Scripts for Homes That Need Work",
+      "excerpt": "Seven scripts Winnipeg real estate agents can use when buyers or sellers say a home needs too much work, plus how to get a written renovation quote.",
+      "category": "Hiring a Contractor",
+      "date": "2026-12-04",
+      "readMinutes": 4,
       "image": {
-        "base": "/images/blog/exterior-painting-winnipeg-when-to-paint/title-card-when-to-paint-your-house",
+        "base": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "acff5638",
-          "f29111e2",
-          "5f986ef8"
+          "23d79ad5",
+          "41f7011b",
+          "45825717"
         ],
         "avif": [
-          "0b02a5a2",
-          "17af2839",
-          "bb4a7cd2"
+          "9ddbcd12",
+          "307a8e15",
+          "a68c065b"
         ],
         "main": 1
       },
-      "titleCard": true
+      "thumbnail": true
     }
   ]
 };

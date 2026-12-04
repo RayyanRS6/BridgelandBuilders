@@ -136,7 +136,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Checking a Winnipeg home's permit history](/blog/check-permit-history-winnipeg-house) · [Winnipeg Housing Market, September 2026: Advice for Sellers](/blog/winnipeg-housing-market-september-2026)"
+      "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Checking a Winnipeg home's permit history](/blog/check-permit-history-winnipeg-house) · [Winnipeg Housing Market, September 2026: Advice for Sellers](/blog/winnipeg-housing-market-september-2026) · [7 Real Estate Agent Scripts for Homes That Need Work](/blog/agent-scripts-homes-that-need-work-winnipeg)"
     }
   ],
   "faqsTitle": "Pre-listing renovation questions",

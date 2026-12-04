@@ -1102,7 +1102,7 @@
       "note": "Drive piece A18, imported 2026-11-05; keywords from the file, validate volume."
     },
     "/blog/commercial-property-appraisal-capital-projects": {
-      "status": "planned",
+      "status": "live",
       "primary": ["refinancing commercial property"],
       "secondary": [
         "refinancing commercial property 2026",
@@ -1164,7 +1164,7 @@
       "note": "Drive piece A24, imported 2026-11-05; keywords from the file, validate volume."
     },
     "/blog/early-contractor-involvement-architects": {
-      "status": "planned",
+      "status": "live",
       "primary": ["early contractor involvement"],
       "secondary": ["construction partners for architects Winnipeg"],
       "supporting": [],
@@ -1236,7 +1236,7 @@
       "note": "Drive piece B01, imported 2026-11-05; keywords from the file, validate volume."
     },
     "/blog/agent-scripts-homes-that-need-work-winnipeg": {
-      "status": "planned",
+      "status": "live",
       "primary": ["real estate agent scripts"],
       "secondary": [
         "handling buyer objections real estate",
@@ -1428,7 +1428,7 @@
       "note": "Drive piece B19, imported 2026-11-05; keywords from the file, validate volume."
     },
     "/blog/commercial-mortgage-renewal-renovations-winnipeg": {
-      "status": "planned",
+      "status": "live",
       "primary": ["renovations before commercial mortgage renewal"],
       "secondary": [
         "commercial building renovations Winnipeg",

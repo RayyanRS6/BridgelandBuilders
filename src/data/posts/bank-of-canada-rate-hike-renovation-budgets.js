@@ -302,31 +302,32 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "understanding-roi-which-commercial-renovations-bring-the-most-value",
-      "title": "Commercial Renovation ROI: Which Upgrades Pay Back?",
-      "excerpt": "A plain-language way to judge whether a commercial renovation will pay for itself, which kinds of upgrades tend to earn their cost back, and what quietly eats into the return.",
+      "slug": "commercial-mortgage-renewal-renovations-winnipeg",
+      "title": "Renovations Before a Commercial Mortgage Renewal or Sale",
+      "excerpt": "Lenders and buyers look closely at building condition. Which commercial building renovations in Winnipeg strengthen your position before a renewal or sale.",
       "category": "Commercial",
-      "date": "2026-08-12",
-      "readMinutes": 7,
+      "date": "2026-12-04",
+      "readMinutes": 4,
       "image": {
-        "base": "/images/blog/understanding-roi-which-commercial/title-graphic-reading-understanding",
+        "base": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "90ed6161",
-          "52b03fa5",
-          "e95b1d18"
+          "eea485d3",
+          "9d331107",
+          "c6df1a2c"
         ],
         "avif": [
-          "7be4d1c9",
-          "5a9d610c",
-          "537414ab"
+          "ba98b92b",
+          "27799cf9",
+          "17c73a89"
         ],
         "main": 1
-      }
+      },
+      "thumbnail": true
     }
   ]
 };

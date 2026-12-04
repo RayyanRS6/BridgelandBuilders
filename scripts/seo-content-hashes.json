@@ -8,15 +8,19 @@
     "updated": "2026-12-02"
   },
   "/blog": {
-    "hash": "301045a07955a425",
+    "hash": "db75908afae4597e",
     "updated": "2026-11-05"
+  },
+  "/blog/agent-scripts-homes-that-need-work-winnipeg": {
+    "hash": "b60d35cf69d30bd8",
+    "updated": "2026-12-04"
   },
   "/blog/asbestos-testing-before-renovating-manitoba": {
     "hash": "c63a668c0554c12a",
     "updated": "2026-10-15"
   },
   "/blog/bank-of-canada-rate-hike-renovation-budgets": {
-    "hash": "712d1d33eefa177d",
+    "hash": "7279e3de5418d18d",
     "updated": "2026-12-02"
   },
   "/blog/basement-development-permits-winnipeg": {
@@ -36,7 +40,7 @@
     "updated": "2026-10-15"
   },
   "/blog/capital-planning-property-managers-winnipeg": {
-    "hash": "5040ab033afd53cf",
+    "hash": "f18375cbf3788d4d",
     "updated": "2026-12-02"
   },
   "/blog/check-permit-history-winnipeg-house": {
@@ -55,8 +59,20 @@
     "hash": "9bd88765be98e6da",
     "updated": "2026-12-02"
   },
+  "/blog/commercial-mortgage-renewal-renovations-winnipeg": {
+    "hash": "06096e5e0e848f16",
+    "updated": "2026-12-04"
+  },
+  "/blog/commercial-property-appraisal-capital-projects": {
+    "hash": "65f9d62698e1f45c",
+    "updated": "2026-12-04"
+  },
+  "/blog/early-contractor-involvement-architects": {
+    "hash": "219c4e958eb90a10",
+    "updated": "2026-12-04"
+  },
   "/blog/efficiency-manitoba-commercial-rebates": {
-    "hash": "9b8c9bc71793fc69",
+    "hash": "6be261743c3e36bd",
     "updated": "2026-12-02"
   },
   "/blog/ensuite-renovation-winnipeg": {
@@ -140,7 +156,7 @@
     "updated": "2026-10-13"
   },
   "/blog/pre-listing-renovations-winnipeg": {
-    "hash": "07c4a15abf4ac0b2",
+    "hash": "88ffd7b17c3f2179",
     "updated": "2026-12-02"
   },
   "/blog/purchase-plus-improvements-mortgage-winnipeg": {
@@ -184,7 +200,7 @@
     "updated": "2026-10-23"
   },
   "/blog/trusted-trades-list-real-estate-agents": {
-    "hash": "57439a9402086198",
+    "hash": "ca5210fc6dd9a5ea",
     "updated": "2026-12-02"
   },
   "/blog/understanding-roi-which-commercial-renovations-bring-the-most-value": {
@@ -208,11 +224,11 @@
     "updated": "2026-10-15"
   },
   "/blog/window-condensation-winnipeg-winter": {
-    "hash": "2059b5738f5aec59",
+    "hash": "9bc9c0cc5c3dfc3e",
     "updated": "2026-10-15"
   },
   "/blog/winnipeg-construction-costs-2026": {
-    "hash": "6c0cf590ca49b9df",
+    "hash": "1726a6dae994c997",
     "updated": "2026-12-02"
   },
   "/blog/winnipeg-housing-market-september-2026": {

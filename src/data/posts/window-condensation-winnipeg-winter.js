@@ -376,32 +376,32 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "asbestos-testing-before-renovating-manitoba",
-      "title": "Asbestos Testing Before Renovating in Manitoba: Vermiculite and the 2025 Rules",
-      "excerpt": "Older Manitoba homes can hide asbestos in plaster, floor tiles, siding and vermiculite insulation. When to test, who should do it, and what the Province’s December 2025 asbestos rules mean for your renovation.",
-      "category": "Older Homes",
-      "date": "2026-10-15",
-      "readMinutes": 10,
+      "slug": "commercial-property-appraisal-capital-projects",
+      "title": "Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value",
+      "excerpt": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
+      "category": "Commercial",
+      "date": "2026-12-04",
+      "readMinutes": 6,
       "image": {
-        "base": "/images/blog/asbestos-testing-before-renovating/title-card-asbestos-testing-before",
+        "base": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "647701ea",
-          "e82e0b35",
-          "d62a9906"
+          "0f0c714f",
+          "fe36a86a",
+          "4de52c47"
         ],
         "avif": [
-          "a81bb4f7",
-          "a3e4bb73",
-          "4b20838b"
+          "9d9e68b6",
+          "902a69ea",
+          "621ed5c9"
         ],
         "main": 1
       },
-      "titleCard": true
+      "thumbnail": true
     }
   ]
 };

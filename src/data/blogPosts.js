@@ -23,6 +23,980 @@ export const BLOG_CATEGORIES = [
 /** Published posts only (blog-raw status "published"), newest first, with bodies. */
 export const BLOG_POSTS = [
   {
+    "slug": "early-contractor-involvement-architects",
+    "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects",
+    "metaTitle": "Early Contractor Involvement: Guide for Winnipeg Architects",
+    "metaDescription": "A design that looks affordable at concept can blow the budget at tender. How early contractor involvement can help Winnipeg architects protect budgets.",
+    "excerpt": "A design that looks affordable at concept can blow the budget at tender. How early contractor involvement can help Winnipeg architects protect budgets.",
+    "category": "Commercial",
+    "categories": [
+      "Commercial"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "readMinutes": 6,
+    "hero": null,
+    "heroSrc": "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-880.f57f3a05.webp",
+    "heroSrcSet": "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-480.9351a864.webp 480w, /images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-880.f57f3a05.webp 880w, /images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-1320.c946a7d6.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-480.98d1c095.avif 480w, /images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-880.d403feab.avif 880w, /images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-1320.a7bd3fa7.avif 1320w",
+    "ogImage": "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-1200x630.60c63907.jpg",
+    "schemaImages": [
+      "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-1200x675.735f6643.jpg",
+      "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-1200x900.0040358a.jpg",
+      "/images/blog/early-contractor-involvement-architects/cost-volatility-is-making-early-1200x1200.3a994ba8.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Architect and contractor reviewing construction drawings beside a white building model",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/general-contracting"
+    ],
+    "ctaService": "/services/general-contracting",
+    "ctaPrimary": "visit",
+    "cluster": "commercial-planning",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "A volatile cost environment"
+      },
+      {
+        "t": "p",
+        "x": "Early contractor involvement matters more when costs move quickly. Metals and mechanical and electrical components led a rise in Winnipeg construction costs of 4% or more in 2025, according to [Altus Group's 2026 Cost Guide insights](https://www.altusgroup.com/insights/caution-in-2026-optimistic-for-2027-cost-guide-insights/). Altus ties the metal increases to US tariffs and trade uncertainty at the national level."
+      },
+      {
+        "t": "p",
+        "x": "Labour costs are rising with inflation too. In Winnipeg, Altus says availability is holding steady with demand expected to grow; across Canada, it calls shortages the most persistent constraint."
+      },
+      {
+        "t": "p",
+        "x": "Since Altus published in April 2026, conditions have tightened. The Bank of Canada [raised its policy rate to 2.50%](https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/) on October 28, 2026, with oil prices persistently high and new US tariffs expected to slow growth."
+      },
+      {
+        "t": "p",
+        "x": "[Statistics Canada](https://www150.statcan.gc.ca/n1/daily-quotidien/261019/dq261019a-eng.htm) put September 2026 inflation at 3.1%, and the Bank's [Monetary Policy Report](https://www.bankofcanada.ca/publications/mpr/mpr-2026-10-28/tariff-assumptions/) says trade talks with the United States broke down in late August."
+      },
+      {
+        "t": "p",
+        "x": "For architects, that means the cost assumptions behind a design can change between schematic design and tender. Projects that come in over budget can lead to redesign, delays and frustrated clients."
+      },
+      {
+        "t": "h2",
+        "x": "Where renovation projects go wrong"
+      },
+      {
+        "t": "p",
+        "x": "Renovation work is especially prone to surprises because the existing building is never fully known until demolition starts. Common issues include:"
+      },
+      {
+        "t": "li",
+        "x": "**Hidden conditions:** rotted framing, damaged masonry, outdated materials behind walls."
+      },
+      {
+        "t": "li",
+        "x": "**Hazardous materials** such as [asbestos in older buildings](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "li",
+        "x": "**Unexpected structure** that limits planned openings or layouts."
+      },
+      {
+        "t": "li",
+        "x": "**Long-lead items,** such as windows and storefronts, that do not arrive in time."
+      },
+      {
+        "t": "li",
+        "x": "**Material substitutions** forced by availability or price."
+      },
+      {
+        "t": "p",
+        "x": "Each surprise costs time and money, and puts pressure on the design team."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: early involvement de-risks design"
+      },
+      {
+        "t": "p",
+        "x": "Bringing a contractor in during design, rather than at tender, gives architects real-world input when it is still cheap to change course. A good construction partner can:"
+      },
+      {
+        "t": "oli",
+        "x": "**Provide cost feedback** on design options as they develop."
+      },
+      {
+        "t": "oli",
+        "x": "**Investigate existing conditions** through selective demolition or exploratory openings, once suspect materials have been tested."
+      },
+      {
+        "t": "oli",
+        "x": "**Advise on sequencing,** especially in occupied buildings."
+      },
+      {
+        "t": "oli",
+        "x": "**Flag long-lead and tariff-exposed items** so they can be ordered early or substituted."
+      },
+      {
+        "t": "oli",
+        "x": "**Suggest alternatives** that achieve the design intent at lower cost or risk."
+      },
+      {
+        "t": "p",
+        "x": "Not every contractor offers all of this, so ask each one what they do during design and whether it is paid work. The value is in a construction partner who understands both design intent and how buildings are actually put together."
+      },
+      {
+        "t": "h2",
+        "x": "What architects should look for in early contractor involvement"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Quality",
+          "Why it matters"
+        ],
+        "rows": [
+          [
+            "Renovation experience",
+            "Understands existing-building risks"
+          ],
+          [
+            "Multi-trade capability",
+            "Can price and deliver several scopes"
+          ],
+          [
+            "Clear written pricing",
+            "Sets out the scope, allowances and how changes are priced"
+          ],
+          [
+            "Respect for design intent",
+            "Suggests alternatives without compromising the concept"
+          ],
+          [
+            "Local knowledge",
+            "Knows Winnipeg permits, suppliers and conditions"
+          ]
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Engagement models"
+      },
+      {
+        "t": "p",
+        "x": "Architects and clients can involve contractors early in several ways:"
+      },
+      {
+        "t": "li",
+        "x": "**Pre-construction services agreements**, where the contractor is paid for estimating, constructability reviews and investigations."
+      },
+      {
+        "t": "li",
+        "x": "**Construction management**, with the contractor engaged through design and construction."
+      },
+      {
+        "t": "li",
+        "x": "**A site walk against the drawings**, where the contractor checks the drawings against the building and raises conflicts before work starts."
+      },
+      {
+        "t": "p",
+        "x": "Each model has different implications for procurement and fees, and the right choice depends on the client and project."
+      },
+      {
+        "t": "h2",
+        "x": "Making the case to clients"
+      },
+      {
+        "t": "p",
+        "x": "Some clients resist paying for pre-construction services, seeing them as an extra cost. Architects can make the case by pointing to the cost of redesign after a failed tender, the risk of hidden conditions in renovation work and the value of early ordering for long-lead items."
+      },
+      {
+        "t": "p",
+        "x": "In a volatile market, paying for early contractor input can help protect the overall budget."
+      },
+      {
+        "t": "h2",
+        "x": "What to watch"
+      },
+      {
+        "t": "p",
+        "x": "Watch the Bank of Canada's December 9, 2026 decision and trade developments with the United States. Both can affect project financing and material costs in 2027. Projects in design now should build in flexibility for either outcome."
+      },
+      {
+        "t": "h2",
+        "x": "An example from existing-building work"
+      },
+      {
+        "t": "p",
+        "x": "This is a made-up illustration, not a real job. Consider a masonry building being renovated for a new use. The design calls for a wider opening in an interior masonry wall. Exploratory openings during design suggest that the wall is load-bearing and in poor condition."
+      },
+      {
+        "t": "p",
+        "x": "Discovering this during design allows the architect to adjust the layout and a structural engineer to assess the wall and plan repairs before tender. Discovering it during construction would mean change orders, delays and difficult conversations with the client. Early contractor involvement turns surprises into design inputs."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Cost volatility makes early contractor involvement more valuable. Winnipeg architects who bring construction partners into the design process can test costs, uncover existing conditions and help protect their clients' budgets."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders works as a [general contractor](/services/general-contracting) on renovations and fit-ups in Winnipeg and nearby communities, and architects, interior designers and engineers can hand us their drawings and specifications. We walk the site against the drawings before work starts, ask questions early, and raise conflicts before they turn into change orders."
+      },
+      {
+        "t": "p",
+        "x": "**Have drawings for a renovation?** [**Book a Free On-Site Visit**](/book-online) with Bridgeland Builders and walk the site with us, drawings in hand, for a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [General contracting services](/services/general-contracting) · [Commercial renovation planning guide](/blog/how-to-prepare-your-business-for-a-major-renovation) · [Winnipeg Construction Costs 2026: Tariffs, Metals, Labour](/blog/winnipeg-construction-costs-2026)"
+      }
+    ],
+    "faqsTitle": "Early contractor involvement questions",
+    "faqs": [
+      {
+        "q": "What is early contractor involvement in construction?",
+        "a": "Early contractor involvement means bringing a contractor in during design, rather than at tender, so architects get real-world input while it is still cheap to change course. A good construction partner can give cost feedback, investigate existing conditions, advise on sequencing, flag long-lead and tariff-exposed items, and suggest alternatives that achieve the design intent at lower cost or risk."
+      },
+      {
+        "q": "How can architects bring a contractor in early on a project?",
+        "a": "There are several engagement models. Under a pre-construction services agreement, the contractor is paid for estimating, constructability reviews and investigations. Under construction management, the contractor is engaged through design and construction. A site walk against the drawings lets the contractor check them against the building and raise conflicts before work starts. Each has different implications for procurement and fees."
+      },
+      {
+        "q": "Is it worth paying for pre-construction services on a renovation?",
+        "a": "In a volatile market, paying for early contractor input can help protect the overall budget. Some clients see pre-construction services as an extra cost, but architects can point to the cost of redesign after a failed tender, the risk of hidden conditions in renovation work and the value of early ordering for long-lead items."
+      },
+      {
+        "q": "What should Winnipeg architects look for in a construction partner?",
+        "a": "Look for renovation experience, so the contractor understands existing-building risks, and multi-trade capability to price and deliver several scopes. Clear written pricing should set out the scope, allowances and how changes are priced. The contractor should respect design intent, suggesting alternatives without compromising the concept, and know Winnipeg permits, suppliers and conditions."
+      }
+    ],
+    "answer": "When construction costs and interest rates move quickly, designs that look affordable at concept stage can blow budgets at tender. Bringing a construction partner into the process early can help Winnipeg architects test costs, sequencing and constructability before the drawings are final.",
+    "sources": [
+      {
+        "label": "Altus Group: Cautious in 2026, optimistic for 2027, Cost Guide insights (April 23, 2026)",
+        "url": "https://www.altusgroup.com/insights/caution-in-2026-optimistic-for-2027-cost-guide-insights/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Bank of Canada raises the policy rate to 2.5% (Oct 28, 2026)",
+        "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Statistics Canada: Consumer Price Index, September 2026",
+        "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261019/dq261019a-eng.htm",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Monetary Policy Report, October 2026, tariff and other assumptions",
+        "url": "https://www.bankofcanada.ca/publications/mpr/mpr-2026-10-28/tariff-assumptions/",
+        "accessed": "2026-11-04"
+      }
+    ],
+    "reviewBy": "2026-12-09"
+  },
+  {
+    "slug": "commercial-mortgage-renewal-renovations-winnipeg",
+    "title": "Renovations Before a Commercial Mortgage Renewal or Sale",
+    "metaTitle": "Renovations Before a Commercial Mortgage Renewal or Sale",
+    "metaDescription": "Lenders and buyers look closely at building condition. Which commercial building renovations in Winnipeg strengthen your position before a renewal or sale.",
+    "excerpt": "Lenders and buyers look closely at building condition. Which commercial building renovations in Winnipeg strengthen your position before a renewal or sale.",
+    "category": "Commercial",
+    "categories": [
+      "Commercial"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "readMinutes": 4,
+    "hero": null,
+    "heroSrc": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-880.9d331107.webp",
+    "heroSrcSet": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-480.eea485d3.webp 480w, /images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-880.9d331107.webp 880w, /images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-1320.c6df1a2c.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-480.ba98b92b.avif 480w, /images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-880.27799cf9.avif 880w, /images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-1320.17c73a89.avif 1320w",
+    "ogImage": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-1200x630.c048a21c.jpg",
+    "schemaImages": [
+      "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-1200x675.b914cf0e.jpg",
+      "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-1200x900.f11401c6.jpg",
+      "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial-1200x1200.2a97aaf5.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Mid-rise commercial building with a glass lobby entrance and landscaping",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "commercial-costs",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Winnipeg commercial owners who financed or refinanced when rates were at historic lows may now be renewing in a different world, which makes any renovations before a commercial mortgage renewal worth planning carefully."
+      },
+      {
+        "t": "p",
+        "x": "The Bank of Canada's policy rate rose [to 2.50% on October 28, 2026](https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/), its first increase since [July 2023](https://www.bankofcanada.ca/2023/07/fad-press-release-2023-07-12/). That is well above where it sat in [2020](https://www.bankofcanada.ca/2020/03/press-release-2020-03-27/) and [2021](https://www.bankofcanada.ca/2021/12/fad-press-release-2021-12-08/), and lenders may look closely at older buildings."
+      },
+      {
+        "t": "p",
+        "x": "Whether you're renewing, refinancing or selling, the building's income and condition can shape the outcome. Here's how targeted [commercial building renovations in Winnipeg](/services/commercial-renovations) can strengthen your position, and when to do them."
+      },
+      {
+        "t": "h2",
+        "x": "Why condition matters at renewal or sale"
+      },
+      {
+        "t": "p",
+        "x": "Lenders and buyers usually look at three things:"
+      },
+      {
+        "t": "oli",
+        "x": "**Net operating income:** rent collected minus operating costs."
+      },
+      {
+        "t": "oli",
+        "x": "**Occupancy and lease terms:** how much space is leased, and for how long."
+      },
+      {
+        "t": "oli",
+        "x": "**Physical condition:** deferred maintenance can become a deduction from value, or a lender requirement."
+      },
+      {
+        "t": "p",
+        "x": "Renovations that help lease vacant space, lower operating costs or clear deferred maintenance can help on these fronts."
+      },
+      {
+        "t": "h2",
+        "x": "Commercial building renovations that improve your numbers"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Goal",
+          "Renovation",
+          "Possible effect"
+        ],
+        "rows": [
+          [
+            "Lease vacant space",
+            "Vacant-unit renovations, tenant improvements",
+            "Higher occupancy and income"
+          ],
+          [
+            "Keep tenants",
+            "Common-area and washroom upgrades, renewal improvements",
+            "Longer leases, fewer vacancies"
+          ],
+          [
+            "Lower costs",
+            "Windows, doors, air sealing, LED lighting",
+            "Lower operating expenses"
+          ],
+          [
+            "Clear due-diligence issues",
+            "Masonry repairs, exterior envelope, life-safety items",
+            "Fewer lender conditions or price cuts"
+          ],
+          [
+            "Widen the buyer pool",
+            "Accessibility upgrades, flexible layouts",
+            "More potential tenants and buyers"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "x": "For the energy items, [Efficiency Manitoba commercial rebates](/blog/efficiency-manitoba-commercial-rebates) may cover part of the cost, if the project qualifies and you have approval before the work starts."
+      },
+      {
+        "t": "h2",
+        "x": "Timing: start 12 to 18 months ahead"
+      },
+      {
+        "t": "p",
+        "x": "Leasing new space takes time: design, permits, construction, then marketing. To show stronger income at renewal or sale, start well before the date."
+      },
+      {
+        "t": "li",
+        "x": "**18 months out:** review leases, vacancies and building condition, and ask your lender what it will want to see. Get a building condition assessment if you don't have a recent one, since [some lenders ask for one](https://www.mcap.com/Content/MCAP/Docs/MCAP%20Commercial%20Mortgage%20Document%20Checklist_EN.pdf)."
+      },
+      {
+        "t": "li",
+        "x": "**12 months out:** aim to have vacant-unit renovations, common-area upgrades and envelope repairs done."
+      },
+      {
+        "t": "li",
+        "x": "**6 months out:** lease up, document improvements, and gather invoices and any manufacturers' warranties for lenders or buyers."
+      },
+      {
+        "t": "h2",
+        "x": "What lenders and buyers may want to see"
+      },
+      {
+        "t": "li",
+        "x": "Invoices and any manufacturers' warranties for recent capital work"
+      },
+      {
+        "t": "li",
+        "x": "Permits closed with final inspections"
+      },
+      {
+        "t": "li",
+        "x": "A list of completed and planned capital improvements"
+      },
+      {
+        "t": "li",
+        "x": "Signed leases for newly renovated space"
+      },
+      {
+        "t": "h2",
+        "x": "Consider your buyer"
+      },
+      {
+        "t": "p",
+        "x": "If you're selling, think about who's likely to buy. Owner-occupiers may want move-in-ready space. Investors want leased income and low deferred maintenance. Developers may care more about land and zoning than finishes, so heavy renovation may not pay."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Owners who start early, fix what lenders and buyers are likely to question, and use renovations to lease space before the deadline put themselves in a stronger position for a renewal or sale."
+      },
+      {
+        "t": "p",
+        "x": "**Preparing a building for renewal or sale?** Bridgeland Builders delivers commercial building renovations in Winnipeg and nearby communities: vacant units, tenant turnovers, washrooms and common areas, plus [masonry repairs](/services/masonry-stucco) and [windows and doors](/services/windows-and-doors). [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "General information, not financial advice. Talk to your lender, accountant or lawyer about your own renewal or sale."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial building renovations in Winnipeg](/services/commercial-renovations) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) · [Refinancing Commercial Property: Projects That Protect Value](/blog/commercial-property-appraisal-capital-projects) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
+      }
+    ],
+    "faqsTitle": "Renewal and sale questions",
+    "faqs": [
+      {
+        "q": "What renovations should you do before selling a commercial building in Winnipeg?",
+        "a": "It depends on who is likely to buy. Owner-occupiers may want move-in-ready space, while investors want leased income and low deferred maintenance. Developers may care more about land and zoning than finishes, so heavy renovation may not pay. Accessibility upgrades and flexible layouts can widen the buyer pool."
+      },
+      {
+        "q": "What should a commercial owner do 18 months before a mortgage renewal?",
+        "a": "Review leases, vacancies and building condition, and ask your lender what it will want to see. Get a building condition assessment if you don't have a recent one, since some lenders ask for one. By 12 months out, aim to have vacant-unit renovations, common-area upgrades and envelope repairs done."
+      },
+      {
+        "q": "Which renovations lower a commercial building's operating costs before a renewal?",
+        "a": "Windows, doors, air sealing and LED lighting can lower operating expenses, which matters because lenders and buyers usually look at net operating income: rent collected minus operating costs. For these energy items, Efficiency Manitoba commercial rebates may cover part of the cost, if the project qualifies and you have approval before the work starts."
+      },
+      {
+        "q": "How does deferred maintenance affect a commercial mortgage renewal in Winnipeg?",
+        "a": "Deferred maintenance can become a deduction from value, or a lender requirement, and lenders may look closely at older buildings. Clearing due-diligence issues such as masonry repairs, the exterior envelope and life-safety items can mean fewer lender conditions or price cuts. Talk to your lender, accountant or lawyer about your own renewal."
+      }
+    ],
+    "answer": "The renovations most likely to help before a commercial mortgage renewal or sale are those that help lease vacant space, lower operating costs or clear deferred maintenance, because lenders and buyers usually look at income, occupancy and condition. Start 12 to 18 months ahead, and keep invoices, closed permits and signed leases to show them.",
+    "sources": [
+      {
+        "label": "Bank of Canada: Bank of Canada raises the policy rate to 2.5% (Oct 28, 2026)",
+        "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Raises the overnight rate target to 5% (July 12, 2023)",
+        "url": "https://www.bankofcanada.ca/2023/07/fad-press-release-2023-07-12/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Holds the overnight rate at 1/4 percent (Dec 8, 2021)",
+        "url": "https://www.bankofcanada.ca/2021/12/fad-press-release-2021-12-08/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Lowers the overnight rate target to 1/4 percent (March 27, 2020)",
+        "url": "https://www.bankofcanada.ca/2020/03/press-release-2020-03-27/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "MCAP: Common documents required for a commercial mortgage",
+        "url": "https://www.mcap.com/Content/MCAP/Docs/MCAP%20Commercial%20Mortgage%20Document%20Checklist_EN.pdf",
+        "accessed": "2026-11-04"
+      }
+    ],
+    "reviewBy": "2026-12-09"
+  },
+  {
+    "slug": "commercial-property-appraisal-capital-projects",
+    "title": "Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value",
+    "metaTitle": "Refinancing Commercial Property: Projects That Protect Value",
+    "metaDescription": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
+    "excerpt": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
+    "category": "Commercial",
+    "categories": [
+      "Commercial"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "readMinutes": 6,
+    "hero": null,
+    "heroSrc": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-880.fe36a86a.webp",
+    "heroSrcSet": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-480.0f0c714f.webp 480w, /images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-880.fe36a86a.webp 880w, /images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-1320.4de52c47.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-480.9d9e68b6.avif 480w, /images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-880.902a69ea.avif 880w, /images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-1320.621ed5c9.avif 1320w",
+    "ogImage": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-1200x630.b29f34c3.jpg",
+    "schemaImages": [
+      "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-1200x675.95a20b43.jpg",
+      "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-1200x900.035192a6.jpg",
+      "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital-1200x1200.edad76d8.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Modern commercial building with large dark-framed windows and panel cladding against a blue sky",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/windows-and-doors"
+    ],
+    "ctaService": "/services/windows-and-doors",
+    "ctaPrimary": "visit",
+    "cluster": "commercial-costs",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "The refinancing squeeze"
+      },
+      {
+        "t": "p",
+        "x": "The Bank of Canada [raised its policy rate to 2.50% on October 28, 2026](https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/), its first increase since [July 2023](https://www.bankofcanada.ca/2023/07/fad-press-release-2023-07-12/), and said there could be a need to raise it further. For anyone refinancing commercial property, that matters: a commercial mortgage written when rates were lower can renew at a higher one."
+      },
+      {
+        "t": "p",
+        "x": "At renewal, a lender may order a new appraisal and review the property's condition and income. Requirements vary. One lender's [commercial mortgage document checklist](https://www.mcap.com/Content/MCAP/Docs/MCAP%20Commercial%20Mortgage%20Document%20Checklist_EN.pdf) lists an appraisal and a building condition assessment or engineer's report, where required."
+      },
+      {
+        "t": "p",
+        "x": "If the building's value has fallen, or if the lender sees significant capital needs, the owner may face a lower loan amount or a requirement to fund repairs."
+      },
+      {
+        "t": "h2",
+        "x": "What lenders and appraisers look for in building condition"
+      },
+      {
+        "t": "p",
+        "x": "Appraisers and lenders assess risk, and their criteria vary. Condition items that can raise red flags include:"
+      },
+      {
+        "t": "li",
+        "x": "**Failing windows** with fogged glass, rotted frames or visible leaks."
+      },
+      {
+        "t": "li",
+        "x": "**Damaged or outdated exterior doors** that are hard to secure."
+      },
+      {
+        "t": "li",
+        "x": "**Cracked or spalling masonry.**"
+      },
+      {
+        "t": "li",
+        "x": "**Water staining** inside the building."
+      },
+      {
+        "t": "li",
+        "x": "**High vacancy or turnover** linked to building condition."
+      },
+      {
+        "t": "p",
+        "x": "If a building condition assessment lists major envelope repairs, ask your lender how that affects the loan, including any holdback or change to the loan amount."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: fix the visible risks before the appraisal"
+      },
+      {
+        "t": "p",
+        "x": "Owners cannot control interest rates, but they can deal with the condition problems an appraiser would see. Strategic capital spending before a refinancing can protect value in three ways:"
+      },
+      {
+        "t": "oli",
+        "x": "**Reducing identified capital needs,** so the lender sees fewer future costs."
+      },
+      {
+        "t": "oli",
+        "x": "**Supporting income,** by keeping tenants and reducing vacancy."
+      },
+      {
+        "t": "oli",
+        "x": "**Improving first impressions** for tenants and buyers."
+      },
+      {
+        "t": "p",
+        "x": "The best candidates are projects that address obvious condition issues. [Exterior window and door installation](/services/windows-and-doors) can be near the top of the list, because these components are highly visible and closely linked to water and energy issues."
+      },
+      {
+        "t": "h2",
+        "x": "Prioritizing work"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Priority",
+          "Work",
+          "Why"
+        ],
+        "rows": [
+          [
+            "1",
+            "Water-related repairs: masonry, failed windows",
+            "Water damage can spread, and a lender may ask about it"
+          ],
+          [
+            "2",
+            "Exterior doors and entrances",
+            "Security, appearance and tenant experience"
+          ],
+          [
+            "3",
+            "Common-area flooring and paint",
+            "First impression and tenant satisfaction"
+          ],
+          [
+            "4",
+            "Unit or suite upgrades",
+            "Supports rent and occupancy"
+          ]
+        ]
+      },
+      {
+        "t": "h2",
+        "x": "Timing your projects"
+      },
+      {
+        "t": "p",
+        "x": "Refinancing can take time, so owners should:"
+      },
+      {
+        "t": "li",
+        "x": "**Review condition early,** ideally 12 to 18 months before renewal."
+      },
+      {
+        "t": "li",
+        "x": "**Get quotes over the winter** and schedule exterior work for the warmer months."
+      },
+      {
+        "t": "li",
+        "x": "**Keep records** of work completed, including invoices and photos, to share with lenders."
+      },
+      {
+        "t": "li",
+        "x": "**Consider phasing:** complete the most visible items before the appraisal, then plan the rest."
+      },
+      {
+        "t": "h2",
+        "x": "Energy and operating costs"
+      },
+      {
+        "t": "p",
+        "x": "Window and door upgrades can also lower operating costs. After a 4.0% general rate increase in 2026, [Manitoba Hydro's electricity revenue increases](https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2026-nr/nr-mh-gra-fiscal-2026-2028-march-19-2026-english.pdf) average 3.5% in 2027 and 3.0% in 2028, and your customer class may pay more or less than that. These increases raise the cost of running electrically heated buildings with air leaks."
+      },
+      {
+        "t": "p",
+        "x": "Lower operating expenses improve net operating income, which can affect valuation. Programs such as [Efficiency Manitoba's Commercial Deep Energy Retrofit Program](https://efficiencymb.ca/business/deep-energy-retrofit/) may help with larger projects that meet savings targets, but approval is required before work begins."
+      },
+      {
+        "t": "p",
+        "x": "Our guide to [Efficiency Manitoba commercial rebates](/blog/efficiency-manitoba-commercial-rebates) covers its other programs, including the Building Envelope Program for windows and glazed doors, which requires a contractor registered with Efficiency Manitoba."
+      },
+      {
+        "t": "h2",
+        "x": "Questions to ask your lender"
+      },
+      {
+        "t": "p",
+        "x": "Owners approaching renewal should talk to their lender early. Useful questions include: Will you require a new appraisal or building condition assessment? What condition items would affect the loan amount? Would completed repairs, with documentation, change the outcome? Are there holdbacks for capital work, and how are they released?"
+      },
+      {
+        "t": "p",
+        "x": "Those conversations help owners decide which projects to complete before renewal and which can be planned afterward."
+      },
+      {
+        "t": "h2",
+        "x": "Don't overlook the inside"
+      },
+      {
+        "t": "p",
+        "x": "Appraisers and lenders may also look at interior condition, especially in common areas and vacant units. Worn corridor flooring, damaged doors and peeling paint can suggest deferred maintenance even when systems are sound."
+      },
+      {
+        "t": "p",
+        "x": "New common-area flooring and paint can improve how the whole building presents to tenants and buyers. Vacant units should be in rentable condition, because lenders may discount income from units that need work before they can be leased."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Higher rates make refinancing harder, but owners can improve their position. Completing visible envelope repairs, especially exterior windows and doors, before an appraisal can reduce identified capital needs, support income and help protect property value."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders installs [exterior windows and doors](/services/windows-and-doors) and provides [masonry repair](/services/masonry-stucco), [flooring](/services/flooring) and [exterior painting](/services/exterior-painting) for commercial buildings in Winnipeg and nearby communities. Every job starts with a free on-site visit and a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "**Refinancing in the next year?** [**Book a Free On-Site Visit**](/book-online) from Bridgeland Builders for window and door replacement."
+      },
+      {
+        "t": "p",
+        "x": "General information, not financial advice. Talk to your lender, accountant or lawyer about your own refinancing."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Exterior window and door installation](/services/windows-and-doors) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) · [Renovations Before a Commercial Mortgage Renewal or Sale](/blog/commercial-mortgage-renewal-renovations-winnipeg)"
+      }
+    ],
+    "faqsTitle": "Refinancing and appraisal questions",
+    "faqs": [
+      {
+        "q": "Will a lender order a new appraisal when refinancing commercial property?",
+        "a": "It may. At renewal, a lender may order a new appraisal and review the property's condition and income, and requirements vary. If the building's value has fallen, or the lender sees significant capital needs, the owner may face a lower loan amount or a requirement to fund repairs."
+      },
+      {
+        "q": "Which repairs should come first before a commercial property appraisal?",
+        "a": "Water-related repairs, such as masonry and failed windows, come first, because water damage can spread and a lender may ask about it. Exterior doors and entrances come next, for security, appearance and tenant experience, followed by common-area flooring and paint, then unit or suite upgrades that support rent and occupancy."
+      },
+      {
+        "q": "Can window and door upgrades lower operating costs for a Manitoba commercial building?",
+        "a": "They can. After a 4.0% general rate increase in 2026, Manitoba Hydro's electricity revenue increases average 3.5% in 2027 and 3.0% in 2028, and your customer class may pay more or less than that. These increases raise the cost of running electrically heated buildings with air leaks, and lower operating expenses improve net operating income, which can affect valuation."
+      },
+      {
+        "q": "Does interior condition affect a commercial property appraisal?",
+        "a": "It can. Appraisers and lenders may look at interior condition, especially in common areas and vacant units. Worn corridor flooring, damaged doors and peeling paint can suggest deferred maintenance even when systems are sound, and lenders may discount income from units that need work before they can be leased."
+      }
+    ],
+    "answer": "Owners refinancing commercial property in 2026 and 2027 may face higher rates than they planned for, and lenders and appraisers may look closely at building condition. Visible deferred maintenance, especially failing windows, doors and masonry, can reduce valuations and loan amounts. Targeted envelope work before an appraisal can help protect value.",
+    "sources": [
+      {
+        "label": "Bank of Canada: Bank of Canada raises the policy rate to 2.5% (Oct 28, 2026)",
+        "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Raises the overnight rate target to 5% (July 12, 2023)",
+        "url": "https://www.bankofcanada.ca/2023/07/fad-press-release-2023-07-12/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "MCAP: Common documents required for a commercial mortgage",
+        "url": "https://www.mcap.com/Content/MCAP/Docs/MCAP%20Commercial%20Mortgage%20Document%20Checklist_EN.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Public Utilities Board: Notice of decision on Manitoba Hydro's general rate application (March 19, 2026)",
+        "url": "https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2026-nr/nr-mh-gra-fiscal-2026-2028-march-19-2026-english.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Efficiency Manitoba: Commercial Deep Energy Retrofit Program",
+        "url": "https://efficiencymb.ca/business/deep-energy-retrofit/",
+        "accessed": "2026-11-04"
+      }
+    ],
+    "reviewBy": "2026-12-09"
+  },
+  {
+    "slug": "agent-scripts-homes-that-need-work-winnipeg",
+    "title": "7 Real Estate Agent Scripts for Homes That Need Work",
+    "metaTitle": "7 Real Estate Agent Scripts for Homes That Need Work",
+    "metaDescription": "Seven scripts Winnipeg real estate agents can use when buyers or sellers say a home needs too much work, plus how to get a written renovation quote.",
+    "excerpt": "Seven scripts Winnipeg real estate agents can use when buyers or sellers say a home needs too much work, plus how to get a written renovation quote.",
+    "category": "Hiring a Contractor",
+    "categories": [
+      "Hiring a Contractor"
+    ],
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "readMinutes": 4,
+    "hero": null,
+    "heroSrc": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-880.41f7011b.webp",
+    "heroSrcSet": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-480.23d79ad5.webp 480w, /images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-880.41f7011b.webp 880w, /images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1320.45825717.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-480.9ddbcd12.avif 480w, /images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-880.307a8e15.avif 880w, /images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1320.a68c065b.avif 1320w",
+    "ogImage": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1200x630.acf643c6.jpg",
+    "schemaImages": [
+      "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1200x675.030b8f33.jpg",
+      "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1200x900.4eefbbad.jpg",
+      "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts-1200x1200.6b2c4cfc.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Real estate agent with a clipboard viewing a dated living room with worn carpet and wood panelling that needs work",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/whole-home-renovations"
+    ],
+    "ctaService": "/services/whole-home-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "home-sellers",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Winnipeg buyers have more choice than they did a year ago: in September 2026, active listings across the Winnipeg Regional Real Estate Board's market region were up 14%. Homes that need work can be the first ones they cross off, unless their agent helps them see the real cost. That is where good real estate agent scripts help."
+      },
+      {
+        "t": "p",
+        "x": "These seven scripts help you handle \"it needs too much work\" from both sides of the deal, and show where bringing in a renovation contractor early turns fear into numbers."
+      },
+      {
+        "t": "h2",
+        "x": "For buyers"
+      },
+      {
+        "t": "h3",
+        "x": "1. \"This house needs too much work.\""
+      },
+      {
+        "t": "p",
+        "x": "\"Let's find out what 'too much' actually costs. I can ask a renovation contractor to walk through and give us a written quote. If the work is mostly cosmetic, that's leverage for a lower price, and you choose the finishes.\""
+      },
+      {
+        "t": "h3",
+        "x": "2. \"We can't afford the house and the renovation.\""
+      },
+      {
+        "t": "p",
+        "x": "\"Some lenders offer [purchase-plus-improvements mortgages](/blog/purchase-plus-improvements-mortgage-winnipeg), which add the renovation cost to your mortgage. Let's ask your lender if you qualify, and get a contractor quote to support the application.\""
+      },
+      {
+        "t": "h3",
+        "x": "3. \"What if we find more problems after we move in?\""
+      },
+      {
+        "t": "p",
+        "x": "\"That's what the inspection is for. Let's make the offer conditional on inspection, then have a contractor price anything the inspector flags before we remove conditions.\""
+      },
+      {
+        "t": "h3",
+        "x": "4. \"The basement isn't finished. Is that a dealbreaker?\""
+      },
+      {
+        "t": "p",
+        "x": "\"Not necessarily. [An unfinished basement](/services/basement-renovations) can be a blank slate: a family room, office or even a [legal secondary suite](/blog/secondary-suite-rules-winnipeg) for rental income. Let's get an estimate and check the permit requirements before you decide.\""
+      },
+      {
+        "t": "h2",
+        "x": "For sellers"
+      },
+      {
+        "t": "h3",
+        "x": "5. \"Buyers should see past the dated kitchen.\""
+      },
+      {
+        "t": "p",
+        "x": "\"Some will, but with more listings out there, others won't even book a showing. A few targeted updates (paint, lighting, hardware, flooring) can change how the home photographs. Let's price those against the likely price reduction if we list as-is.\""
+      },
+      {
+        "t": "h3",
+        "x": "6. \"I don't want to spend money before I sell.\""
+      },
+      {
+        "t": "p",
+        "x": "\"That's fair. Let's compare two plans: list as-is at a lower price, or pay for the fixes buyers notice most. I'll get a written contractor quote so you're choosing with real numbers.\""
+      },
+      {
+        "t": "h3",
+        "x": "7. \"Should we just fix everything the inspector might find?\""
+      },
+      {
+        "t": "p",
+        "x": "\"Let's focus on what matters most: safety items, leaks, and anything that would scare a lender or insurer. A pre-listing inspection can show us [what's worth fixing](/blog/pre-listing-renovations-winnipeg).\""
+      },
+      {
+        "t": "h2",
+        "x": "How Winnipeg agents can use these scripts well"
+      },
+      {
+        "t": "oli",
+        "x": "**Have a contractor you trust.** Honest written quotes make you more useful to clients. Before you refer anyone, run [WCB's clearance search](/blog/how-to-check-a-contractors-wcb-clearance-manitoba), look them up at the Companies Office, check past job addresses in the City's permit search, and ask for references."
+      },
+      {
+        "t": "oli",
+        "x": "**Use numbers, not opinions.** A written quote beats \"it's probably expensive\" every time."
+      },
+      {
+        "t": "oli",
+        "x": "**Stay neutral.** Present options and let clients decide."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "In a market with more listings, homes that need work don't sell themselves. Agents who can turn \"needs work\" into a clear plan and a written price give clients something solid to decide on."
+      },
+      {
+        "t": "p",
+        "x": "**Have a client with a home that needs work?** Bridgeland Builders plans interior and whole home renovations in Winnipeg and nearby communities, with the scope set out in a free written quote after the visit. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Whole home renovations](/services/whole-home-renovations) · [How to check a contractor's WCB clearance](/blog/how-to-check-a-contractors-wcb-clearance-manitoba) · [Trusted Trades List for Real Estate Agents in Winnipeg](/blog/trusted-trades-list-real-estate-agents)"
+      }
+    ],
+    "faqsTitle": "Questions about homes that need work",
+    "faqs": [
+      {
+        "q": "What should a real estate agent say when a buyer thinks a house needs too much work?",
+        "a": "Offer to find out what 'too much' actually costs. The agent can ask a renovation contractor to walk through and give a written quote. If the work is mostly cosmetic, that's leverage for a lower price, and the buyer chooses the finishes. Use numbers, not opinions."
+      },
+      {
+        "q": "Can you add renovation costs to a mortgage when buying a home that needs work?",
+        "a": "Sometimes. Some lenders offer purchase-plus-improvements mortgages, which add the renovation cost to your mortgage. Ask your lender whether you qualify, and get a contractor quote to support the application. It also helps to make the offer conditional on inspection, then have a contractor price anything the inspector flags before conditions are removed."
+      },
+      {
+        "q": "What should sellers fix before listing a home that needs work?",
+        "a": "Focus on what matters most: safety items, leaks, and anything that would scare a lender or insurer. A pre-listing inspection can show what's worth fixing. A few targeted updates, such as paint, lighting, hardware and flooring, can change how the home photographs, so price them against the likely price reduction of listing as-is."
+      },
+      {
+        "q": "How can Winnipeg real estate agents check a contractor before referring clients?",
+        "a": "Before referring anyone, run WCB's clearance search, look the contractor up at the Companies Office, check past job addresses in the City's permit search, and ask for references. Honest written quotes from a contractor you trust make an agent more useful to clients."
+      }
+    ],
+    "answer": "These seven scripts help agents answer \"it needs too much work\" from buyers and sellers. Each one moves the talk from worry to facts: use the inspection, ask the lender, get a written contractor quote, and compare listing as-is with fixing what buyers notice. Then present the options and let your client decide.",
+    "sources": [
+      {
+        "label": "Winnipeg Regional Real Estate Board: September 2026 market results",
+        "url": "https://www.winnipegregionalrealestatenews.com/market-statistics/market-releases/article/629/more-choice-record-average-prices-and-softer-sales-defined-september-results",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CMHC: CMHC Improvement mortgage loan insurance fact sheet (2025)",
+        "url": "https://assets.cmhc-schl.gc.ca/sf/project/cmhc/pdfs/factsheets/new/cmhc-improvement-fact-sheet.pdf",
+        "accessed": "2026-11-04"
+      }
+    ],
+    "reviewBy": "2026-12-21"
+  },
+  {
     "slug": "efficiency-manitoba-commercial-rebates",
     "title": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
     "metaTitle": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
@@ -983,7 +1957,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [The biggest cost factors in commercial renovation](/blog/the-biggest-cost-factors-in-commercial-renovation-projects)"
+        "x": "**Related reading:** [Winnipeg renovation cost ranges](/renovation-cost-winnipeg) · [The biggest cost factors in commercial renovation](/blog/the-biggest-cost-factors-in-commercial-renovation-projects) · [Early Contractor Involvement: Guide for Winnipeg Architects](/blog/early-contractor-involvement-architects)"
       }
     ],
     "faqsTitle": "Construction cost questions",
@@ -2463,7 +3437,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Checking a Winnipeg home's permit history](/blog/check-permit-history-winnipeg-house) · [Winnipeg Housing Market, September 2026: Advice for Sellers](/blog/winnipeg-housing-market-september-2026)"
+        "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Checking a Winnipeg home's permit history](/blog/check-permit-history-winnipeg-house) · [Winnipeg Housing Market, September 2026: Advice for Sellers](/blog/winnipeg-housing-market-september-2026) · [7 Real Estate Agent Scripts for Homes That Need Work](/blog/agent-scripts-homes-that-need-work-winnipeg)"
       }
     ],
     "faqsTitle": "Pre-listing renovation questions",
@@ -3158,7 +4132,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Winnipeg Renovation Show: questions to ask contractors](/blog/winnipeg-renovation-show-questions-to-ask)"
+        "x": "**Related reading:** [Exterior painting services](/services/exterior-painting) · [Winnipeg Renovation Show: questions to ask contractors](/blog/winnipeg-renovation-show-questions-to-ask) · [7 Real Estate Agent Scripts for Homes That Need Work](/blog/agent-scripts-homes-that-need-work-winnipeg)"
       }
     ],
     "faqsTitle": "Trusted trades list questions",
@@ -4282,7 +5256,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
+        "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value](/blog/commercial-property-appraisal-capital-projects) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
       }
     ],
     "faqsTitle": "Capital planning questions",
