@@ -1,0 +1,142 @@
+# Keeps the client's copy, bridgelandbuilders/BridgelandBuilders, the same as
+# this repo. Vercel deploys bridgelandbuilders.com from this repo only.
+#
+#   - Changes that land here (pushes, merged pull requests, the weekly blog
+#     posts) are copied to the client's copy.
+#   - Changes pushed to main in the client's copy are merged into this repo's
+#     main once a full build passes, so they go live. The merge is saved under
+#     this repo's owner, and Vercel deploys it like any other push here.
+#
+# When it can't merge the client's changes by itself (both sides changed the
+# same lines), when the build fails, or when it can't push, it changes nothing,
+# opens an issue in this repo titled "Sync stopped", and GitHub emails a failure.
+# The site stays as it was. The sync then waits, without more emails, until
+# that issue is closed: fix the cause, close the issue, and the next run tries
+# again.
+#
+# Changes to .github/workflows made in the client's copy can't come through:
+# the merge is pushed with this repo's own token, which may not change
+# workflows. Make those changes here.
+#
+# Needs the CLIENT_REPO_TOKEN secret: a classic token from this repo's owner,
+# with the repo and workflow scopes.
+#
+# Every workflow here runs only in RayyanRS6/BridgelandBuilders, so the client's
+# copy carries the files but runs none of them. Renaming or moving this repo
+# means changing that name in each workflow.
+name: Sync with the client's repo
+
+on:
+  push:
+    branches: [main]
+  # The weekly publish pushes with the repo's own token, which starts no push event.
+  workflow_run:
+    workflows: ["Publish this week's posts"]
+    types: [completed]
+  schedule:
+    # Every 15 minutes: how soon the client's changes are picked up. GitHub's
+    # timers can run late.
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: sync-client-repo
+  cancel-in-progress: false
+
+env:
+  CLIENT_REPO: bridgelandbuilders/BridgelandBuilders
+
+jobs:
+  sync:
+    if: github.repository == 'RayyanRS6/BridgelandBuilders'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Wait while a "Sync stopped" issue is open
+        id: paused
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search 'in:title "Sync stopped"' --json number,title --jq '[.[] | select(.title | startswith("Sync stopped"))][0].number // empty')
+          if [ -n "$open" ]; then
+            echo "Paused until issue #$open is closed."
+            echo "paused=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v5
+        if: steps.paused.outputs.paused != 'true'
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Compare with the client's copy
+        id: compare
+        if: steps.paused.outputs.paused != 'true'
+        run: |
+          git fetch --no-tags "https://github.com/${CLIENT_REPO}.git" +main:refs/remotes/client/main
+          here=$(git rev-parse HEAD)
+          there=$(git rev-parse refs/remotes/client/main)
+          if [ "$here" = "$there" ]; then
+            state=same
+          elif git merge-base --is-ancestor "$there" "$here"; then
+            state=here-ahead
+          else
+            state=client-changed
+          fi
+          echo "This repo: $here. Client's copy: $there. State: $state."
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+
+      - name: Merge the client's changes
+        if: steps.compare.outputs.state == 'client-changed'
+        run: |
+          git config user.name "$GITHUB_REPOSITORY_OWNER"
+          git config user.email "$GITHUB_REPOSITORY_OWNER@users.noreply.github.com"
+          echo "The client's new changes:"
+          git log --format='  %h %an: %s' HEAD..refs/remotes/client/main
+          if ! git merge --no-ff --no-edit -m "Merge the client's changes from ${CLIENT_REPO}" refs/remotes/client/main; then
+            git merge --abort || true
+            echo "::error::The client's changes and this repo's changes touch the same lines, so they can't be merged automatically. Nothing changed in either repo."
+            exit 1
+          fi
+
+      - uses: actions/setup-node@v5
+        if: steps.compare.outputs.state == 'client-changed'
+        with:
+          node-version: 22
+
+      - name: Build the site with the client's changes
+        if: steps.compare.outputs.state == 'client-changed'
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+
+      - name: Publish the merge here
+        if: steps.compare.outputs.state == 'client-changed'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+
+      - name: Copy this repo to the client's copy
+        if: steps.compare.outputs.state == 'here-ahead' || steps.compare.outputs.state == 'client-changed'
+        env:
+          CLIENT_TOKEN: ${{ secrets.CLIENT_REPO_TOKEN }}
+        run: git push "https://${GITHUB_REPOSITORY_OWNER}:${CLIENT_TOKEN}@github.com/${CLIENT_REPO}.git" HEAD:main
+
+      - name: Open a "Sync stopped" issue
+        if: failure() && steps.paused.outputs.paused != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "@$GITHUB_REPOSITORY_OWNER the sync with ${CLIENT_REPO} stopped, so nothing changed in either repo and the site stays as it was. The run's log says why: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo
+            echo "Usual causes: the client's change and a change here touch the same lines, the site doesn't build with the client's change, or CLIENT_REPO_TOKEN expired."
+            echo
+            echo "Fix the cause, then close this issue. The next run, within about 15 minutes, tries again."
+          } > "$RUNNER_TEMP/issue.md"
+          gh issue create --repo "$GITHUB_REPOSITORY" --title "Sync stopped: the client's repo and this one differ" --body-file "$RUNNER_TEMP/issue.md"

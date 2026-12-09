@@ -49,6 +49,7 @@ env:
 jobs:
   post-deploy:
     if: >-
+      github.repository == 'RayyanRS6/BridgelandBuilders' &&
       github.event.deployment_status.state == 'success' &&
       github.event.deployment.environment == 'Production'
     runs-on: ubuntu-latest
@@ -127,6 +128,7 @@ jobs:
 
   lighthouse:
     if: >-
+      github.repository == 'RayyanRS6/BridgelandBuilders' &&
       github.event.deployment_status.state == 'success' &&
       github.event.deployment.environment == 'Production'
     runs-on: ubuntu-latest
