@@ -321,7 +321,8 @@ export function buildOrganizationGraph() {
       additionalType: ['https://schema.org/GeneralContractor', 'https://schema.org/HomeAndConstructionBusiness'],
       '@id': ORG_ID,
       name: BUSINESS.name,
-      // No legalName until the registered name is confirmed (plan §3.5, O-5).
+      // The registered company name (siteConfig.js; confirmed December 2026).
+      legalName: BUSINESS.legalName,
       url: `${SITE_URL}/`,
       // The one short entity description (plan §12), as in the llms files.
       description: BUSINESS.shortDescription,

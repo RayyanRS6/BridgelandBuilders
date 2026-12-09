@@ -223,7 +223,13 @@ const PROFILE_LABELS = {
   youtube: 'YouTube',
   tiktok: 'TikTok',
   x: 'X (Twitter)',
+  homestars: 'HomeStars (listed under the legal name)',
 };
+// "Bridgeland Builders is the trading name of …", for the llms files: some
+// listings (HomeStars) show only the legal name.
+const legalNameLine = BUSINESS.legalName && BUSINESS.legalName !== SITE_NAME
+  ? `${SITE_NAME} is the trading name of ${BUSINESS.legalName}, a Manitoba company.`
+  : null;
 const profileLines = [
   GBP && GBP.mapsUrl ? ['Google Maps (Google Business Profile)', GBP.mapsUrl] : null,
   ...Object.entries(SOCIAL_PROFILES || {}).map(([key, url]) => (url ? [PROFILE_LABELS[key] || key, url] : null)),
@@ -257,6 +263,7 @@ out('llms.txt', doc(
   `# ${SITE_NAME}`,
   `> ${BUSINESS.shortDescription || BUSINESS.description} Phone: ${SITE_PHONE}. ${SERVICE_AREA_STATEMENT}`,
   BUSINESS.disambiguatingDescription,
+  legalNameLine,
   lastUpdatedLine,
   // Experience and project count confirmed by the owner 2026-10-13 (O-2).
   `${SITE_NAME} is a service-area renovation and construction contractor based in Winnipeg, Manitoba,
@@ -335,6 +342,7 @@ out('llms-full.txt', doc(
   `# ${SITE_NAME} — full reference`,
   `> ${BUSINESS.shortDescription || BUSINESS.description}`,
   BUSINESS.disambiguatingDescription,
+  legalNameLine,
   lastUpdatedLine,
   // Office hours, reply time, experience and project count: src/data/facts.js.
   `Phone: ${SITE_PHONE} · Email: ${BUSINESS.email} · Winnipeg, Manitoba, Canada · Free written quotes · Office hours: ${OFFICE_HOURS_TEXT} · Replies within ${REPLY_TIME} · Over ${EXPERIENCE_YEARS} years combined experience · More than ${PROJECT_COUNT} projects completed`,
