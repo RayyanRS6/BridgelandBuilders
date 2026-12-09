@@ -34,3 +34,11 @@ Marketing website for Bridgeland Builders, a home renovation and construction co
 
 Deployed via Vercel (see `vercel.json`).
 
+## Two copies of this repo
+
+`RayyanRS6/BridgelandBuilders` is the repo Vercel deploys bridgelandbuilders.com from. `bridgelandbuilders/BridgelandBuilders` is kept the same by `.github/workflows/sync-client-repo.yml`.
+
+- Changes pushed to `main` in either repo go live. From `bridgelandbuilders/BridgelandBuilders` they are picked up within about 15 minutes (GitHub's timers can run late), and only if the site still builds with them.
+- If a change can't be merged automatically, or the site doesn't build with it, nothing goes live, and an issue titled "Sync stopped" opens in `RayyanRS6/BridgelandBuilders`.
+- Changes to `.github/workflows` only work when made in `RayyanRS6/BridgelandBuilders`.
+- Blog posts go live on their own, 2 blogs and 2 articles every Thursday, from `blog-raw/publishing-schedule.json`. Leave a post's `status` and `date` alone.
