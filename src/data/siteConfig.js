@@ -77,6 +77,11 @@ export const SOCIAL_PROFILES = {
   tiktok: 'https://www.tiktok.com/@bridgeland.builder',
   // Listed on the Google Business Profile (auto-generated handle; rename it on X).
   x: 'https://x.com/bridgeland58384',
+  // Free HomeStars profile, set up and verified December 2026. It shows the
+  // legal name (BUSINESS.legalName below), so this link and the legalName tell
+  // search engines it is the same business. No footer badge (the footer only
+  // shows the networks it has icons for).
+  homestars: 'https://www.homestars.com/profile/10202122-manitoba-ltd',
 };
 
 // Hidden for now. BBB's own profile read "This business is NOT BBB Accredited"
@@ -180,7 +185,10 @@ export const CATEGORY_LINE = 'Renovation and construction contractor based in Wi
 // Verified facts only — taken from the live site. Nothing here is invented.
 export const BUSINESS = {
   name: SITE_NAME,
-  legalName: 'Bridgeland Builders',
+  // The registered company that operates as Bridgeland Builders. Confirmed
+  // December 2026: HomeStars verified the profile against the Manitoba company
+  // records under this name.
+  legalName: '10202122 Manitoba Ltd.',
   // Long form, for a page that genuinely needs a full paragraph. Schema and
   // the llms files use shortDescription.
   description:
