@@ -18,8 +18,10 @@
 # the merge is pushed with this repo's own token, which may not change
 # workflows. Make those changes here.
 #
-# Needs the CLIENT_REPO_TOKEN secret: a classic token from this repo's owner,
-# with the repo and workflow scopes.
+# Needs the CLIENT_REPO_TOKEN secret: a fine-grained token made in the client's
+# account (bridgelandbuilders), for bridgelandbuilders/BridgelandBuilders only,
+# with Contents and Workflows set to "Read and write". It can't reach this repo
+# or any other repo. Merging into this repo uses this repo's own token instead.
 #
 # Every workflow here runs only in RayyanRS6/BridgelandBuilders, so the client's
 # copy carries the files but runs none of them. Renaming or moving this repo
@@ -125,7 +127,7 @@ jobs:
         if: steps.compare.outputs.state == 'here-ahead' || steps.compare.outputs.state == 'client-changed'
         env:
           CLIENT_TOKEN: ${{ secrets.CLIENT_REPO_TOKEN }}
-        run: git push "https://${GITHUB_REPOSITORY_OWNER}:${CLIENT_TOKEN}@github.com/${CLIENT_REPO}.git" HEAD:main
+        run: git push "https://${CLIENT_REPO%%/*}:${CLIENT_TOKEN}@github.com/${CLIENT_REPO}.git" HEAD:main
 
       - name: Open a "Sync stopped" issue
         if: failure() && steps.paused.outputs.paused != 'true'
@@ -135,7 +137,7 @@ jobs:
           {
             echo "@$GITHUB_REPOSITORY_OWNER the sync with ${CLIENT_REPO} stopped, so nothing changed in either repo and the site stays as it was. The run's log says why: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
             echo
-            echo "Usual causes: the client's change and a change here touch the same lines, the site doesn't build with the client's change, or CLIENT_REPO_TOKEN expired."
+            echo "Usual causes: the client's change and a change here touch the same lines, the site doesn't build with the client's change, or CLIENT_REPO_TOKEN expired. That token is made in the bridgelandbuilders account: make a new one there and save it here under the same name."
             echo
             echo "Fix the cause, then close this issue. The next run, within about 15 minutes, tries again."
           } > "$RUNNER_TEMP/issue.md"
