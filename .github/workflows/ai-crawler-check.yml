@@ -23,6 +23,8 @@ permissions:
 
 jobs:
   check:
+    # Only in this repo. The client's copy carries this file but must not run it.
+    if: github.repository == 'RayyanRS6/BridgelandBuilders'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
