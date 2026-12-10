@@ -397,6 +397,34 @@ export default {
       "thumbnail": true
     },
     {
+      "slug": "cost-of-tenant-turnover-winnipeg",
+      "title": "The Cost of Tenant Turnover: Retention Math for Winnipeg",
+      "excerpt": "One tenant turnover can cost a Winnipeg landlord thousands of dollars. A worksheet to work out yours, and why window and door upgrades help retention.",
+      "category": "Landlords & Property Managers",
+      "date": "2026-12-10",
+      "readMinutes": 6,
+      "image": {
+        "base": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "fa4aa318",
+          "77b70750",
+          "7fadedc7"
+        ],
+        "avif": [
+          "4aad2e8c",
+          "908121ef",
+          "6fb9632f"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "window-condensation-winnipeg-winter",
       "title": "Window Condensation in Winter: Humidity, Frost and Failed Seals in Winnipeg",
       "excerpt": "Frost and water on the inside of your windows are usually a humidity problem first. Using Natural Resources Canada's humidity table and Health Canada's moisture advice, this guide explains how humid a Winnipeg house can be in a cold snap, what fog between the panes means and when replacement makes sense.",
@@ -419,34 +447,6 @@ export default {
           "939ce55c",
           "6a8c29ad",
           "8433cb61"
-        ],
-        "main": 1
-      },
-      "titleCard": true
-    },
-    {
-      "slug": "insulation-rebates-during-a-renovation-manitoba",
-      "title": "Insulation Rebates in Manitoba: How to Use Them During a Renovation",
-      "excerpt": "Planning to finish a basement, open up walls or re-side the house? Efficiency Manitoba's Home Insulation Rebate can help with the insulation, but only if the paperwork happens before the demolition does.",
-      "category": "Money & Rebates",
-      "date": "2026-10-13",
-      "readMinutes": 9,
-      "image": {
-        "base": "/images/blog/insulation-rebates-during-a-renovation/title-card-insulation-rebates",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "5b8e56ec",
-          "b1620437",
-          "707c702f"
-        ],
-        "avif": [
-          "5478c4c1",
-          "80688f99",
-          "70228dd9"
         ],
         "main": 1
       },

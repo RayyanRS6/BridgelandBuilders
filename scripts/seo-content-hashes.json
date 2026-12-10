@@ -8,7 +8,7 @@
     "updated": "2026-12-02"
   },
   "/blog": {
-    "hash": "db75908afae4597e",
+    "hash": "b474a3b68cf007e1",
     "updated": "2026-11-05"
   },
   "/blog/agent-scripts-homes-that-need-work-winnipeg": {
@@ -40,7 +40,7 @@
     "updated": "2026-10-15"
   },
   "/blog/capital-planning-property-managers-winnipeg": {
-    "hash": "f18375cbf3788d4d",
+    "hash": "c6c58db52390917a",
     "updated": "2026-12-02"
   },
   "/blog/check-permit-history-winnipeg-house": {
@@ -56,7 +56,7 @@
     "updated": "2026-10-15"
   },
   "/blog/commercial-interior-demolition-winnipeg": {
-    "hash": "9bd88765be98e6da",
+    "hash": "a5bad7acd14e26a7",
     "updated": "2026-12-02"
   },
   "/blog/commercial-mortgage-renewal-renovations-winnipeg": {
@@ -64,15 +64,23 @@
     "updated": "2026-12-04"
   },
   "/blog/commercial-property-appraisal-capital-projects": {
-    "hash": "65f9d62698e1f45c",
+    "hash": "c166b6ef08c38c39",
     "updated": "2026-12-04"
   },
+  "/blog/commercial-renovation-process": {
+    "hash": "10b7de5dd3ba7a1b",
+    "updated": "2026-12-10"
+  },
+  "/blog/cost-of-tenant-turnover-winnipeg": {
+    "hash": "0d68a5f7673cd918",
+    "updated": "2026-12-10"
+  },
   "/blog/early-contractor-involvement-architects": {
-    "hash": "219c4e958eb90a10",
+    "hash": "ff6c41bcc8c48a66",
     "updated": "2026-12-04"
   },
   "/blog/efficiency-manitoba-commercial-rebates": {
-    "hash": "6be261743c3e36bd",
+    "hash": "59f023a3469c2891",
     "updated": "2026-12-02"
   },
   "/blog/ensuite-renovation-winnipeg": {
@@ -136,7 +144,7 @@
     "updated": "2026-11-05"
   },
   "/blog/manitoba-rent-control-threshold-2000": {
-    "hash": "d622487aad62f243",
+    "hash": "9f187af6061926f7",
     "updated": "2026-12-02"
   },
   "/blog/manitoba-rent-increase-guideline-2027": {
@@ -178,6 +186,10 @@
   "/blog/renovation-capital-vs-current-expense-canada": {
     "hash": "464b7ec5bfc7d6c5",
     "updated": "2026-12-02"
+  },
+  "/blog/rent-concessions-vs-renovations-winnipeg": {
+    "hash": "f76a9f8b1cfa10ae",
+    "updated": "2026-12-10"
   },
   "/blog/restaurant-renovation-permits-winnipeg": {
     "hash": "3825e24bac936f28",
@@ -235,6 +247,10 @@
     "hash": "0cad73b9f1f4f6c2",
     "updated": "2026-12-02"
   },
+  "/blog/winnipeg-housing-starts-older-rental-buildings": {
+    "hash": "fb3112cb49eed8fe",
+    "updated": "2026-12-10"
+  },
   "/blog/winnipeg-renovation-permits": {
     "hash": "89754652a6a29f40",
     "updated": "2026-10-15"
@@ -244,7 +260,7 @@
     "updated": "2026-10-13"
   },
   "/blog/winnipeg-rent-prices-falling-2026": {
-    "hash": "401c19eec2f22073",
+    "hash": "4c01947a27f4fbb5",
     "updated": "2026-12-02"
   },
   "/blog/winter-unit-turnover-checklist-winnipeg": {

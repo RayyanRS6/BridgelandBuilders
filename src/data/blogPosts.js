@@ -23,6 +23,1072 @@ export const BLOG_CATEGORIES = [
 /** Published posts only (blog-raw status "published"), newest first, with bodies. */
 export const BLOG_POSTS = [
   {
+    "slug": "winnipeg-housing-starts-older-rental-buildings",
+    "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
+    "metaTitle": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
+    "metaDescription": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
+    "excerpt": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
+    "category": "Winnipeg Market News",
+    "categories": [
+      "Winnipeg Market News"
+    ],
+    "date": "2026-12-10",
+    "updated": "2026-12-10",
+    "readMinutes": 7,
+    "hero": null,
+    "heroSrc": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-880.1f4b7f9f.webp",
+    "heroSrcSet": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-480.edb24da5.webp 480w, /images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-880.1f4b7f9f.webp 880w, /images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-1320.66c77117.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-480.550482cd.avif 480w, /images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-880.1953a300.avif 880w, /images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-1320.c14dd1f3.avif 1320w",
+    "ogImage": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-1200x630.b31ab7ed.jpg",
+    "schemaImages": [
+      "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-1200x675.f264e576.jpg",
+      "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-1200x900.0fc81568.jpg",
+      "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-1200x1200.aac0b783.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Construction crane over a new apartment tower beside an older brick apartment building",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "rental-buildings",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "Winnipeg's housing starts grew faster than in any other big Canadian city"
+      },
+      {
+        "t": "p",
+        "x": "Winnipeg's housing starts grew faster than those of any other of Canada's 10 largest cities from January to July 2026, the [City of Winnipeg reported on August 20, 2026](https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth). Starts reached 3,514, up 40.4% from a year earlier. Completions rose 52.7% to 2,936 units. Nationally, starts fell about 4.1% over the same period."
+      },
+      {
+        "t": "p",
+        "x": "The City's figures cover all housing, with no breakdown by tenure. Purpose-built rental supply in the Winnipeg area grew 2.6% in 2025, according to [CMHC's 2025 rental report](https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf). New rental buildings tend to come with modern windows, new flooring, in-suite laundry and fresh common areas. Renters who used to choose between older buildings will increasingly have new options."
+      },
+      {
+        "t": "h2",
+        "x": "Where older Winnipeg rental buildings feel it first"
+      },
+      {
+        "t": "p",
+        "x": "Older walk-ups and mid-rises are a familiar part of Winnipeg's rental stock. Many are well located and solidly built. But CMHC's 2025 report says vacancy rose most in pre-1960 buildings, as they struggled to compete with newer ones, while buildings from 1975 to 2004 stayed the tightest."
+      },
+      {
+        "t": "p",
+        "x": "Where an older building falls behind, it tends to be in a few predictable areas:"
+      },
+      {
+        "t": "li",
+        "x": "**Comfort:** drafty single-pane or failing windows, and doors that leak cold air."
+      },
+      {
+        "t": "li",
+        "x": "**Appearance:** dated hallway carpet, tired paint and worn entrance areas."
+      },
+      {
+        "t": "li",
+        "x": "**Exterior condition:** spalling brick, cracked parging and stained façades."
+      },
+      {
+        "t": "li",
+        "x": "**Layout:** small [kitchens](/services/kitchen-renovations) and [bathrooms](/services/bathroom-renovations) that feel cramped next to new open-plan units."
+      },
+      {
+        "t": "p",
+        "x": "Rent data adds to the picture. [liv.rent's October 2026 report](https://liv.rent/blog/?p=69631) shows unfurnished one-bedroom asking rents falling for three straight months, though still up 1.7% from a year earlier. When supply rises, older units without upgrades can be among the first to need concessions."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: run renovation like a program, not a series of emergencies"
+      },
+      {
+        "t": "p",
+        "x": "Many older buildings are renovated reactively: a window fails, a tenant complains, a unit turns. The work gets done, but it is scattered, it can cost more per unit, and the building never looks noticeably better."
+      },
+      {
+        "t": "p",
+        "x": "A planned program works differently. The owner or property manager:"
+      },
+      {
+        "t": "oli",
+        "x": "**Assesses the whole building** (envelope, common areas and a sample of units)."
+      },
+      {
+        "t": "oli",
+        "x": "**Ranks work by risk and return:** water and envelope first, then common areas, then units."
+      },
+      {
+        "t": "oli",
+        "x": "**Bundles similar work** so one contractor mobilizes once for all the windows, all the hallway flooring or all the masonry."
+      },
+      {
+        "t": "oli",
+        "x": "**Schedules around tenancies** to minimize disruption."
+      },
+      {
+        "t": "p",
+        "x": "Bundling matters. Mobilizing a crew is a fixed cost; spreading it across a building, rather than one unit at a time, can lower the per-unit cost and produce a visible result tenants notice."
+      },
+      {
+        "t": "h2",
+        "x": "What a three-year program might look like"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Year",
+          "Focus",
+          "Typical scope"
+        ],
+        "rows": [
+          [
+            "1",
+            "Envelope",
+            "Masonry repair, window and exterior door replacement"
+          ],
+          [
+            "2",
+            "Common areas",
+            "Entrance, hallways, stairwells: flooring, paint, doors"
+          ],
+          [
+            "3",
+            "Units",
+            "Flooring, paint and interior doors at turnover"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "x": "The order matters. Envelope work protects everything else and can improve comfort. Common areas are seen by every tenant and every prospective tenant. Units can then be upgraded as they turn."
+      },
+      {
+        "t": "p",
+        "x": "Check for asbestos before anything is disturbed, because the Province says it was used in buildings built or renovated before 1990. See our guide to [asbestos testing before you renovate](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "h2",
+        "x": "The rules to watch"
+      },
+      {
+        "t": "p",
+        "x": "The 2027 rent guideline in Manitoba is 3%. With the exemption threshold rising to $2,000 in January 2027, more units come under regulation ([Province of Manitoba](https://news.gov.mb.ca/news/?archive=&item=75138)). Buildings first occupied after March 7, 2005 are exempt for 20 years, so newly built competitors sit outside the guideline."
+      },
+      {
+        "t": "p",
+        "x": "Owners who complete major capital work can apply for an [above-guideline increase](https://www.gov.mb.ca/cca/rtb/landlord/aboveguide.html), but approval depends on documented costs. A planned program with itemized scopes can make that process simpler."
+      },
+      {
+        "t": "p",
+        "x": "Those applications now recover less. [On October 30, 2026](https://web2.gov.mb.ca/laws/regs/annual/2026/116.php), Manitoba's regulation cut each capital share by 40%, leaving 20%, 15%, 10% or 7.5% of the cost by item. And since October 20, 2026, tenants have not had to pay any of a proposed increase before the Branch's order."
+      },
+      {
+        "t": "p",
+        "x": "Claims are limited to costs already paid or billed, with any rebates listed."
+      },
+      {
+        "t": "p",
+        "x": "A rehabilitation scheme is a separate route. It needs the Branch's approval, the rules limit work done before the first order, and an approved scheme can exempt a complex or part of one for up to 5 years, or a single unit for up to 2 years."
+      },
+      {
+        "t": "h2",
+        "x": "Questions to ask before you start"
+      },
+      {
+        "t": "p",
+        "x": "Before committing to a multi-year program, owners and property managers should be able to answer a few questions. How long do you plan to hold the building? A five-year hold justifies different work than a 15-year hold."
+      },
+      {
+        "t": "p",
+        "x": "What is your current turnover rate, and why do tenants leave? Exit surveys and maintenance logs often reveal the answer. Which nearby new buildings are you competing with, and what do they offer at what rent? And what is your realistic budget per year, including reserves for emergencies?"
+      },
+      {
+        "t": "p",
+        "x": "Answering those questions turns a renovation wish list into a plan with priorities and a schedule."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Winnipeg's building boom is a sign of a growing city, and older buildings can still compete. They will not win on newness, but they can win on location, character, value and condition. A planned renovation program protects the asset, helps keep tenants and positions the building for a market with more choice."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders quotes vacant-unit turnovers, common areas, washrooms and multi-unit upgrades for property managers and building owners in Winnipeg and nearby communities, along with [masonry and stucco repairs](/services/masonry-stucco), [windows and exterior doors](/services/windows-and-doors), [flooring](/services/flooring) and [interior demolition](/services/demolition)."
+      },
+      {
+        "t": "p",
+        "x": "Each job starts with a free on-site visit and a written quote, and the weekly progress update gives you something to pass on to owners and tenants."
+      },
+      {
+        "t": "p",
+        "x": "**Competing with new construction?** [**Book a Free On-Site Visit**](/book-online) with Bridgeland Builders to walk the building and scope the work. You get a free written quote after the visit."
+      },
+      {
+        "t": "p",
+        "x": "Facts as of November 4, 2026. General information, not legal, tax or financial advice. Have the Manitoba Residential Tenancies Branch, an accountant or a lawyer confirm how the rules apply to your building."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Asbestos testing before renovating in Manitoba](/blog/asbestos-testing-before-renovating-manitoba)"
+      }
+    ],
+    "faqsTitle": "Older rental building questions",
+    "faqs": [
+      {
+        "q": "How much did Winnipeg housing starts grow in 2026?",
+        "a": "From January to July 2026, Winnipeg's housing starts reached 3,514, up 40.4% from a year earlier, the City of Winnipeg reported on August 20, 2026. Completions rose 52.7% to 2,936 units, while starts nationally fell about 4.1% over the same period. The City's figures cover all housing, with no breakdown by tenure."
+      },
+      {
+        "q": "Which older Winnipeg rental buildings saw vacancy rise the most?",
+        "a": "According to CMHC's 2025 report, vacancy rose most in pre-1960 buildings, as they struggled to compete with newer ones, while buildings from 1975 to 2004 stayed the tightest. Where an older building falls behind, it tends to be on comfort, appearance, exterior condition and layout, from drafty windows and dated hallway carpet to spalling brick and cramped kitchens."
+      },
+      {
+        "q": "What order should an older apartment building renovation follow?",
+        "a": "In a planned program, water and envelope work comes first, then common areas, then units. Envelope work protects everything else, common areas are seen by every tenant and prospective tenant, and units can be upgraded as they turn. Check for asbestos before anything is disturbed, because the Province says it was used in buildings built or renovated before 1990."
+      },
+      {
+        "q": "Are new apartment buildings exempt from Manitoba's rent guideline?",
+        "a": "Buildings first occupied after March 7, 2005 are exempt for 20 years, so newly built competitors sit outside the guideline. Manitoba's 2027 rent guideline is 3%, and with the exemption threshold at $2,000 from January 2027, more units come under regulation. Have the Residential Tenancies Branch confirm how the rules apply to your building."
+      }
+    ],
+    "answer": "Winnipeg led Canada's 10 largest cities for growth in housing starts from January to July 2026. That is good news for renters and the city, but owners of older apartment blocks will increasingly compete with brand-new buildings. A planned renovation program, rather than reactive repairs, is a practical way to stay competitive.",
+    "sources": [
+      {
+        "label": "City of Winnipeg: Winnipeg leads major Canadian cities in housing growth (Aug 20, 2026)",
+        "url": "https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CMHC: 2025 Rental Market Report, Winnipeg section (PDF)",
+        "url": "https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "liv.rent: October 2026 Winnipeg rent report",
+        "url": "https://liv.rent/blog/?p=69631",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Historic Expansion of Rent Control Effective Jan. 1, 2027 (Sept 3, 2026)",
+        "url": "https://news.gov.mb.ca/news/?archive=&item=75138",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Changes Regulations to Limit Rent Hikes and Expand Rent Control (Oct 20, 2026)",
+        "url": "https://news.gov.mb.ca/news/?archive=&item=75837",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: M.R. 116/2026, amending the Residential Rent Regulation",
+        "url": "https://web2.gov.mb.ca/laws/regs/annual/2026/116.php",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: Residential Rent Regulation, M.R. 156/92",
+        "url": "https://web2.gov.mb.ca/laws/regs/current/_pdf-regs.php?reg=156/92",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: The Residential Tenancies Act",
+        "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/r119.php",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: home page notices",
+        "url": "https://www.gov.mb.ca/cca/rtb/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: above-guideline increases",
+        "url": "https://www.gov.mb.ca/cca/rtb/landlord/aboveguide.html",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Above Guideline Rent Increases fact sheet",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aboveguidelinerentincr.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: landlord's guide to above-guideline applications",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aguideforlandlords_cover.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Workplace Safety and Health: asbestos FAQs",
+        "url": "https://www.gov.mb.ca/labour/safety/faq/asbestos.html",
+        "accessed": "2026-11-04"
+      }
+    ],
+    "reviewBy": "2027-01-01"
+  },
+  {
+    "slug": "cost-of-tenant-turnover-winnipeg",
+    "title": "The Cost of Tenant Turnover: Retention Math for Winnipeg",
+    "metaTitle": "The Cost of Tenant Turnover: Retention Math for Winnipeg",
+    "metaDescription": "One tenant turnover can cost a Winnipeg landlord thousands of dollars. A worksheet to work out yours, and why window and door upgrades help retention.",
+    "excerpt": "One tenant turnover can cost a Winnipeg landlord thousands of dollars. A worksheet to work out yours, and why window and door upgrades help retention.",
+    "category": "Landlords & Property Managers",
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "date": "2026-12-10",
+    "updated": "2026-12-10",
+    "readMinutes": 6,
+    "hero": null,
+    "heroSrc": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-880.77b70750.webp",
+    "heroSrcSet": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-480.fa4aa318.webp 480w, /images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-880.77b70750.webp 880w, /images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-1320.7fadedc7.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-480.4aad2e8c.avif 480w, /images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-880.908121ef.avif 880w, /images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-1320.6fb9632f.avif 1320w",
+    "ogImage": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-1200x630.bae48e84.jpg",
+    "schemaImages": [
+      "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-1200x675.93a32412.jpg",
+      "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-1200x900.e1bff2e2.jpg",
+      "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-1200x1200.f4c6f546.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Empty apartment with moving boxes, paint cans and a stepladder",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/windows-and-doors"
+    ],
+    "ctaService": "/services/windows-and-doors",
+    "ctaPrimary": "visit",
+    "cluster": "rental-buildings",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "The market has tilted toward renters"
+      },
+      {
+        "t": "p",
+        "x": "Two trends are giving tenants more choice, and that makes the cost of tenant turnover worth working out. First, rents are softening: [liv.rent's October 2026 report](https://liv.rent/blog/?p=69631) puts the average unfurnished one-bedroom asking rent at $1,319, down three months in a row from a July peak of $1,353."
+      },
+      {
+        "t": "p",
+        "x": "Second, supply is growing: [City of Winnipeg figures](https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth) show housing completions up 52.7% in the first seven months of 2026. Canada Mortgage and Housing Corporation's most recent annual survey put Winnipeg's purpose-built rental vacancy rate at [2.8% in October 2025](https://www.gov.mb.ca/cca/rtb/resource_list/noticetomove.pdf), and [its report](https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf) says more vacant options drove turnover."
+      },
+      {
+        "t": "p",
+        "x": "For landlords, losing a good tenant is harder to absorb when the next one has more options."
+      },
+      {
+        "t": "h2",
+        "x": "The cost of tenant turnover: the retention math"
+      },
+      {
+        "t": "p",
+        "x": "There is no honest single figure for what a turnover costs, because it depends on your rent, how long the unit sits empty and what it needs. Fill in this worksheet with the numbers from your last turnover:"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Turnover cost",
+          "What to fill in"
+        ],
+        "rows": [
+          [
+            "Vacancy",
+            "Monthly rent divided by 30, times the days the unit sat empty"
+          ],
+          [
+            "Cleaning, paint and repairs",
+            "What you paid to get the unit ready"
+          ],
+          [
+            "Advertising, showings and screening time",
+            "Listing fees, plus staff hours times what those hours cost you"
+          ],
+          [
+            "Concession to re-lease in a softer market",
+            "Any free rent or discount you gave to fill the unit"
+          ],
+          [
+            "Total",
+            "**Add the four lines**"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "x": "As a reference point, at liv.rent's $1,319 average, one empty month is $1,319 in lost rent before anything else on the list. Add the other lines, and one turnover can reach thousands of dollars."
+      },
+      {
+        "t": "p",
+        "x": "Then compare your total with a written quote for the upgrade you have in mind. Spending on something a tenant values, and keeping them another two years, can be the better trade."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: comfort beats cosmetics for retention"
+      },
+      {
+        "t": "p",
+        "x": "Cold rooms, fogged windows, drafty doors and outside noise are things tenants live with every day. Those are comfort problems, and in Winnipeg the cold-weather ones peak from November to March, ahead of any spring renewals."
+      },
+      {
+        "t": "p",
+        "x": "That is why [window and door installations](/services/windows-and-doors) deserve a bigger place in retention planning. A new window or entry door is something tenants notice every day. It can reduce drafts and condensation, cut outside noise and make a unit feel brighter. It also protects the building, because failing windows can let in water that damages walls and floors."
+      },
+      {
+        "t": "h2",
+        "x": "Where to start"
+      },
+      {
+        "t": "p",
+        "x": "Not every window needs replacing. A practical approach:"
+      },
+      {
+        "t": "oli",
+        "x": "**Ask tenants.** A short survey or maintenance log will show which units complain about cold, drafts or condensation."
+      },
+      {
+        "t": "oli",
+        "x": "**Inspect the worst units first.** Look for failed seals (fogging between panes), rotted frames, gaps around trim and doors that do not latch or seal."
+      },
+      {
+        "t": "oli",
+        "x": "**Prioritize by exposure.** North- and west-facing units and ground-floor entries tend to suffer most in winter."
+      },
+      {
+        "t": "oli",
+        "x": "**Bundle work.** Replacing windows building-wide, or by elevation, can lower the per-unit cost compared with one-off replacements."
+      },
+      {
+        "t": "oli",
+        "x": "**Schedule with tenants.** Agree on access dates ahead of time, and ask your contractor to put the schedule in writing."
+      },
+      {
+        "t": "p",
+        "x": "In a building built or renovated before 1990, check for asbestos before old caulking, putty or plaster around the frames is disturbed. Our guide covers [asbestos testing before you renovate](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "h2",
+        "x": "Don't forget the main entrance"
+      },
+      {
+        "t": "p",
+        "x": "Building entry doors and vestibules shape tenants' and visitors' first impression every day. A main door that sticks, slams, or lets snow blow in tells residents the building is not maintained. Replacing it is a contained project that can do a lot for how a building feels."
+      },
+      {
+        "t": "h2",
+        "x": "The energy angle"
+      },
+      {
+        "t": "p",
+        "x": "Manitoba Hydro's path is a 4.0% general rate increase in 2026, then [electricity revenue increases](https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2026-nr/nr-mh-gra-fiscal-2026-2028-march-19-2026-english.pdf) averaging 3.5% in 2027 and 3.0% in 2028. Your class may differ. In buildings where the landlord pays for electric heat, tighter windows and doors can also cut operating costs. Where tenants pay, lower bills are another reason to stay."
+      },
+      {
+        "t": "p",
+        "x": "[Efficiency Manitoba's rebate of $100 per qualifying window or door](https://efficiencymb.ca/my-home/windows-and-doors-rebate/) is for a primary residence, including a tenant's, and apartments are not eligible. Apartment buildings may qualify through its [Building Envelope Program](https://efficiencymb.ca/business/building-envelope/) instead."
+      },
+      {
+        "t": "h2",
+        "x": "Making the case to owners"
+      },
+      {
+        "t": "p",
+        "x": "Property managers often need to justify window and door spending to owners who see it as a cost with no rent increase attached. The retention math above is the strongest argument. Track turnover costs for a year, including vacancy, repairs, advertising and concessions."
+      },
+      {
+        "t": "p",
+        "x": "Then compare them with the cost of the upgrades that address the reasons your tenants give for leaving. Add the reduction in repeat work orders for drafty windows and sticking doors, and the reduced risk of water damage from failed openings."
+      },
+      {
+        "t": "p",
+        "x": "That combination of fewer turnovers, fewer repairs and lower risk can make a strong case for envelope upgrades in an older building, even with no change in rent."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "When renters have options, landlords compete on experience. Comfortable, quiet, draft-free units help keep tenants, and in Winnipeg windows and doors are where that comfort starts."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders replaces windows and exterior doors in Winnipeg homes and commercial spaces, and quotes multi-unit upgrades for property managers and building owners. At a free on-site visit we look at each window and door, measure the openings and check the frames, then follow up with a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "**Want to keep your best tenants?** [**Book a Free On-Site Visit**](/book-online) from Bridgeland Builders for window and door upgrades."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Window and door installations in Winnipeg](/services/windows-and-doors) · [Window condensation in Winnipeg winters](/blog/window-condensation-winnipeg-winter)"
+      }
+    ],
+    "faqsTitle": "Tenant turnover and retention questions",
+    "faqs": [
+      {
+        "q": "How do I calculate the cost of tenant turnover for a rental unit?",
+        "a": "Add four lines from your last turnover: vacancy (monthly rent divided by 30, times the days the unit sat empty); cleaning, paint and repairs; advertising, showings and screening time; and any free rent or discount you gave to fill the unit. Then compare the total with a written quote for the upgrade you have in mind."
+      },
+      {
+        "q": "Is the Winnipeg rental market getting easier for tenants?",
+        "a": "Yes, two trends are giving tenants more choice. In its October 2026 report, liv.rent put the average unfurnished one-bedroom asking rent at $1,319, down three months in a row from a July peak of $1,353. City of Winnipeg figures show housing completions up 52.7% in the first seven months of 2026."
+      },
+      {
+        "q": "Can replacing drafty apartment windows help keep tenants in Winnipeg?",
+        "a": "It can. A new window or entry door is something tenants notice every day, and it can reduce drafts and condensation, cut outside noise and make a unit feel brighter. It also protects the building, because failing windows can let in water that damages walls and floors. In Winnipeg, cold-weather comfort problems peak from November to March."
+      },
+      {
+        "q": "Can a Manitoba apartment building get a rebate for new windows?",
+        "a": "Possibly, but not through the $100 window rebate. Efficiency Manitoba's rebate of $100 per qualifying window or door is for a primary residence, including a tenant's, and apartments are not eligible. Apartment buildings may qualify through its Building Envelope Program instead."
+      }
+    ],
+    "answer": "The cost of tenant turnover adds up fast: lost rent, cleaning and repairs, advertising and any concession. With rents easing and new buildings opening, Winnipeg renters can shop around, so keeping a good tenant is often the cheaper choice. In a Winnipeg winter, windows and doors are among the upgrades tenants feel every day.",
+    "sources": [
+      {
+        "label": "liv.rent: October 2026 Winnipeg rent report",
+        "url": "https://liv.rent/blog/?p=69631",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Winnipeg leads major Canadian cities in housing growth",
+        "url": "https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Notice to move (lists CMHC vacancy rates)",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/noticetomove.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CMHC: Rental Market Report, fall 2025 (Winnipeg section)",
+        "url": "https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Public Utilities Board: Notice of decision on Manitoba Hydro's 2026 to 2028 rates (Mar 19, 2026)",
+        "url": "https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2026-nr/nr-mh-gra-fiscal-2026-2028-march-19-2026-english.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Efficiency Manitoba: Windows and doors rebate",
+        "url": "https://efficiencymb.ca/my-home/windows-and-doors-rebate/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Efficiency Manitoba: Building Envelope Program",
+        "url": "https://efficiencymb.ca/business/building-envelope/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Workplace Safety and Health: asbestos FAQs",
+        "url": "https://www.gov.mb.ca/labour/safety/faq/asbestos.html",
+        "accessed": "2026-11-05"
+      },
+      {
+        "label": "Health Canada: health risks of asbestos",
+        "url": "https://www.canada.ca/en/health-canada/services/air-quality/indoor-air-contaminants/health-risks-asbestos.html",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2026-12-31"
+  },
+  {
+    "slug": "commercial-renovation-process",
+    "title": "The Commercial Renovation Process: 9 Steps to Handover",
+    "metaTitle": "The Commercial Renovation Process: 9 Steps to Handover",
+    "metaDescription": "What commercial renovation services can include, step by step: site visit, budget, drawings, permits, phasing, construction, inspections and handover.",
+    "excerpt": "What commercial renovation services can include, step by step: site visit, budget, drawings, permits, phasing, construction, inspections and handover.",
+    "category": "Commercial",
+    "categories": [
+      "Commercial"
+    ],
+    "date": "2026-12-10",
+    "updated": "2026-12-10",
+    "readMinutes": 4,
+    "hero": null,
+    "heroSrc": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-880.dab0cf04.webp",
+    "heroSrcSet": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-480.c3aca01f.webp 480w, /images/blog/commercial-renovation-process/the-commercial-renovation-process-9-880.dab0cf04.webp 880w, /images/blog/commercial-renovation-process/the-commercial-renovation-process-9-1320.851379dc.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-480.6c9e75fe.avif 480w, /images/blog/commercial-renovation-process/the-commercial-renovation-process-9-880.975599a6.avif 880w, /images/blog/commercial-renovation-process/the-commercial-renovation-process-9-1320.47eb3618.avif 1320w",
+    "ogImage": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-1200x630.d4aae21a.jpg",
+    "schemaImages": [
+      "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-1200x675.80da3f84.jpg",
+      "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-1200x900.6c369750.jpg",
+      "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-1200x1200.95abf524.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Commercial interior renovation in progress, with a new ceiling grid, lighting and ladders on an organized job site",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "commercial-planning",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "If you've never been through the commercial renovation process, it's hard to know what you're actually buying. A quote might say \"office renovation\" or \"retail fit-out,\" but the real value of commercial renovation services is in everything around the construction: planning, permits, coordination and handover."
+      },
+      {
+        "t": "p",
+        "x": "Here's what a full-service commercial renovation looks like, step by step."
+      },
+      {
+        "t": "h2",
+        "x": "1. Discovery and site visit"
+      },
+      {
+        "t": "p",
+        "x": "The contractor visits the space, listens to how you use it and what's not working, and looks over existing conditions, such as structure, services, accessibility and fire separations. Good contractors spot permit and code issues at this stage, before you've committed to a design."
+      },
+      {
+        "t": "h2",
+        "x": "2. Budget and feasibility"
+      },
+      {
+        "t": "p",
+        "x": "Set a working budget and list your options. This is where you decide what's essential, what's nice to have, and what can wait."
+      },
+      {
+        "t": "h2",
+        "x": "3. Design and drawings"
+      },
+      {
+        "t": "p",
+        "x": "Depending on the project, this involves an architect, interior designer or engineer. Drawings are developed far enough to price accurately and apply for permits. The City says structural work, life-safety changes and walls between tenants generally need a registered architect or professional engineer. Ask any contractor whether it prepares drawings or builds to ones you supply."
+      },
+      {
+        "t": "h2",
+        "x": "4. Detailed quote and contract"
+      },
+      {
+        "t": "p",
+        "x": "A proper quote lists scope, materials, finishes, allowances, schedule and payment terms. The contract should also cover change orders and how deficiencies are handled."
+      },
+      {
+        "t": "h2",
+        "x": "5. Permits"
+      },
+      {
+        "t": "p",
+        "x": "Most commercial renovations in Winnipeg need a City of Winnipeg building permit, and many also need plumbing, electrical or mechanical permits. For a [change of use](/blog/occupancy-permit-change-of-use-winnipeg), the first step is a building permit application, then an occupancy permit. Full-service commercial renovation services include coordinating permits and booking inspections. Electrical, mechanical and plumbing permits are applied for by City-licensed contractors."
+      },
+      {
+        "t": "h2",
+        "x": "6. Scheduling and phasing"
+      },
+      {
+        "t": "p",
+        "x": "If your business stays open, work may be phased by area or done after hours. Your contractor should plan around customers, staff and other tenants, and keep exits, fire systems and washrooms usable."
+      },
+      {
+        "t": "h2",
+        "x": "7. Construction"
+      },
+      {
+        "t": "p",
+        "x": "Typical stages:"
+      },
+      {
+        "t": "oli",
+        "x": "Protection of finished areas and dust control"
+      },
+      {
+        "t": "oli",
+        "x": "Demolition, after asbestos testing in older buildings and any abatement needed"
+      },
+      {
+        "t": "oli",
+        "x": "Framing, mechanical, electrical and plumbing rough-ins"
+      },
+      {
+        "t": "oli",
+        "x": "Inspections"
+      },
+      {
+        "t": "oli",
+        "x": "Drywall, ceilings and finishes"
+      },
+      {
+        "t": "oli",
+        "x": "Fixtures, millwork and equipment"
+      },
+      {
+        "t": "p",
+        "x": "You should get regular updates and a single point of contact."
+      },
+      {
+        "t": "h2",
+        "x": "8. Inspections and close-out"
+      },
+      {
+        "t": "p",
+        "x": "Final inspections, a walk-through to create a deficiency list, and correction of every item on it."
+      },
+      {
+        "t": "h2",
+        "x": "9. Handover"
+      },
+      {
+        "t": "p",
+        "x": "The site is cleaned and you walk through it with your contractor. Where an occupancy permit is needed, it has to be issued before you use the space. Ask which documents you'll receive, such as product information, maintenance instructions and as-built details where applicable. Then your space is ready to open."
+      },
+      {
+        "t": "h2",
+        "x": "What to ask any commercial renovation services provider"
+      },
+      {
+        "t": "li",
+        "x": "Which of these steps are included, and which are extra?"
+      },
+      {
+        "t": "li",
+        "x": "Who handles permits and inspections?"
+      },
+      {
+        "t": "li",
+        "x": "Who is my day-to-day contact?"
+      },
+      {
+        "t": "li",
+        "x": "How do you handle work while my business stays open?"
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "A commercial renovation is more than the construction. Ask who handles each step, because whatever a contractor doesn't manage falls to you."
+      },
+      {
+        "t": "p",
+        "x": "**Planning a commercial project?** Bridgeland Builders renovates offices, stores, restaurants, hotels and clinics in Winnipeg and nearby communities, starting with a free on-site visit and a free written quote. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial renovation services](/services/commercial-renovations) · [Commercial renovation planning guide](/blog/how-to-prepare-your-business-for-a-major-renovation)"
+      }
+    ],
+    "faqsTitle": "Commercial renovation process questions",
+    "faqs": [
+      {
+        "q": "Do commercial renovations in Winnipeg need a permit?",
+        "a": "Most commercial renovations in Winnipeg need a City of Winnipeg building permit, and many also need plumbing, electrical or mechanical permits, which are applied for by City-licensed contractors. For a change of use, the first step is a building permit application, then an occupancy permit, which has to be issued before you use the space."
+      },
+      {
+        "q": "Do you need an architect for a commercial renovation in Winnipeg?",
+        "a": "Sometimes. The City says structural work, life-safety changes and walls between tenants generally need a registered architect or professional engineer. Depending on the project, design may involve an architect, interior designer or engineer, with drawings developed far enough to price accurately and apply for permits. Ask whether your contractor prepares drawings or builds to ones you supply."
+      },
+      {
+        "q": "What should you expect during the construction stage of a commercial renovation?",
+        "a": "Typical stages are protection of finished areas and dust control; demolition, after asbestos testing in older buildings and any abatement needed; framing and mechanical, electrical and plumbing rough-ins; inspections; drywall, ceilings and finishes; then fixtures, millwork and equipment. You should get regular updates and a single point of contact."
+      },
+      {
+        "q": "Can a business stay open during a commercial renovation?",
+        "a": "It can. If your business stays open, work may be phased by area or done after hours. Your contractor should plan around customers, staff and other tenants, and keep exits, fire systems and washrooms usable."
+      }
+    ],
+    "answer": "The commercial renovation process runs from a site visit and budget through drawings, a written quote and contract, permits, phasing, construction, inspections and handover. Ask any contractor which of these steps it includes, who handles permits and inspections, who your day-to-day contact is, and how work continues while your business stays open.",
+    "sources": [
+      {
+        "label": "City of Winnipeg: Commercial alteration design summary guide",
+        "url": "https://legacy.winnipeg.ca/ppd/Documents/Permits/CommercialAlterationDesignSummary/Guide-Commercial-Alteration-Design-Summary.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Commercial projects",
+        "url": "https://www.winnipeg.ca/building-development/building-renovating/commercial-projects",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Occupancy permits",
+        "url": "https://legacy.winnipeg.ca/PPD/permits/Commercial/OccupancyPermits.stm",
+        "accessed": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "slug": "rent-concessions-vs-renovations-winnipeg",
+    "title": "Rent Concessions or Renovations? What Fills Winnipeg Units",
+    "metaTitle": "Rent Concessions vs Renovations: What Fills Winnipeg Units",
+    "metaDescription": "Should you offer a free month or renovate the unit? We compare rent concessions and targeted renovations for Winnipeg landlords.",
+    "excerpt": "Should you offer a free month or renovate the unit? We compare rent concessions and targeted renovations for Winnipeg landlords.",
+    "category": "Landlords & Property Managers",
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "date": "2026-12-10",
+    "updated": "2026-12-10",
+    "readMinutes": 5,
+    "hero": null,
+    "heroSrc": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-880.54487351.webp",
+    "heroSrcSet": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-480.5b2497a0.webp 480w, /images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-880.54487351.webp 880w, /images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-1320.708827a3.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-480.5e7bd3ca.avif 480w, /images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-880.ed350825.avif 880w, /images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-1320.88f7b038.avif 1320w",
+    "ogImage": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-1200x630.7e46fcbc.jpg",
+    "schemaImages": [
+      "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-1200x675.cab3bef6.jpg",
+      "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-1200x900.104b7f17.jpg",
+      "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-1200x1200.7ea1c949.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Renovated apartment living room ready for a new tenant, with keys on the counter",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "rental-buildings",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Winnipeg's rental market has loosened. Unfurnished one-bedroom asking rents have dropped three months running in [liv.rent's October 2026 report](https://liv.rent/blog/?p=69631), though still up 1.7% from a year earlier, and CMHC's latest survey put purpose-built vacancy at 2.8% in October 2025. When units sit, owners face the rent concessions vs renovations choice: discount the rent, or put the money into the unit."
+      },
+      {
+        "t": "h2",
+        "x": "What a rent concession really costs a Winnipeg landlord"
+      },
+      {
+        "t": "p",
+        "x": "One month free on a 12-month lease cuts your effective rent by about 8.3%. As a made-up illustration, on a $1,400 unit that's like leasing at roughly $1,283."
+      },
+      {
+        "t": "p",
+        "x": "Under Manitoba's rent guideline (3% for 2027), a low starting rent is hard to recover, so a concession that keeps the face rent intact can make sense. But a concession doesn't fix why the unit isn't leasing, and it may have to be repeated at the next vacancy."
+      },
+      {
+        "t": "h2",
+        "x": "A quick decision guide"
+      },
+      {
+        "t": "p",
+        "x": "**Is the unit priced and presented like the competition?**"
+      },
+      {
+        "t": "li",
+        "x": "No → fix price, photos and description first."
+      },
+      {
+        "t": "li",
+        "x": "Yes → keep going."
+      },
+      {
+        "t": "p",
+        "x": "**Is the unit in worse shape than similar units nearby?**"
+      },
+      {
+        "t": "li",
+        "x": "No → a short, targeted concession may close the gap."
+      },
+      {
+        "t": "li",
+        "x": "Yes → the unit is the problem. Renovate instead."
+      },
+      {
+        "t": "p",
+        "x": "**Has the unit sat empty through more than one leasing cycle?**"
+      },
+      {
+        "t": "li",
+        "x": "Yes → a concession may only be a patch. Look at renovation."
+      },
+      {
+        "t": "h2",
+        "x": "When renovation beats a concession"
+      },
+      {
+        "t": "p",
+        "x": "The same money that buys a month free can often go toward upgrades that make the unit competitive for years. Get a written quote to compare. Upgrades worth pricing against a concession:"
+      },
+      {
+        "t": "li",
+        "x": "New flooring and paint where the wear shows most"
+      },
+      {
+        "t": "li",
+        "x": "A [kitchen](/services/kitchen-renovations) refresh: counters, hardware, lighting, faucet"
+      },
+      {
+        "t": "li",
+        "x": "A [bathroom](/services/bathroom-renovations) update, or in-suite laundry where feasible"
+      },
+      {
+        "t": "li",
+        "x": "A better entry, lighting and common areas"
+      },
+      {
+        "t": "p",
+        "x": "If a building was built or renovated before 1990, have old materials checked for asbestos before anyone disturbs them. Our guide covers [asbestos testing before you renovate](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "h2",
+        "x": "Choosing building renovation contractors"
+      },
+      {
+        "t": "p",
+        "x": "If you go the renovation route, the schedule matters as well as the quality, because every vacant day costs rent. Look for building renovation contractors who:"
+      },
+      {
+        "t": "oli",
+        "x": "**Have a plan for occupied buildings,** so other residents know what to expect."
+      },
+      {
+        "t": "oli",
+        "x": "**Put the turn schedule** in writing."
+      },
+      {
+        "t": "oli",
+        "x": "**Check out on the public record:** WCB's clearance search, the Companies Office and the City's permit search, plus references."
+      },
+      {
+        "t": "oli",
+        "x": "**Handle permits** when work requires them."
+      },
+      {
+        "t": "oli",
+        "x": "**Standardize finishes** across units, so repairs stay simple."
+      },
+      {
+        "t": "p",
+        "x": "Our [contractor checklist](/blog/how-to-choose-the-right-contractor-for-your-renovation-project) walks through each check."
+      },
+      {
+        "t": "h2",
+        "x": "If you do offer a concession"
+      },
+      {
+        "t": "li",
+        "x": "Tie it to a 12-month lease or longer."
+      },
+      {
+        "t": "li",
+        "x": "Spread it over the lease rather than one free month up front."
+      },
+      {
+        "t": "li",
+        "x": "Put a deadline on it to create urgency."
+      },
+      {
+        "t": "li",
+        "x": "Write the terms clearly into the lease. In Manitoba, the details of a rent discount must be in the written tenancy agreement."
+      },
+      {
+        "t": "li",
+        "x": "Plan the exit. Removing or reducing a discount takes three months' written notice."
+      },
+      {
+        "t": "li",
+        "x": "Work out increases on the allowable rent, not the discounted rent you collect."
+      },
+      {
+        "t": "li",
+        "x": "In a complex of three units or fewer, a discount in the first agreement after you regain the unit can't be more than 25% of the rent you set."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Concessions buy time. Renovations fix the reason the unit isn't leasing. When the unit is the problem, invest in the unit."
+      },
+      {
+        "t": "p",
+        "x": "**Units that only lease with a discount?** Bridgeland Builders quotes vacant-unit turnovers, common areas and multi-unit upgrades for property managers and building owners, and you get a free written quote after the visit. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "General information, not legal, tax or financial advice. Have the Manitoba Residential Tenancies Branch, an accountant or a lawyer confirm how the rules apply to your building."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter](/blog/winnipeg-rent-prices-falling-2026)"
+      }
+    ],
+    "faqsTitle": "Rent concession questions",
+    "faqs": [
+      {
+        "q": "How much does a free month of rent cost a Winnipeg landlord?",
+        "a": "One month free on a 12-month lease cuts your effective rent by about 8.3%. As a made-up illustration, on a $1,400 unit that's like leasing at roughly $1,283. Under Manitoba's rent guideline (3% for 2027), a low starting rent is hard to recover, so a concession that keeps the face rent intact can make sense."
+      },
+      {
+        "q": "How should a landlord structure a rent concession in Manitoba?",
+        "a": "Tie a rent concession to a 12-month lease or longer, spread it over the lease rather than one free month up front, put a deadline on it to create urgency, and write the terms clearly into the lease. In Manitoba, the details of a rent discount must be in the written tenancy agreement. Confirm with the Residential Tenancies Branch."
+      },
+      {
+        "q": "How much notice do you need to end a rent discount in Manitoba?",
+        "a": "In Manitoba, removing or reducing a rent discount takes three months' written notice, so plan the exit. Work out rent increases on the allowable rent, not the discounted rent you collect. Have the Manitoba Residential Tenancies Branch, an accountant or a lawyer confirm how the rules apply to your building."
+      },
+      {
+        "q": "What renovations help fill vacant apartments in Winnipeg?",
+        "a": "Upgrades worth pricing against a concession include new flooring and paint where the wear shows most, a kitchen refresh, a bathroom update or in-suite laundry where feasible, and a better entry, lighting and common areas. The same money that buys a month free can often go toward upgrades that make the unit competitive for years."
+      }
+    ],
+    "answer": "A concession buys time; a renovation fixes the reason a unit isn't leasing. If the unit is in worse shape than similar units nearby, put the money into the unit. If it already competes, a short concession written into the lease can close the gap. In Manitoba, a discount must be in the written agreement.",
+    "sources": [
+      {
+        "label": "liv.rent: October 2026 Winnipeg rent report",
+        "url": "https://liv.rent/blog/?p=69631",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Notice to Move, listing CMHC's 2025 vacancy rates",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/noticetomove.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: current rent increase guideline",
+        "url": "https://www.gov.mb.ca/cca/rtb/rentincreaseguideline/currentrentguideline.html",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Above Guideline Rent Increases fact sheet, rent discounts",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aboveguidelinerentincr.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: Residential Rent Regulation, M.R. 156/92, ss. 1(2) and 11.1",
+        "url": "https://web2.gov.mb.ca/laws/regs/current/_pdf-regs.php?reg=156/92",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "WCB Manitoba: Clearances",
+        "url": "https://www.wcb.mb.ca/employers/clearances/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Companies Office",
+        "url": "https://companiesoffice.gov.mb.ca/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Workplace Safety and Health: asbestos FAQs",
+        "url": "https://www.gov.mb.ca/labour/safety/faq/asbestos.html",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2026-12-31"
+  },
+  {
     "slug": "early-contractor-involvement-architects",
     "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects",
     "metaTitle": "Early Contractor Involvement: Guide for Winnipeg Architects",
@@ -3231,7 +4297,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Flooring installation in Winnipeg](/services/flooring) · [Winter Unit Turnover Checklist for Winnipeg Rentals](/blog/winter-unit-turnover-checklist-winnipeg)"
+        "x": "**Related reading:** [Flooring installation in Winnipeg](/services/flooring) · [Rent Concessions or Renovations? What Fills Winnipeg Units](/blog/rent-concessions-vs-renovations-winnipeg) · [Winter Unit Turnover Checklist for Winnipeg Rentals](/blog/winter-unit-turnover-checklist-winnipeg)"
       }
     ],
     "faqsTitle": "Winnipeg rent questions",
@@ -4866,7 +5932,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "The renovation itself may still need a building permit, and the City says [construction projects on commercial properties need permits](https://www.winnipeg.ca/building-development/building-renovating/commercial-projects)."
+        "x": "The renovation itself may still need a building permit, and the City says [construction projects on commercial properties need permits](https://www.winnipeg.ca/building-development/building-renovating/commercial-projects). Our guide to [the commercial renovation process](/blog/commercial-renovation-process) covers that step."
       },
       {
         "t": "p",
@@ -5256,7 +6322,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value](/blog/commercial-property-appraisal-capital-projects) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
+        "x": "**Related reading:** [Commercial renovations for property managers](/services/commercial-renovations) · [Commercial renovation ROI](/blog/understanding-roi-which-commercial-renovations-bring-the-most-value) · [Winnipeg's Housing Starts Boom and the Older Rental Problem](/blog/winnipeg-housing-starts-older-rental-buildings) · [Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value](/blog/commercial-property-appraisal-capital-projects) · [Renovations: Capital vs Current Expense for Canadian Owners](/blog/renovation-capital-vs-current-expense-canada)"
       }
     ],
     "faqsTitle": "Capital planning questions",

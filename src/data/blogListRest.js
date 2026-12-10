@@ -7,6 +7,130 @@
 /** The published posts after BLOG_LIST, newest first, as cards. */
 export const BLOG_REST = [
   {
+    "slug": "manitoba-rent-increase-guideline-2027",
+    "title": "Manitoba Rent Increase Guideline 2027: A Landlord's Guide",
+    "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-11-19",
+    "readMinutes": 8,
+    "image": {
+      "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "c1b743ab",
+        "00c30be1",
+        "3f007b2b"
+      ],
+      "avif": [
+        "381d3e94",
+        "74f6045e",
+        "df5bb90c"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ]
+  },
+  {
+    "slug": "bank-of-canada-rate-hike-renovation-budgets",
+    "title": "Bank of Canada Rate Hike: What 2.50% Means for Renovations",
+    "excerpt": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
+    "category": "Winnipeg Market News",
+    "date": "2026-11-19",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "3d9c756e",
+        "407886aa",
+        "b4e1244f"
+      ],
+      "avif": [
+        "872cb81c",
+        "d1a82b3d",
+        "1842c076"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ]
+  },
+  {
+    "slug": "winnipeg-rent-prices-falling-2026",
+    "title": "Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter",
+    "excerpt": "In October 2026, Winnipeg's average one-bedroom asking rent fell to $1,319, a third monthly dip. Why updated units compete and why flooring comes first.",
+    "category": "Winnipeg Market News",
+    "date": "2026-11-19",
+    "readMinutes": 7,
+    "image": {
+      "base": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "cf54eca8",
+        "927c0815",
+        "5912f5cc"
+      ],
+      "avif": [
+        "4062248d",
+        "81648252",
+        "6915a351"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ]
+  },
+  {
+    "slug": "pre-listing-renovations-winnipeg",
+    "title": "Pre-Listing Renovations in Winnipeg: What to Fix Before You Sell",
+    "excerpt": "Selling in Winnipeg? See which pre-listing renovations buyers notice, what inspectors flag, and what to skip before you list your home.",
+    "category": "Permits & Planning",
+    "date": "2026-11-12",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "6abdd2e4",
+        "5e2f392c",
+        "493990c1"
+      ],
+      "avif": [
+        "a7b725cb",
+        "8f2a4e53",
+        "a033abc0"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Permits & Planning"
+    ]
+  },
+  {
     "slug": "purchase-plus-improvements-mortgage-winnipeg",
     "title": "Purchase Plus Improvements Mortgage: Winnipeg Fixer-Uppers",
     "excerpt": "How Winnipeg buyers use a purchase plus improvements mortgage to renovate a fixer-upper, what lenders need, and how to get a realistic quote first.",

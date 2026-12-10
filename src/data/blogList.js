@@ -31,6 +31,130 @@ export const BLOG_PAGE_SIZE = 12;
 /** The newest published posts (blog-raw status "published"), newest first, as cards. */
 export const BLOG_LIST = [
   {
+    "slug": "winnipeg-housing-starts-older-rental-buildings",
+    "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
+    "excerpt": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
+    "category": "Winnipeg Market News",
+    "date": "2026-12-10",
+    "readMinutes": 7,
+    "image": {
+      "base": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "edb24da5",
+        "1f4b7f9f",
+        "66c77117"
+      ],
+      "avif": [
+        "550482cd",
+        "1953a300",
+        "c14dd1f3"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ]
+  },
+  {
+    "slug": "cost-of-tenant-turnover-winnipeg",
+    "title": "The Cost of Tenant Turnover: Retention Math for Winnipeg",
+    "excerpt": "One tenant turnover can cost a Winnipeg landlord thousands of dollars. A worksheet to work out yours, and why window and door upgrades help retention.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-10",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "fa4aa318",
+        "77b70750",
+        "7fadedc7"
+      ],
+      "avif": [
+        "4aad2e8c",
+        "908121ef",
+        "6fb9632f"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ]
+  },
+  {
+    "slug": "commercial-renovation-process",
+    "title": "The Commercial Renovation Process: 9 Steps to Handover",
+    "excerpt": "What commercial renovation services can include, step by step: site visit, budget, drawings, permits, phasing, construction, inspections and handover.",
+    "category": "Commercial",
+    "date": "2026-12-10",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "c3aca01f",
+        "dab0cf04",
+        "851379dc"
+      ],
+      "avif": [
+        "6c9e75fe",
+        "975599a6",
+        "47eb3618"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ]
+  },
+  {
+    "slug": "rent-concessions-vs-renovations-winnipeg",
+    "title": "Rent Concessions or Renovations? What Fills Winnipeg Units",
+    "excerpt": "Should you offer a free month or renovate the unit? We compare rent concessions and targeted renovations for Winnipeg landlords.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-10",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "5b2497a0",
+        "54487351",
+        "708827a3"
+      ],
+      "avif": [
+        "5e7bd3ca",
+        "ed350825",
+        "88f7b038"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ]
+  },
+  {
     "slug": "early-contractor-involvement-architects",
     "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects",
     "excerpt": "A design that looks affordable at concept can blow the budget at tender. How early contractor involvement can help Winnipeg architects protect budgets.",
@@ -308,135 +432,27 @@ export const BLOG_LIST = [
     "categories": [
       "Landlords & Property Managers"
     ]
-  },
-  {
-    "slug": "manitoba-rent-increase-guideline-2027",
-    "title": "Manitoba Rent Increase Guideline 2027: A Landlord's Guide",
-    "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
-    "category": "Landlords & Property Managers",
-    "date": "2026-11-19",
-    "readMinutes": 8,
-    "image": {
-      "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "c1b743ab",
-        "00c30be1",
-        "3f007b2b"
-      ],
-      "avif": [
-        "381d3e94",
-        "74f6045e",
-        "df5bb90c"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Landlords & Property Managers"
-    ]
-  },
-  {
-    "slug": "bank-of-canada-rate-hike-renovation-budgets",
-    "title": "Bank of Canada Rate Hike: What 2.50% Means for Renovations",
-    "excerpt": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
-    "category": "Winnipeg Market News",
-    "date": "2026-11-19",
-    "readMinutes": 6,
-    "image": {
-      "base": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "3d9c756e",
-        "407886aa",
-        "b4e1244f"
-      ],
-      "avif": [
-        "872cb81c",
-        "d1a82b3d",
-        "1842c076"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Winnipeg Market News"
-    ]
-  },
-  {
-    "slug": "winnipeg-rent-prices-falling-2026",
-    "title": "Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter",
-    "excerpt": "In October 2026, Winnipeg's average one-bedroom asking rent fell to $1,319, a third monthly dip. Why updated units compete and why flooring comes first.",
-    "category": "Winnipeg Market News",
-    "date": "2026-11-19",
-    "readMinutes": 7,
-    "image": {
-      "base": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "cf54eca8",
-        "927c0815",
-        "5912f5cc"
-      ],
-      "avif": [
-        "4062248d",
-        "81648252",
-        "6915a351"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Winnipeg Market News"
-    ]
-  },
-  {
-    "slug": "pre-listing-renovations-winnipeg",
-    "title": "Pre-Listing Renovations in Winnipeg: What to Fix Before You Sell",
-    "excerpt": "Selling in Winnipeg? See which pre-listing renovations buyers notice, what inspectors flag, and what to skip before you list your home.",
-    "category": "Permits & Planning",
-    "date": "2026-11-12",
-    "readMinutes": 5,
-    "image": {
-      "base": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "6abdd2e4",
-        "5e2f392c",
-        "493990c1"
-      ],
-      "avif": [
-        "a7b725cb",
-        "8f2a4e53",
-        "a033abc0"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Permits & Planning"
-    ]
   }
 ];
 
 /** Every other published post, newest first, as a title link. */
 export const BLOG_TITLES = [
+  {
+    "slug": "manitoba-rent-increase-guideline-2027",
+    "title": "Manitoba Rent Increase Guideline 2027: A Landlord's Guide"
+  },
+  {
+    "slug": "bank-of-canada-rate-hike-renovation-budgets",
+    "title": "Bank of Canada Rate Hike: What 2.50% Means for Renovations"
+  },
+  {
+    "slug": "winnipeg-rent-prices-falling-2026",
+    "title": "Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter"
+  },
+  {
+    "slug": "pre-listing-renovations-winnipeg",
+    "title": "Pre-Listing Renovations in Winnipeg: What to Fix Before You Sell"
+  },
   {
     "slug": "purchase-plus-improvements-mortgage-winnipeg",
     "title": "Purchase Plus Improvements Mortgage: Winnipeg Fixer-Uppers"

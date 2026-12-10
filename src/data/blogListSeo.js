@@ -9,6 +9,34 @@
 /** The newest published posts (blog-raw status "published"), newest first. */
 export const BLOG_NODE_POSTS = [
   {
+    "slug": "winnipeg-housing-starts-older-rental-buildings",
+    "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
+    "metaDescription": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
+    "date": "2026-12-10",
+    "ogImage": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom-1200x630.b31ab7ed.jpg"
+  },
+  {
+    "slug": "cost-of-tenant-turnover-winnipeg",
+    "title": "The Cost of Tenant Turnover: Retention Math for Winnipeg",
+    "metaDescription": "One tenant turnover can cost a Winnipeg landlord thousands of dollars. A worksheet to work out yours, and why window and door upgrades help retention.",
+    "date": "2026-12-10",
+    "ogImage": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover-1200x630.bae48e84.jpg"
+  },
+  {
+    "slug": "commercial-renovation-process",
+    "title": "The Commercial Renovation Process: 9 Steps to Handover",
+    "metaDescription": "What commercial renovation services can include, step by step: site visit, budget, drawings, permits, phasing, construction, inspections and handover.",
+    "date": "2026-12-10",
+    "ogImage": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9-1200x630.d4aae21a.jpg"
+  },
+  {
+    "slug": "rent-concessions-vs-renovations-winnipeg",
+    "title": "Rent Concessions or Renovations? What Fills Winnipeg Units",
+    "metaDescription": "Should you offer a free month or renovate the unit? We compare rent concessions and targeted renovations for Winnipeg landlords.",
+    "date": "2026-12-10",
+    "ogImage": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what-1200x630.7e46fcbc.jpg"
+  },
+  {
     "slug": "early-contractor-involvement-architects",
     "title": "Cost Volatility Is Making Early Contractor Involvement Essential for Winnipeg Architects",
     "metaDescription": "A design that looks affordable at concept can blow the budget at tender. How early contractor involvement can help Winnipeg architects protect budgets.",
@@ -119,33 +147,5 @@ export const BLOG_NODE_POSTS = [
     "metaDescription": "With more listings and pickier buyers, a reliable bench of trades, including professional painters, helps Winnipeg agents prepare homes for sale.",
     "date": "2026-11-12",
     "ogImage": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-1200x630.731454fd.jpg"
-  },
-  {
-    "slug": "vacant-storefront-renovation-winnipeg",
-    "title": "Vacant Storefront Renovation: Re-Lease Winnipeg Retail",
-    "metaDescription": "Why storefronts sit empty and the targeted retail renovations that can help Winnipeg landlords re-lease, from façades to vanilla box shells and permits.",
-    "date": "2026-11-05",
-    "ogImage": "/images/blog/vacant-storefront-renovation-winnipeg/vacant-storefront-renovation-re-1200x630.306a1194.jpg"
-  },
-  {
-    "slug": "tenant-improvement-allowance-winnipeg",
-    "title": "Tenant Improvement Allowances in Winnipeg: Who Pays for What",
-    "metaDescription": "How tenant improvement allowances work in Winnipeg office, retail and medical leases, three common TI structures and what to settle before signing.",
-    "date": "2026-11-05",
-    "ogImage": "/images/blog/tenant-improvement-allowance-winnipeg/tenant-improvement-allowances-1200x630.7f726a79.jpg"
-  },
-  {
-    "slug": "commercial-interior-demolition-winnipeg",
-    "title": "Commercial Interior Demolition: Step One in Repositioning",
-    "metaDescription": "From vacant retail units to Class B office floors, Winnipeg repositioning often starts with commercial interior demolition. How to plan a strip-out.",
-    "date": "2026-11-05",
-    "ogImage": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step-1200x630.8d75aacc.jpg"
-  },
-  {
-    "slug": "capital-planning-property-managers-winnipeg",
-    "title": "Data-Driven Capital Planning: How Winnipeg Property Managers Can Spend Smarter",
-    "metaDescription": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
-    "date": "2026-11-05",
-    "ogImage": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how-1200x630.a89d87ff.jpg"
   }
 ];

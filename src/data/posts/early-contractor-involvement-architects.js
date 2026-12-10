@@ -284,6 +284,34 @@ export default {
   ],
   "related": [
     {
+      "slug": "commercial-renovation-process",
+      "title": "The Commercial Renovation Process: 9 Steps to Handover",
+      "excerpt": "What commercial renovation services can include, step by step: site visit, budget, drawings, permits, phasing, construction, inspections and handover.",
+      "category": "Commercial",
+      "date": "2026-12-10",
+      "readMinutes": 4,
+      "image": {
+        "base": "/images/blog/commercial-renovation-process/the-commercial-renovation-process-9",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "c3aca01f",
+          "dab0cf04",
+          "851379dc"
+        ],
+        "avif": [
+          "6c9e75fe",
+          "975599a6",
+          "47eb3618"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "winnipeg-construction-costs-2026",
       "title": "Tariffs, Metals and Labour: What's Driving Winnipeg Construction Costs in 2026",
       "excerpt": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
@@ -338,34 +366,6 @@ export default {
         "main": 1
       },
       "thumbnail": true
-    },
-    {
-      "slug": "builders-lien-holdback-manitoba",
-      "title": "Builders' Liens and the 7.5% Holdback in Manitoba: A Homeowner's Guide to Paying a Contractor",
-      "excerpt": "A plain-language guide to Manitoba's builders' lien holdback for homeowners: how much to keep back, for how long, when a lien can be registered, and how prompt payment fits in, checked against the Act.",
-      "category": "Hiring a Contractor",
-      "date": "2026-10-15",
-      "readMinutes": 11,
-      "image": {
-        "base": "/images/blog/builders-lien-holdback-manitoba/title-card-builders-liens-and-the-7",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "1b473aa7",
-          "73253ecf",
-          "4cc70a86"
-        ],
-        "avif": [
-          "ee61434d",
-          "20180f2d",
-          "7a91bd95"
-        ],
-        "main": 1
-      },
-      "titleCard": true
     }
   ]
 };

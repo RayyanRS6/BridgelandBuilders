@@ -960,7 +960,7 @@
       "note": "Drive piece A04, imported 2026-11-05; keywords from the file, validate volume."
     },
     "/blog/winnipeg-housing-starts-older-rental-buildings": {
-      "status": "planned",
+      "status": "live",
       "primary": ["Winnipeg housing starts"],
       "secondary": [
         "older apartment building renovation",
@@ -970,7 +970,7 @@
       "note": "Drive piece A05, imported 2026-11-05; keywords from the file, validate volume."
     },
     "/blog/cost-of-tenant-turnover-winnipeg": {
-      "status": "planned",
+      "status": "live",
       "primary": ["cost of tenant turnover"],
       "secondary": [
         "tenant retention Winnipeg",
@@ -1289,7 +1289,7 @@
       "note": "Drive piece B06, imported 2026-11-05; keywords from the file, validate volume."
     },
     "/blog/rent-concessions-vs-renovations-winnipeg": {
-      "status": "planned",
+      "status": "live",
       "primary": ["rent concessions renovations"],
       "secondary": [
         "rent concessions vs renovations",
@@ -1362,7 +1362,7 @@
       "note": "Drive piece B13, imported 2026-11-05; keywords from the file, validate volume. Dropped, already owned: tenant improvement contractor winnipeg (/services/commercial-renovations secondary)."
     },
     "/blog/commercial-renovation-process": {
-      "status": "planned",
+      "status": "live",
       "primary": ["commercial renovation process"],
       "secondary": [
         "commercial renovation services",

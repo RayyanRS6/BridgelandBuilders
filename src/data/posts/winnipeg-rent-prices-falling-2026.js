@@ -210,7 +210,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Flooring installation in Winnipeg](/services/flooring) · [Winter Unit Turnover Checklist for Winnipeg Rentals](/blog/winter-unit-turnover-checklist-winnipeg)"
+      "x": "**Related reading:** [Flooring installation in Winnipeg](/services/flooring) · [Rent Concessions or Renovations? What Fills Winnipeg Units](/blog/rent-concessions-vs-renovations-winnipeg) · [Winter Unit Turnover Checklist for Winnipeg Rentals](/blog/winter-unit-turnover-checklist-winnipeg)"
     }
   ],
   "faqsTitle": "Winnipeg rent questions",
@@ -338,32 +338,32 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "asbestos-testing-before-renovating-manitoba",
-      "title": "Asbestos Testing Before Renovating in Manitoba: Vermiculite and the 2025 Rules",
-      "excerpt": "Older Manitoba homes can hide asbestos in plaster, floor tiles, siding and vermiculite insulation. When to test, who should do it, and what the Province’s December 2025 asbestos rules mean for your renovation.",
-      "category": "Older Homes",
-      "date": "2026-10-15",
-      "readMinutes": 10,
+      "slug": "winnipeg-housing-starts-older-rental-buildings",
+      "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
+      "excerpt": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
+      "category": "Winnipeg Market News",
+      "date": "2026-12-10",
+      "readMinutes": 7,
       "image": {
-        "base": "/images/blog/asbestos-testing-before-renovating/title-card-asbestos-testing-before",
+        "base": "/images/blog/winnipeg-housing-starts-older-rental/winnipegs-housing-starts-boom",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "647701ea",
-          "e82e0b35",
-          "d62a9906"
+          "edb24da5",
+          "1f4b7f9f",
+          "66c77117"
         ],
         "avif": [
-          "a81bb4f7",
-          "a3e4bb73",
-          "4b20838b"
+          "550482cd",
+          "1953a300",
+          "c14dd1f3"
         ],
         "main": 1
       },
-      "titleCard": true
+      "thumbnail": true
     }
   ]
 };

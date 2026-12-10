@@ -176,7 +176,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "The renovation itself may still need a building permit, and the City says [construction projects on commercial properties need permits](https://www.winnipeg.ca/building-development/building-renovating/commercial-projects)."
+      "x": "The renovation itself may still need a building permit, and the City says [construction projects on commercial properties need permits](https://www.winnipeg.ca/building-development/building-renovating/commercial-projects). Our guide to [the commercial renovation process](/blog/commercial-renovation-process) covers that step."
     },
     {
       "t": "p",

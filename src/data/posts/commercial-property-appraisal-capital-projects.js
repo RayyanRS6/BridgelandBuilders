@@ -314,6 +314,34 @@ export default {
       "thumbnail": true
     },
     {
+      "slug": "cost-of-tenant-turnover-winnipeg",
+      "title": "The Cost of Tenant Turnover: Retention Math for Winnipeg",
+      "excerpt": "One tenant turnover can cost a Winnipeg landlord thousands of dollars. A worksheet to work out yours, and why window and door upgrades help retention.",
+      "category": "Landlords & Property Managers",
+      "date": "2026-12-10",
+      "readMinutes": 6,
+      "image": {
+        "base": "/images/blog/cost-of-tenant-turnover-winnipeg/the-cost-of-tenant-turnover",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "fa4aa318",
+          "77b70750",
+          "7fadedc7"
+        ],
+        "avif": [
+          "4aad2e8c",
+          "908121ef",
+          "6fb9632f"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "efficiency-manitoba-commercial-rebates",
       "title": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
       "excerpt": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
@@ -340,34 +368,6 @@ export default {
         "main": 1
       },
       "thumbnail": true
-    },
-    {
-      "slug": "window-condensation-winnipeg-winter",
-      "title": "Window Condensation in Winter: Humidity, Frost and Failed Seals in Winnipeg",
-      "excerpt": "Frost and water on the inside of your windows are usually a humidity problem first. Using Natural Resources Canada's humidity table and Health Canada's moisture advice, this guide explains how humid a Winnipeg house can be in a cold snap, what fog between the panes means and when replacement makes sense.",
-      "category": "Older Homes",
-      "date": "2026-10-15",
-      "readMinutes": 10,
-      "image": {
-        "base": "/images/blog/window-condensation-winnipeg-winter/title-card-window-condensation",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "94567594",
-          "96a34dae",
-          "6c520be8"
-        ],
-        "avif": [
-          "939ce55c",
-          "6a8c29ad",
-          "8433cb61"
-        ],
-        "main": 1
-      },
-      "titleCard": true
     }
   ]
 };

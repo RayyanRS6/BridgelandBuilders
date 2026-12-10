@@ -399,28 +399,28 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "capital-planning-property-managers-winnipeg",
-      "title": "Data-Driven Capital Planning: How Winnipeg Property Managers Can Spend Smarter",
-      "excerpt": "Your work orders, complaints and turnover records show where capital spending saves most. How Winnipeg property managers build plans owners approve.",
+      "slug": "rent-concessions-vs-renovations-winnipeg",
+      "title": "Rent Concessions or Renovations? What Fills Winnipeg Units",
+      "excerpt": "Should you offer a free month or renovate the unit? We compare rent concessions and targeted renovations for Winnipeg landlords.",
       "category": "Landlords & Property Managers",
-      "date": "2026-11-05",
-      "readMinutes": 6,
+      "date": "2026-12-10",
+      "readMinutes": 5,
       "image": {
-        "base": "/images/blog/capital-planning-property-managers/data-driven-capital-planning-how",
+        "base": "/images/blog/rent-concessions-vs-renovations-winnipeg/rent-concessions-or-renovations-what",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "18b6c8b8",
-          "e468107e",
-          "10f7cd1a"
+          "5b2497a0",
+          "54487351",
+          "708827a3"
         ],
         "avif": [
-          "913e072c",
-          "4c930c9a",
-          "c15f084c"
+          "5e7bd3ca",
+          "ed350825",
+          "88f7b038"
         ],
         "main": 1
       },
