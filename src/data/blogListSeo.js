@@ -9,6 +9,34 @@
 /** The newest published posts (blog-raw status "published"), newest first. */
 export const BLOG_NODE_POSTS = [
   {
+    "slug": "small-commercial-renovation-ideas",
+    "title": "10 Small Commercial Renovation Ideas With Big Impact",
+    "metaDescription": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
+    "date": "2026-12-17",
+    "ogImage": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-1200x630.29656878.jpg"
+  },
+  {
+    "slug": "commercial-renovation-cost-per-square-foot-winnipeg",
+    "title": "Commercial Renovation Cost per Square Foot in Winnipeg",
+    "metaDescription": "What drives commercial renovation cost per square foot in Winnipeg, relative costs by project type, hidden costs and how to get an accurate quote.",
+    "date": "2026-12-17",
+    "ogImage": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-1200x630.bc932fa2.jpg"
+  },
+  {
+    "slug": "winnipeg-retail-market-2026",
+    "title": "Winnipeg Retail Market 2026: Where It Is Growing",
+    "metaDescription": "Costco Westport, the Stockyards, Polo Park and St. Vital Centre: where Winnipeg retail was growing in 2026 and the storefronts and shells tenants expect.",
+    "date": "2026-12-17",
+    "ogImage": "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-1200x630.f6a58859.jpg"
+  },
+  {
+    "slug": "manitoba-hydro-rate-increase-building-envelope",
+    "title": "Manitoba Hydro Rate Increase to 2028: Seal the Envelope",
+    "metaDescription": "Manitoba Hydro's rate increase path: 4.0% in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028. Why drafty doors are worth fixing.",
+    "date": "2026-12-17",
+    "ogImage": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-1200x630.870e49b9.jpg"
+  },
+  {
     "slug": "winnipeg-housing-starts-older-rental-buildings",
     "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
     "metaDescription": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
@@ -119,33 +147,5 @@ export const BLOG_NODE_POSTS = [
     "metaDescription": "In October 2026, Winnipeg's average one-bedroom asking rent fell to $1,319, a third monthly dip. Why updated units compete and why flooring comes first.",
     "date": "2026-11-19",
     "ogImage": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-1200x630.1df60b5c.jpg"
-  },
-  {
-    "slug": "pre-listing-renovations-winnipeg",
-    "title": "Pre-Listing Renovations in Winnipeg: What to Fix Before You Sell",
-    "metaDescription": "Selling in Winnipeg? See which pre-listing renovations buyers notice, what inspectors flag, and what to skip before you list your home.",
-    "date": "2026-11-12",
-    "ogImage": "/images/blog/pre-listing-renovations-winnipeg/pre-listing-renovations-in-winnipeg-1200x630.80bcfc97.jpg"
-  },
-  {
-    "slug": "purchase-plus-improvements-mortgage-winnipeg",
-    "title": "Purchase Plus Improvements Mortgage: Winnipeg Fixer-Uppers",
-    "metaDescription": "How Winnipeg buyers use a purchase plus improvements mortgage to renovate a fixer-upper, what lenders need, and how to get a realistic quote first.",
-    "date": "2026-11-12",
-    "ogImage": "/images/blog/purchase-plus-improvements-mortgage/purchase-plus-improvements-mortgage-1200x630.6e2a7fc4.jpg"
-  },
-  {
-    "slug": "winnipeg-housing-market-september-2026",
-    "title": "Winnipeg Housing Market, September 2026: Advice for Sellers",
-    "metaDescription": "Winnipeg-area sales fell 10% in September while listings rose 14%. What that means for sellers, and why exterior work and curb appeal may matter more.",
-    "date": "2026-11-12",
-    "ogImage": "/images/blog/winnipeg-housing-market-september-2026/winnipeg-housing-market-september-1200x630.0770c6b0.jpg"
-  },
-  {
-    "slug": "trusted-trades-list-real-estate-agents",
-    "title": "Trusted Trades List for Real Estate Agents in Winnipeg",
-    "metaDescription": "With more listings and pickier buyers, a reliable bench of trades, including professional painters, helps Winnipeg agents prepare homes for sale.",
-    "date": "2026-11-12",
-    "ogImage": "/images/blog/trusted-trades-list-real-estate-agents/trusted-trades-list-for-real-estate-1200x630.731454fd.jpg"
   }
 ];

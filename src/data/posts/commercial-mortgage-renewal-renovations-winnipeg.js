@@ -235,6 +235,34 @@ export default {
   ],
   "related": [
     {
+      "slug": "commercial-renovation-cost-per-square-foot-winnipeg",
+      "title": "Commercial Renovation Cost per Square Foot in Winnipeg",
+      "excerpt": "What drives commercial renovation cost per square foot in Winnipeg, relative costs by project type, hidden costs and how to get an accurate quote.",
+      "category": "Costs & Budgets",
+      "date": "2026-12-17",
+      "readMinutes": 4,
+      "image": {
+        "base": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "fadf6a0c",
+          "6d40ef15",
+          "b802bb9e"
+        ],
+        "avif": [
+          "04a91ec9",
+          "2aa5ce31",
+          "0470b210"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "understanding-roi-which-commercial-renovations-bring-the-most-value",
       "title": "Commercial Renovation ROI: Which Upgrades Pay Back?",
       "excerpt": "A plain-language way to judge whether a commercial renovation will pay for itself, which kinds of upgrades tend to earn their cost back, and what quietly eats into the return.",
@@ -288,33 +316,6 @@ export default {
         "main": 1
       },
       "titleCard": true
-    },
-    {
-      "slug": "the-biggest-cost-factors-in-commercial-renovation-projects",
-      "title": "The Biggest Cost Factors in Commercial Renovation Projects",
-      "excerpt": "The parts of a commercial renovation that move the price most, why older buildings and changes of use cost more, and the steps that keep a project from running over budget.",
-      "category": "Commercial",
-      "date": "2026-08-04",
-      "readMinutes": 9,
-      "image": {
-        "base": "/images/blog/the-biggest-cost-factors-in-commercial/worker-in-a-hard-hat-and-safety-vest",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "f2db0b8c",
-          "eaf95e2d",
-          "afcff434"
-        ],
-        "avif": [
-          "b0fa83b7",
-          "e36c2cee",
-          "6642e0d8"
-        ],
-        "main": 1
-      }
     }
   ]
 };

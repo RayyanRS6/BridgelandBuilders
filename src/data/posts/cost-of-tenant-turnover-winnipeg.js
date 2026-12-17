@@ -201,7 +201,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Window and door installations in Winnipeg](/services/windows-and-doors) · [Window condensation in Winnipeg winters](/blog/window-condensation-winnipeg-winter)"
+      "x": "**Related reading:** [Window and door installations in Winnipeg](/services/windows-and-doors) · [Window condensation in Winnipeg winters](/blog/window-condensation-winnipeg-winter) · [Manitoba Hydro Rate Increase to 2028: Seal the Envelope](/blog/manitoba-hydro-rate-increase-building-envelope)"
     }
   ],
   "faqsTitle": "Tenant turnover and retention questions",
@@ -329,28 +329,28 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "efficiency-manitoba-commercial-rebates",
-      "title": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
-      "excerpt": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
-      "category": "Money & Rebates",
-      "date": "2026-11-26",
-      "readMinutes": 6,
+      "slug": "manitoba-hydro-rate-increase-building-envelope",
+      "title": "Manitoba Hydro Rate Increase to 2028: Seal the Envelope",
+      "excerpt": "Manitoba Hydro's rate increase path: 4.0% in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028. Why drafty doors are worth fixing.",
+      "category": "Winnipeg Market News",
+      "date": "2026-12-17",
+      "readMinutes": 7,
       "image": {
-        "base": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial",
+        "base": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "e945bac0",
-          "1d10ae70",
-          "a0b2a03d"
+          "d2f9d61a",
+          "a2953323",
+          "0a1c7080"
         ],
         "avif": [
-          "543c1373",
-          "b2998267",
-          "5926283d"
+          "d1a36912",
+          "e719db6e",
+          "4992aad7"
         ],
         "main": 1
       },

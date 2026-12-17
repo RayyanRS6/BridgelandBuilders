@@ -180,7 +180,7 @@ export default {
     },
     {
       "t": "p",
-      "x": "**Related reading:** [Commercial renovation services](/services/commercial-renovations) · [Commercial renovation planning guide](/blog/how-to-prepare-your-business-for-a-major-renovation)"
+      "x": "**Related reading:** [Commercial renovation services](/services/commercial-renovations) · [Commercial renovation planning guide](/blog/how-to-prepare-your-business-for-a-major-renovation) · [Commercial Renovation Cost per Square Foot in Winnipeg](/blog/commercial-renovation-cost-per-square-foot-winnipeg)"
     }
   ],
   "faqsTitle": "Commercial renovation process questions",
@@ -221,6 +221,34 @@ export default {
     }
   ],
   "related": [
+    {
+      "slug": "small-commercial-renovation-ideas",
+      "title": "10 Small Commercial Renovation Ideas With Big Impact",
+      "excerpt": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
+      "category": "Commercial",
+      "date": "2026-12-17",
+      "readMinutes": 5,
+      "image": {
+        "base": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "9a890ac5",
+          "d66e2bb5",
+          "840efabb"
+        ],
+        "avif": [
+          "709e9828",
+          "e531e5fb",
+          "2a7bc8bd"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
     {
       "slug": "office-fit-up-lease-planning-winnipeg",
       "title": "Office Fit-Up in Winnipeg: Planning Around Your Lease",
@@ -275,34 +303,6 @@ export default {
         ],
         "main": 1
       }
-    },
-    {
-      "slug": "commercial-mortgage-renewal-renovations-winnipeg",
-      "title": "Renovations Before a Commercial Mortgage Renewal or Sale",
-      "excerpt": "Lenders and buyers look closely at building condition. Which commercial building renovations in Winnipeg strengthen your position before a renewal or sale.",
-      "category": "Commercial",
-      "date": "2026-12-04",
-      "readMinutes": 4,
-      "image": {
-        "base": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "eea485d3",
-          "9d331107",
-          "c6df1a2c"
-        ],
-        "avif": [
-          "ba98b92b",
-          "27799cf9",
-          "17c73a89"
-        ],
-        "main": 1
-      },
-      "thumbnail": true
     }
   ]
 };

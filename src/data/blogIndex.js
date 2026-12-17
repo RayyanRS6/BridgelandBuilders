@@ -10,6 +10,147 @@
 /** Published posts only (blog-raw status "published"), newest first, card and ranking fields. */
 export const BLOG_CARDS = [
   {
+    "slug": "small-commercial-renovation-ideas",
+    "title": "10 Small Commercial Renovation Ideas With Big Impact",
+    "excerpt": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
+    "category": "Commercial",
+    "date": "2026-12-17",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "9a890ac5",
+        "d66e2bb5",
+        "840efabb"
+      ],
+      "avif": [
+        "709e9828",
+        "e531e5fb",
+        "2a7bc8bd"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ],
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "cluster": "commercial-planning"
+  },
+  {
+    "slug": "commercial-renovation-cost-per-square-foot-winnipeg",
+    "title": "Commercial Renovation Cost per Square Foot in Winnipeg",
+    "excerpt": "What drives commercial renovation cost per square foot in Winnipeg, relative costs by project type, hidden costs and how to get an accurate quote.",
+    "category": "Costs & Budgets",
+    "date": "2026-12-17",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "fadf6a0c",
+        "6d40ef15",
+        "b802bb9e"
+      ],
+      "avif": [
+        "04a91ec9",
+        "2aa5ce31",
+        "0470b210"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Costs & Budgets",
+      "Commercial"
+    ],
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "cluster": "commercial-costs"
+  },
+  {
+    "slug": "winnipeg-retail-market-2026",
+    "title": "Winnipeg Retail Market 2026: Where It Is Growing",
+    "excerpt": "Costco Westport, the Stockyards, Polo Park and St. Vital Centre: where Winnipeg retail was growing in 2026 and the storefronts and shells tenants expect.",
+    "category": "Winnipeg Market News",
+    "date": "2026-12-17",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "c127e69b",
+        "8ed6de79",
+        "49583a7c"
+      ],
+      "avif": [
+        "862e3bf3",
+        "bce588d8",
+        "23a69445"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ],
+    "services": [
+      "/services/retail-renovations"
+    ],
+    "cluster": "retail-market"
+  },
+  {
+    "slug": "manitoba-hydro-rate-increase-building-envelope",
+    "title": "Manitoba Hydro Rate Increase to 2028: Seal the Envelope",
+    "excerpt": "Manitoba Hydro's rate increase path: 4.0% in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028. Why drafty doors are worth fixing.",
+    "category": "Winnipeg Market News",
+    "date": "2026-12-17",
+    "readMinutes": 7,
+    "image": {
+      "base": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "d2f9d61a",
+        "a2953323",
+        "0a1c7080"
+      ],
+      "avif": [
+        "d1a36912",
+        "e719db6e",
+        "4992aad7"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ],
+    "services": [
+      "/services/windows-and-doors"
+    ],
+    "cluster": "energy-rebates"
+  },
+  {
     "slug": "winnipeg-housing-starts-older-rental-buildings",
     "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
     "excerpt": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",

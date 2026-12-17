@@ -8,7 +8,7 @@
     "updated": "2026-12-02"
   },
   "/blog": {
-    "hash": "b474a3b68cf007e1",
+    "hash": "01affac42868dae7",
     "updated": "2026-11-05"
   },
   "/blog/agent-scripts-homes-that-need-work-winnipeg": {
@@ -60,27 +60,31 @@
     "updated": "2026-12-02"
   },
   "/blog/commercial-mortgage-renewal-renovations-winnipeg": {
-    "hash": "06096e5e0e848f16",
+    "hash": "0b51a01d4777428a",
     "updated": "2026-12-04"
   },
   "/blog/commercial-property-appraisal-capital-projects": {
     "hash": "c166b6ef08c38c39",
     "updated": "2026-12-04"
   },
+  "/blog/commercial-renovation-cost-per-square-foot-winnipeg": {
+    "hash": "2ac3208554c306d6",
+    "updated": "2026-12-17"
+  },
   "/blog/commercial-renovation-process": {
-    "hash": "10b7de5dd3ba7a1b",
+    "hash": "6bb06ebcdd0c78c9",
     "updated": "2026-12-10"
   },
   "/blog/cost-of-tenant-turnover-winnipeg": {
-    "hash": "0d68a5f7673cd918",
+    "hash": "9a985ba1aafc63cd",
     "updated": "2026-12-10"
   },
   "/blog/early-contractor-involvement-architects": {
-    "hash": "ff6c41bcc8c48a66",
+    "hash": "987ea0c0b0816ccd",
     "updated": "2026-12-04"
   },
   "/blog/efficiency-manitoba-commercial-rebates": {
-    "hash": "59f023a3469c2891",
+    "hash": "7a9855a6fc67574a",
     "updated": "2026-12-02"
   },
   "/blog/ensuite-renovation-winnipeg": {
@@ -138,6 +142,10 @@
   "/blog/insulation-rebates-during-a-renovation-manitoba": {
     "hash": "bd88cf5f543a7815",
     "updated": "2026-10-15"
+  },
+  "/blog/manitoba-hydro-rate-increase-building-envelope": {
+    "hash": "bcbf0c1eee437de3",
+    "updated": "2026-12-17"
   },
   "/blog/manitoba-renovation-tax-credits-rebates": {
     "hash": "8e2b807f0374de55",
@@ -199,6 +207,10 @@
     "hash": "911dfc64fd1f675a",
     "updated": "2026-10-23"
   },
+  "/blog/small-commercial-renovation-ideas": {
+    "hash": "68708245130b4eef",
+    "updated": "2026-12-17"
+  },
   "/blog/spring-flood-prep-winnipeg-basements": {
     "hash": "ce3e8530b4d594e1",
     "updated": "2026-10-15"
@@ -220,7 +232,7 @@
     "updated": "2026-10-15"
   },
   "/blog/vacant-storefront-renovation-winnipeg": {
-    "hash": "26814ec2fabf2145",
+    "hash": "7c6069c891829c98",
     "updated": "2026-12-02"
   },
   "/blog/what-does-a-general-contractor-do": {
@@ -262,6 +274,10 @@
   "/blog/winnipeg-rent-prices-falling-2026": {
     "hash": "4c01947a27f4fbb5",
     "updated": "2026-12-02"
+  },
+  "/blog/winnipeg-retail-market-2026": {
+    "hash": "b6ea695f52e83723",
+    "updated": "2026-12-17"
   },
   "/blog/winter-unit-turnover-checklist-winnipeg": {
     "hash": "718273e747582c8d",

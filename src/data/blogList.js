@@ -31,6 +31,131 @@ export const BLOG_PAGE_SIZE = 12;
 /** The newest published posts (blog-raw status "published"), newest first, as cards. */
 export const BLOG_LIST = [
   {
+    "slug": "small-commercial-renovation-ideas",
+    "title": "10 Small Commercial Renovation Ideas With Big Impact",
+    "excerpt": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
+    "category": "Commercial",
+    "date": "2026-12-17",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "9a890ac5",
+        "d66e2bb5",
+        "840efabb"
+      ],
+      "avif": [
+        "709e9828",
+        "e531e5fb",
+        "2a7bc8bd"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ]
+  },
+  {
+    "slug": "commercial-renovation-cost-per-square-foot-winnipeg",
+    "title": "Commercial Renovation Cost per Square Foot in Winnipeg",
+    "excerpt": "What drives commercial renovation cost per square foot in Winnipeg, relative costs by project type, hidden costs and how to get an accurate quote.",
+    "category": "Costs & Budgets",
+    "date": "2026-12-17",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "fadf6a0c",
+        "6d40ef15",
+        "b802bb9e"
+      ],
+      "avif": [
+        "04a91ec9",
+        "2aa5ce31",
+        "0470b210"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Costs & Budgets",
+      "Commercial"
+    ]
+  },
+  {
+    "slug": "winnipeg-retail-market-2026",
+    "title": "Winnipeg Retail Market 2026: Where It Is Growing",
+    "excerpt": "Costco Westport, the Stockyards, Polo Park and St. Vital Centre: where Winnipeg retail was growing in 2026 and the storefronts and shells tenants expect.",
+    "category": "Winnipeg Market News",
+    "date": "2026-12-17",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "c127e69b",
+        "8ed6de79",
+        "49583a7c"
+      ],
+      "avif": [
+        "862e3bf3",
+        "bce588d8",
+        "23a69445"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ]
+  },
+  {
+    "slug": "manitoba-hydro-rate-increase-building-envelope",
+    "title": "Manitoba Hydro Rate Increase to 2028: Seal the Envelope",
+    "excerpt": "Manitoba Hydro's rate increase path: 4.0% in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028. Why drafty doors are worth fixing.",
+    "category": "Winnipeg Market News",
+    "date": "2026-12-17",
+    "readMinutes": 7,
+    "image": {
+      "base": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "d2f9d61a",
+        "a2953323",
+        "0a1c7080"
+      ],
+      "avif": [
+        "d1a36912",
+        "e719db6e",
+        "4992aad7"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ]
+  },
+  {
     "slug": "winnipeg-housing-starts-older-rental-buildings",
     "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
     "excerpt": "Winnipeg housing starts rose 40.4% from January to July 2026. What that means for older apartment blocks, and why a planned renovation program wins.",
@@ -308,135 +433,27 @@ export const BLOG_LIST = [
     "categories": [
       "Money & Rebates"
     ]
-  },
-  {
-    "slug": "manitoba-rent-control-threshold-2000",
-    "title": "Manitoba's $2,000 Rent Control Threshold: What Changes",
-    "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
-    "category": "Landlords & Property Managers",
-    "date": "2026-11-26",
-    "readMinutes": 7,
-    "image": {
-      "base": "/images/blog/manitoba-rent-control-threshold-2000/manitobas-2-000-rent-control",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "9867f566",
-        "dcfebaa0",
-        "8b284eea"
-      ],
-      "avif": [
-        "e4ee3a68",
-        "a69ae0be",
-        "f86dbf7a"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Landlords & Property Managers"
-    ]
-  },
-  {
-    "slug": "winnipeg-construction-costs-2026",
-    "title": "Tariffs, Metals and Labour: What's Driving Winnipeg Construction Costs in 2026",
-    "excerpt": "Winnipeg construction costs rose 4% or more in 2025, led by metals, Altus Group says. Which renovation items carry tariff risk.",
-    "category": "Winnipeg Market News",
-    "date": "2026-11-26",
-    "readMinutes": 7,
-    "image": {
-      "base": "/images/blog/winnipeg-construction-costs-2026/tariffs-metals-and-labour-whats",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "0ebb315d",
-        "8398ad81",
-        "686a91ea"
-      ],
-      "avif": [
-        "6f00593e",
-        "5376c44a",
-        "57bf80fb"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Winnipeg Market News"
-    ]
-  },
-  {
-    "slug": "renovation-capital-vs-current-expense-canada",
-    "title": "Renovations: Capital vs Current Expense for Canadian Owners",
-    "excerpt": "Is your renovation a current expense or a capital cost? A plain-language look at CRA rules for Canadian businesses and landlords, with year-end tips.",
-    "category": "Money & Rebates",
-    "date": "2026-11-26",
-    "readMinutes": 6,
-    "image": {
-      "base": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "67bec0c5",
-        "14580032",
-        "6c4c4540"
-      ],
-      "avif": [
-        "3d67af64",
-        "53605990",
-        "617f552a"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Money & Rebates"
-    ]
-  },
-  {
-    "slug": "winter-unit-turnover-checklist-winnipeg",
-    "title": "Winter Unit Turnover Checklist for Winnipeg Rentals",
-    "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
-    "category": "Landlords & Property Managers",
-    "date": "2026-11-19",
-    "readMinutes": 5,
-    "image": {
-      "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
-      "widths": [
-        480,
-        880,
-        1320
-      ],
-      "webp": [
-        "e5763651",
-        "31f92b81",
-        "d0942f83"
-      ],
-      "avif": [
-        "6ace35ea",
-        "6c6e1c9b",
-        "6a482139"
-      ],
-      "main": 1
-    },
-    "thumbnail": true,
-    "categories": [
-      "Landlords & Property Managers"
-    ]
   }
 ];
 
 /** Every other published post, newest first, as a title link. */
 export const BLOG_TITLES = [
+  {
+    "slug": "manitoba-rent-control-threshold-2000",
+    "title": "Manitoba's $2,000 Rent Control Threshold: What Changes"
+  },
+  {
+    "slug": "winnipeg-construction-costs-2026",
+    "title": "Tariffs, Metals and Labour: What's Driving Winnipeg Construction Costs in 2026"
+  },
+  {
+    "slug": "renovation-capital-vs-current-expense-canada",
+    "title": "Renovations: Capital vs Current Expense for Canadian Owners"
+  },
+  {
+    "slug": "winter-unit-turnover-checklist-winnipeg",
+    "title": "Winter Unit Turnover Checklist for Winnipeg Rentals"
+  },
   {
     "slug": "manitoba-rent-increase-guideline-2027",
     "title": "Manitoba Rent Increase Guideline 2027: A Landlord's Guide"

@@ -23,6 +23,1035 @@ export const BLOG_CATEGORIES = [
 /** Published posts only (blog-raw status "published"), newest first, with bodies. */
 export const BLOG_POSTS = [
   {
+    "slug": "small-commercial-renovation-ideas",
+    "title": "10 Small Commercial Renovation Ideas With Big Impact",
+    "metaTitle": "10 Small Commercial Renovation Ideas With Big Impact",
+    "metaDescription": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
+    "excerpt": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
+    "category": "Commercial",
+    "categories": [
+      "Commercial"
+    ],
+    "date": "2026-12-17",
+    "updated": "2026-12-17",
+    "readMinutes": 5,
+    "hero": null,
+    "heroSrc": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-880.d66e2bb5.webp",
+    "heroSrcSet": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-480.9a890ac5.webp 480w, /images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-880.d66e2bb5.webp 880w, /images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-1320.840efabb.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-480.709e9828.avif 480w, /images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-880.e531e5fb.avif 880w, /images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-1320.2a7bc8bd.avif 1320w",
+    "ogImage": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-1200x630.29656878.jpg",
+    "schemaImages": [
+      "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-1200x675.51d52baf.jpg",
+      "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-1200x900.190b0bab.jpg",
+      "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas-1200x1200.d344f650.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Small office with a dark geometric feature wall, a desk and plants",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "commercial-planning",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Not every improvement needs a full gut renovation. For many Winnipeg offices, shops, clinics and multi-unit buildings, a handful of small commercial renovation ideas can change how customers, tenants and staff feel about a space, usually with less cost and disruption."
+      },
+      {
+        "t": "p",
+        "x": "Here are ten projects that can deliver real impact for the effort."
+      },
+      {
+        "t": "h2",
+        "x": "Front of house"
+      },
+      {
+        "t": "p",
+        "x": "**1. Refresh the entrance.** A new entry door, better lighting and clean signage are the first things people see. In Winnipeg, a well-sealed door can also cut drafts and heating costs."
+      },
+      {
+        "t": "p",
+        "x": "Downtown? The [Storefront Success grant](https://news.gov.mb.ca/news/index.html?item=74757&posted=2026-08-11), announced in August 2026, may help eligible retailers, restaurants and cafés in its program area with entrances, signage and lighting, while funding lasts. The release's remaining application deadlines are December 31, 2026 and March 31, 2027. Bridgeland Builders has no role in the program. Our [commercial renovation financing guide](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) has the details."
+      },
+      {
+        "t": "p",
+        "x": "**2. Paint.** A fresh, consistent colour scheme updates a space without touching the layout. Choose durable, washable finishes for high-traffic areas."
+      },
+      {
+        "t": "p",
+        "x": "**3. Replace worn flooring in high-traffic zones.** Entries, corridors and reception areas show wear first. [Commercial-grade vinyl plank or carpet tile](/services/flooring) can be installed in sections, often after hours."
+      },
+      {
+        "t": "p",
+        "x": "**4. Upgrade the lighting.** Swapping old fluorescent fixtures for LED improves how the space looks, lowers energy use and reduces maintenance."
+      },
+      {
+        "t": "h2",
+        "x": "Comfort and function"
+      },
+      {
+        "t": "p",
+        "x": "**5. Modernize washrooms.** New fixtures, touchless faucets, partitions and lighting make an older washroom feel new. Customers notice."
+      },
+      {
+        "t": "p",
+        "x": "**6. Add a meeting room or quiet room.** A few new walls and a door can turn unused open space into the room your team keeps asking for."
+      },
+      {
+        "t": "p",
+        "x": "**7. Refresh the staff kitchen or break room.** New counters, a sink, cabinets and better lighting can lift morale."
+      },
+      {
+        "t": "p",
+        "x": "**8. Improve accessibility.** Lever handles, accessible washroom upgrades, ramps or power door operators open your space to more customers and can help meet code."
+      },
+      {
+        "t": "h2",
+        "x": "Building envelope and exterior"
+      },
+      {
+        "t": "p",
+        "x": "**9. Replace failing windows or doors.** Foggy windows and drafty doors make a building look tired and can drive up heating bills through a Winnipeg winter. See [window and door replacement](/services/windows-and-doors)."
+      },
+      {
+        "t": "p",
+        "x": "**10. Repair masonry and exterior paint.** Cracked brick, failing mortar and peeling paint hurt curb appeal and can let water in. See [masonry and stucco repair](/services/masonry-stucco) and [exterior painting](/services/exterior-painting)."
+      },
+      {
+        "t": "p",
+        "x": "A crack that keeps widening can be a structural question for an engineer, so have the cause checked first. Exterior work waits for the warmer months, and paint needs late spring to early fall."
+      },
+      {
+        "t": "h2",
+        "x": "How to make small renovations go smoothly"
+      },
+      {
+        "t": "li",
+        "x": "**Phase the work** so your business stays open."
+      },
+      {
+        "t": "li",
+        "x": "**Schedule after hours or weekends** for customer-facing areas. [Within 150 metres of a home](https://www.winnipeg.ca/building-development/property-records/construction-your-neighbourhood), the City allows loud work only from 7 a.m. to 9 p.m. on weekdays and 9 a.m. to 9 p.m. on weekends and holidays."
+      },
+      {
+        "t": "li",
+        "x": "**Check permits.** Even small commercial renovations can need a permit. Cosmetic work such as paint and flooring [generally doesn't](https://legacy.winnipeg.ca/ppd/Documents/Permits/CommercialAlterationDesignSummary/Guide-Commercial-Alteration-Design-Summary.pdf), but the City says to [get one before starting any alteration to any part of a building](https://www.winnipeg.ca/building-development/building-renovating/inspections/commercial/building)."
+      },
+      {
+        "t": "li",
+        "x": "**Test before you disturb.** In older buildings, have suspect materials such as old tile and adhesive tested first; see [asbestos testing before renovating](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "li",
+        "x": "**Bundle projects.** Doing several small jobs in one visit can save on mobilization costs."
+      },
+      {
+        "t": "h2",
+        "x": "Where to start with small commercial renovations"
+      },
+      {
+        "t": "p",
+        "x": "Walk through your space as a first-time customer or tenant would. Note the first five things that look worn, dated or uncomfortable. Those are your priorities."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Small commercial renovations can improve how a space looks and works without closing your doors. Start with what people see and touch every day."
+      },
+      {
+        "t": "p",
+        "x": "**Planning small upgrades?** In Winnipeg and nearby communities, Bridgeland Builders can scope just the part you need, from entrances and flooring to washrooms and windows, with evening and weekend scheduling where it helps. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial renovations](/services/commercial-renovations) · [Commercial interior design: function and looks](/blog/how-to-balance-functionality-and-aesthetics-in-a-commercial-space)"
+      }
+    ],
+    "faqsTitle": "Small commercial renovation questions",
+    "faqs": [
+      {
+        "q": "Is there a grant for a storefront refresh in downtown Winnipeg?",
+        "a": "Possibly. The Storefront Success grant, announced in August 2026, may help eligible retailers, restaurants and cafés in its program area with entrances, signage and lighting, while funding lasts. The August 2026 release listed application deadlines including December 31, 2026 and March 31, 2027. Bridgeland Builders has no role in the program."
+      },
+      {
+        "q": "Do small commercial renovations need a permit in Winnipeg?",
+        "a": "They can. Cosmetic work such as paint and flooring generally doesn't need a permit, but the City says to get one before starting any alteration to any part of a building. In older buildings, have suspect materials such as old tile and adhesive tested for asbestos before you disturb them."
+      },
+      {
+        "q": "Can small commercial renovations be done after hours in Winnipeg?",
+        "a": "Yes, within limits. Within 150 metres of a home, the City allows loud work only from 7 a.m. to 9 p.m. on weekdays and 9 a.m. to 9 p.m. on weekends and holidays. Commercial-grade vinyl plank or carpet tile can be installed in sections, often after hours."
+      },
+      {
+        "q": "When is the best time for exterior masonry and paint repairs in Winnipeg?",
+        "a": "Exterior work waits for the warmer months, and paint needs late spring to early fall. Cracked brick, failing mortar and peeling paint hurt curb appeal and can let water in. A crack that keeps widening can be a structural question for an engineer, so have the cause checked first."
+      }
+    ],
+    "answer": "Small commercial renovations that change how a space feels include refreshing the entrance, painting, replacing worn flooring, upgrading to LED lighting, modernizing washrooms, adding a meeting room, refreshing the staff kitchen, improving accessibility, replacing failing windows or doors, and repairing masonry and exterior paint. Start with what people see and touch every day.",
+    "sources": [
+      {
+        "label": "Province of Manitoba news release: Manitoba Government and City of Winnipeg Invest $1.4 Million to Support Downtown Businesses (Aug 11, 2026)",
+        "url": "https://news.gov.mb.ca/news/index.html?item=74757&posted=2026-08-11",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Construction in your neighbourhood (noise hours)",
+        "url": "https://www.winnipeg.ca/building-development/property-records/construction-your-neighbourhood",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Commercial building inspections",
+        "url": "https://www.winnipeg.ca/building-development/building-renovating/inspections/commercial/building",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Commercial alteration design summary guide",
+        "url": "https://legacy.winnipeg.ca/ppd/Documents/Permits/CommercialAlterationDesignSummary/Guide-Commercial-Alteration-Design-Summary.pdf",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2026-12-31"
+  },
+  {
+    "slug": "commercial-renovation-cost-per-square-foot-winnipeg",
+    "title": "Commercial Renovation Cost per Square Foot in Winnipeg",
+    "metaTitle": "Commercial Renovation Cost per Square Foot in Winnipeg",
+    "metaDescription": "What drives commercial renovation cost per square foot in Winnipeg, relative costs by project type, hidden costs and how to get an accurate quote.",
+    "excerpt": "What drives commercial renovation cost per square foot in Winnipeg, relative costs by project type, hidden costs and how to get an accurate quote.",
+    "category": "Costs & Budgets",
+    "categories": [
+      "Costs & Budgets",
+      "Commercial"
+    ],
+    "date": "2026-12-17",
+    "updated": "2026-12-17",
+    "readMinutes": 4,
+    "hero": null,
+    "heroSrc": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-880.6d40ef15.webp",
+    "heroSrcSet": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-480.fadf6a0c.webp 480w, /images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-880.6d40ef15.webp 880w, /images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-1320.b802bb9e.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-480.04a91ec9.avif 480w, /images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-880.2aa5ce31.avif 880w, /images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-1320.0470b210.avif 1320w",
+    "ogImage": "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-1200x630.bc932fa2.jpg",
+    "schemaImages": [
+      "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-1200x675.a3319d71.jpg",
+      "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-1200x900.bcb0c820.jpg",
+      "/images/blog/commercial-renovation-cost-per-square/commercial-renovation-cost-per-1200x1200.d3d12757.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Tape measure and calculator on floor plans beside a hard hat",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "commercial-costs",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "\"How much will it cost?\" is the first question on most commercial projects, and the hardest to answer from a phone call. No reliable commercial renovation cost per square foot in Winnipeg exists without seeing the space, so this guide gives no dollar figure."
+      },
+      {
+        "t": "p",
+        "x": "Two spaces of the same size can cost very different amounts depending on what's behind the walls and what the space needs to do. Here's what drives the cost of a commercial renovation in Winnipeg, and how to get a number you can trust."
+      },
+      {
+        "t": "h2",
+        "x": "The biggest cost drivers"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Driver",
+          "Why it matters",
+          "Impact"
+        ],
+        "rows": [
+          [
+            "Use of the space",
+            "Restaurants and clinics need far more plumbing, ventilation and specialty work than offices",
+            "High"
+          ],
+          [
+            "[Change of use](/blog/occupancy-permit-change-of-use-winnipeg)",
+            "A new occupancy type can trigger fire, exit, accessibility and washroom upgrades",
+            "High"
+          ],
+          [
+            "Mechanical, electrical, plumbing",
+            "Moving or adding HVAC, power and plumbing can be among the largest line items",
+            "High"
+          ],
+          [
+            "Existing conditions",
+            "Older buildings may hide asbestos, outdated wiring or structural issues",
+            "Medium to high"
+          ],
+          [
+            "Size and layout changes",
+            "More walls, rooms and doors mean more labour and materials",
+            "Medium"
+          ],
+          [
+            "Finish level",
+            "Standard vs. premium flooring, millwork, lighting and fixtures",
+            "Medium"
+          ],
+          [
+            "Schedule",
+            "After-hours or phased work to keep a business open can cost more",
+            "Medium"
+          ],
+          [
+            "Permits and design",
+            "Drawings, engineering and [permit fees](https://www.winnipeg.ca/building-development/fees-charges)",
+            "Low to medium"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "x": "The impact ratings are a rough general guide, not published data."
+      },
+      {
+        "t": "h2",
+        "x": "Commercial renovation cost per square foot by project type"
+      },
+      {
+        "t": "p",
+        "x": "No per-square-foot figures here, only a rough general order from lower to higher, not published data. Any one project can break it:"
+      },
+      {
+        "t": "oli",
+        "x": "**Cosmetic refresh:** paint, flooring, lighting, ceiling tiles"
+      },
+      {
+        "t": "oli",
+        "x": "**Office fit-out:** new walls, meeting rooms, finishes, some electrical and HVAC"
+      },
+      {
+        "t": "oli",
+        "x": "**Retail fit-out:** storefront, display, lighting, washroom"
+      },
+      {
+        "t": "oli",
+        "x": "**Medical or dental clinic:** exam rooms, sinks, specialized plumbing and ventilation"
+      },
+      {
+        "t": "oli",
+        "x": "**Restaurant:** commercial kitchen, grease interceptor, exhaust hood, fire suppression"
+      },
+      {
+        "t": "h2",
+        "x": "Hidden costs to plan for"
+      },
+      {
+        "t": "li",
+        "x": "**Asbestos testing and abatement** in older Winnipeg buildings before demolition"
+      },
+      {
+        "t": "li",
+        "x": "**Code upgrades** triggered by the renovation (accessibility, fire separations, exits)"
+      },
+      {
+        "t": "li",
+        "x": "**Electrical service upgrades** for equipment-heavy uses"
+      },
+      {
+        "t": "li",
+        "x": "**After-hours premiums** if you can't close during work"
+      },
+      {
+        "t": "li",
+        "x": "**Contingency:** [set aside a contingency fund](https://www.bdc.ca/en/articles-tools/money-finance/buy-lease-commercial-real-estate/how-to-protect-your-business-when-making-lease-hold-improvements) for surprises, and a larger one in older buildings"
+      },
+      {
+        "t": "h2",
+        "x": "How to get an accurate quote"
+      },
+      {
+        "t": "oli",
+        "x": "**Bring a clear brief:** how many people, what rooms, what equipment, what hours you need to stay open."
+      },
+      {
+        "t": "oli",
+        "x": "**Share any drawings or photos** of the existing space."
+      },
+      {
+        "t": "oli",
+        "x": "**Ask for a site visit,** not just a phone estimate."
+      },
+      {
+        "t": "oli",
+        "x": "**Compare line items,** not just totals. Check what's an allowance vs. a firm price."
+      },
+      {
+        "t": "oli",
+        "x": "**Ask what's excluded:** design, permits, furniture, IT and signage are often separate."
+      },
+      {
+        "t": "h2",
+        "x": "Ways to control cost"
+      },
+      {
+        "t": "li",
+        "x": "Reuse existing walls, ceilings and mechanical where possible"
+      },
+      {
+        "t": "li",
+        "x": "Choose durable mid-range finishes over premium ones"
+      },
+      {
+        "t": "li",
+        "x": "Keep plumbing fixtures near existing lines"
+      },
+      {
+        "t": "li",
+        "x": "Decide early and avoid mid-project changes"
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "The cost of a commercial renovation depends far more on use, systems and existing conditions than on square footage alone. A site visit and a detailed scope are the only way to a reliable number."
+      },
+      {
+        "t": "p",
+        "x": "**Want a real number for your space?** Commercial work isn't priced online. Every commercial project with Bridgeland Builders starts with a free on-site visit and a free written quote that sets out the scope, inclusions and exclusions. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Renovation costs in Winnipeg](/renovation-cost-winnipeg#priced-after-a-visit) · [The biggest cost factors in commercial renovation](/blog/the-biggest-cost-factors-in-commercial-renovation-projects)"
+      }
+    ],
+    "faqsTitle": "Commercial renovation cost questions",
+    "faqs": [
+      {
+        "q": "Which types of commercial renovation cost the most per square foot in Winnipeg?",
+        "a": "Restaurants sit at the top of a rough general order, not published data, followed by medical or dental clinics, retail fit-outs, office fit-outs and, at the lower end, cosmetic refreshes. Restaurants and clinics need far more plumbing, ventilation and specialty work than offices, though any one project can break that order."
+      },
+      {
+        "q": "What hidden costs should you budget for in a Winnipeg commercial renovation?",
+        "a": "Plan for asbestos testing and abatement in older Winnipeg buildings before demolition, code upgrades the renovation triggers, such as accessibility, fire separations and exits, and electrical service upgrades for equipment-heavy uses. Add after-hours premiums if you can't close during the work, and set aside a contingency fund for surprises, with a larger one in older buildings."
+      },
+      {
+        "q": "How do you get an accurate quote for a commercial renovation in Winnipeg?",
+        "a": "Ask for a site visit, not just a phone estimate, and bring a clear brief: how many people, what rooms, what equipment and what hours you need to stay open. Share any drawings or photos of the existing space, compare line items, not just totals, and ask what's excluded, since design, permits, furniture, IT and signage are often separate."
+      },
+      {
+        "q": "How can you keep commercial renovation costs down?",
+        "a": "Reuse existing walls, ceilings and mechanical where possible, choose durable mid-range finishes over premium ones, keep plumbing fixtures near existing lines, and decide early to avoid mid-project changes. The schedule matters too: after-hours or phased work to keep a business open can cost more."
+      }
+    ],
+    "answer": "No reliable per-square-foot figure exists for a commercial renovation in Winnipeg without seeing the space. Two spaces of the same size can cost very different amounts, because use, mechanical and electrical work, change of use and existing conditions move the price more than square footage. A site visit and a detailed scope give a number you can trust.",
+    "sources": [
+      {
+        "label": "BDC: Leasehold improvements, the 8 steps to follow",
+        "url": "https://www.bdc.ca/en/articles-tools/money-finance/buy-lease-commercial-real-estate/how-to-protect-your-business-when-making-lease-hold-improvements",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Planning, development and building fees",
+        "url": "https://www.winnipeg.ca/building-development/fees-charges",
+        "accessed": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "slug": "winnipeg-retail-market-2026",
+    "title": "Winnipeg Retail Market 2026: Where It Is Growing",
+    "metaTitle": "Winnipeg Retail Market 2026: Where It Is Growing",
+    "metaDescription": "Costco Westport, the Stockyards, Polo Park and St. Vital Centre: where Winnipeg retail was growing in 2026 and the storefronts and shells tenants expect.",
+    "excerpt": "Costco Westport, the Stockyards, Polo Park and St. Vital Centre: where Winnipeg retail was growing in 2026 and the storefronts and shells tenants expect.",
+    "category": "Winnipeg Market News",
+    "categories": [
+      "Winnipeg Market News"
+    ],
+    "date": "2026-12-17",
+    "updated": "2026-12-17",
+    "readMinutes": 6,
+    "hero": null,
+    "heroSrc": "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-880.8ed6de79.webp",
+    "heroSrcSet": "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-480.c127e69b.webp 480w, /images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-880.8ed6de79.webp 880w, /images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-1320.49583a7c.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-480.862e3bf3.avif 480w, /images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-880.bce588d8.avif 880w, /images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-1320.23a69445.avif 1320w",
+    "ogImage": "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-1200x630.f6a58859.jpg",
+    "schemaImages": [
+      "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-1200x675.6455c499.jpg",
+      "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-1200x900.f6f5ff9c.jpg",
+      "/images/blog/winnipeg-retail-market-2026/winnipeg-retail-market-2026-where-it-1200x1200.067d3a83.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Retail strip with modern storefronts, planters and a Canadian flag on a sunny day",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/retail-renovations"
+    ],
+    "ctaService": "/services/retail-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "retail-market",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "The growth nodes"
+      },
+      {
+        "t": "p",
+        "x": "The Winnipeg retail market was still growing in several nodes in early 2026. [Retail Insider's February 2026 review](https://retail-insider.com/retail-insider/2026/02/winnipeg-retail-market-sees-major-investment-wave/) found significant activity across the city:"
+      },
+      {
+        "t": "li",
+        "x": "[**Costco Westport**](https://retail-insider.com/retail-insider/2025/02/costco-opening-in-winnipegs-westport/) opened on November 13, 2025, at about 167,000 square feet. The former St. James location [reopened as a Costco Business Centre](https://retail-insider.com/retail-insider/2026/03/costco-expands-business-centres-across-canada/) on March 27, 2026."
+      },
+      {
+        "t": "li",
+        "x": "**The Stockyards retail hub,** planned for up to 200,000 square feet in the Water Tower District. In February 2026, construction was expected to begin later that year, following the start of the residential phases."
+      },
+      {
+        "t": "li",
+        "x": "**Polo Park,** with new tenants and plans for about 3,700 rental units on its parking lots."
+      },
+      {
+        "t": "li",
+        "x": "**St. Vital Centre** under new ownership, and **Kildonan Place's $30-million redevelopment.**"
+      },
+      {
+        "t": "p",
+        "x": "New housing adds demand for shops and services in the areas where it is being built. Housing starts rose 40.4% in the first seven months of 2026, the largest percentage increase among Canada's 10 largest cities, the [City of Winnipeg](https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth) reported."
+      },
+      {
+        "t": "h2",
+        "x": "What new Winnipeg retail tenants want"
+      },
+      {
+        "t": "p",
+        "x": "National and regional retailers arriving in Winnipeg often expect:"
+      },
+      {
+        "t": "li",
+        "x": "**A strong storefront** with clear signage, glazing and entrances."
+      },
+      {
+        "t": "li",
+        "x": "**A clean shell** ready for their own fit-out, or a landlord-delivered turnkey space."
+      },
+      {
+        "t": "li",
+        "x": "**Durable flooring** suited to heavy foot traffic."
+      },
+      {
+        "t": "li",
+        "x": "**Accessible entrances and washrooms** that meet code."
+      },
+      {
+        "t": "li",
+        "x": "**A fast opening date,** because a store earns nothing until it opens, and rent may already be running."
+      },
+      {
+        "t": "p",
+        "x": "Local and independent retailers often need more help, because they may not have in-house construction teams."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: speed to opening is the hidden competitive advantage"
+      },
+      {
+        "t": "p",
+        "x": "When retailers compare locations, they look at rent, traffic and visibility. But they also look at how quickly they can open. A space that needs demolition and base-building work before fit-out can begin is less attractive than one that is ready to go."
+      },
+      {
+        "t": "p",
+        "x": "Landlords can gain an edge by investing in **commercial retail renovations** before a tenant signs:"
+      },
+      {
+        "t": "oli",
+        "x": "**Strip out previous tenant improvements** so the space shows well, once older materials have been [tested for asbestos](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "oli",
+        "x": "**Upgrade storefronts and entrances** to modern standards."
+      },
+      {
+        "t": "oli",
+        "x": "**Address accessibility** at entrances and washrooms."
+      },
+      {
+        "t": "oli",
+        "x": "**Repair floors and walls** so the tenant starts with a clean shell."
+      },
+      {
+        "t": "oli",
+        "x": "**Prepare a clear outline of landlord's and tenant's work** for leasing discussions."
+      },
+      {
+        "t": "p",
+        "x": "Our [vacant storefront renovation guide](/blog/vacant-storefront-renovation-winnipeg) sets out a similar playbook for a smaller unit."
+      },
+      {
+        "t": "p",
+        "x": "Downtown, the [Storefront Success grant](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank) was set up to help businesses in its program area with storefront, façade, lighting, signage, entrance and accessibility work. Its August 2026 announcement set the last two deadlines for December 31, 2026 and March 31, 2027, or until funding is allocated, so check it is still open. Bridgeland Builders has no role in the program."
+      },
+      {
+        "t": "h2",
+        "x": "Costs and cost control"
+      },
+      {
+        "t": "p",
+        "x": "Construction costs in Winnipeg rose by 4% or more in 2025, say [Altus Group's 2026 Cost Guide insights](https://www.altusgroup.com/insights/caution-in-2026-optimistic-for-2027-cost-guide-insights/). Add the higher borrowing costs that followed the [Bank of Canada's October 2026 hike](https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/), and landlords need to manage renovation budgets carefully. Tactics include:"
+      },
+      {
+        "t": "li",
+        "x": "Standardizing finishes across units to reduce cost and lead times."
+      },
+      {
+        "t": "li",
+        "x": "Phasing work so revenue starts sooner."
+      },
+      {
+        "t": "li",
+        "x": "Choosing durable materials that reduce future turnover costs."
+      },
+      {
+        "t": "li",
+        "x": "Getting written scopes and quotes before committing to tenant allowances."
+      },
+      {
+        "t": "h2",
+        "x": "Questions to ask before marketing a space"
+      },
+      {
+        "t": "p",
+        "x": "Before listing a retail space, landlords should be able to answer a few questions prospective tenants will ask. What is the condition of the storefront and entrance? Is the space accessible? What has to be demolished before fit-out can start? Who pays for what, and how long will landlord's work take?"
+      },
+      {
+        "t": "p",
+        "x": "Does the space suit the uses most likely to lease in the area, whether food, services, medical or retail? A new use can mean a change of use, which starts with a building permit application and then needs an [occupancy permit](/blog/occupancy-permit-change-of-use-winnipeg)."
+      },
+      {
+        "t": "p",
+        "x": "Clear answers, backed by a realistic renovation budget and schedule, make leasing conversations faster and help landlords set rents and [allowances](/blog/tenant-improvement-allowance-winnipeg) that reflect the space's condition."
+      },
+      {
+        "t": "h2",
+        "x": "What to watch"
+      },
+      {
+        "t": "p",
+        "x": "The jump in Winnipeg's housing starts earlier in 2026 should add retail demand in growing neighbourhoods. Watch for new residential projects near your property: the 3,700 units planned at Polo Park, and others elsewhere, could change shopping patterns over the next few years."
+      },
+      {
+        "t": "h2",
+        "x": "Independent retailers need a different approach"
+      },
+      {
+        "t": "p",
+        "x": "National chains usually arrive with design standards and construction teams. Independent and local retailers often do not. For them, a landlord who can offer a turnkey space, or recommend a contractor to deliver the fit-out, makes the decision easier."
+      },
+      {
+        "t": "p",
+        "x": "Landlords who want local tenants should consider delivering spaces with finished floors, painted walls, updated washrooms and a working storefront, so the tenant only needs to add fixtures and signage. That approach can help fill space in neighbourhoods where national chains are not looking."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "In 2026, Winnipeg retail was growing in specific places. Landlords who prepare spaces for modern tenants, and who get commercial retail renovations done early, are better placed to capture that growth."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders delivers commercial retail renovations in Winnipeg and nearby communities, including interior demolition, storefront and entrance upgrades, flooring, painting and exterior masonry repairs. We plan the work around your opening date and the hours you trade, and much of it can happen after close and on weekends."
+      },
+      {
+        "t": "p",
+        "x": "**Preparing retail space for a new tenant?** [**Book a Free On-Site Visit**](/book-online) from Bridgeland Builders, followed by a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial retail renovations](/services/retail-renovations) · [Commercial interior design: function and looks](/blog/how-to-balance-functionality-and-aesthetics-in-a-commercial-space) · [Vacant Storefront Renovation: Re-Lease Winnipeg Retail](/blog/vacant-storefront-renovation-winnipeg)"
+      }
+    ],
+    "faqsTitle": "Winnipeg retail market questions",
+    "faqs": [
+      {
+        "q": "Where is Winnipeg retail growing in 2026?",
+        "a": "Retail Insider's February 2026 review found significant activity at Costco Westport, opened November 13, 2025; the Stockyards retail hub planned for the Water Tower District; Polo Park, with new tenants and about 3,700 rental units planned; St. Vital Centre, under new ownership; and Kildonan Place, with a $30-million redevelopment."
+      },
+      {
+        "q": "What do new retail tenants in Winnipeg expect from a space?",
+        "a": "National and regional retailers arriving in Winnipeg often expect a strong storefront with clear signage, glazing and entrances, a clean shell or turnkey space, durable flooring for heavy foot traffic, accessible entrances and washrooms that meet code, and a fast opening date, because a store earns nothing until it opens and rent may already be running."
+      },
+      {
+        "q": "How can Winnipeg landlords attract independent retail tenants?",
+        "a": "Offer a turnkey space, or recommend a contractor to deliver the fit-out, because independent and local retailers often lack the design standards and construction teams national chains bring. Delivering finished floors, painted walls, updated washrooms and a working storefront means the tenant only needs to add fixtures and signage."
+      },
+      {
+        "q": "How can landlords control retail renovation costs in Winnipeg?",
+        "a": "Standardize finishes across units to reduce cost and lead times, phase work so revenue starts sooner, choose durable materials that reduce future turnover costs, and get written scopes and quotes before committing to tenant allowances. Altus Group's 2026 Cost Guide insights say Winnipeg construction costs rose by 4% or more in 2025."
+      }
+    ],
+    "answer": "Despite store closures, Winnipeg retail has attracted investment in several nodes, from the west side of the city to the Water Tower District. New tenants bring high expectations for storefronts, finishes and speed to opening. Landlords who get commercial retail renovations done before a tenant signs are better placed to win them.",
+    "sources": [
+      {
+        "label": "Retail Insider: Winnipeg retail market sees major investment wave (Feb 2026)",
+        "url": "https://retail-insider.com/retail-insider/2026/02/winnipeg-retail-market-sees-major-investment-wave/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Retail Insider: Costco opening in Winnipeg's Westport (Feb 2025)",
+        "url": "https://retail-insider.com/retail-insider/2025/02/costco-opening-in-winnipegs-westport/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Retail Insider: Costco expands Business Centres across Canada (March 2026)",
+        "url": "https://retail-insider.com/retail-insider/2026/03/costco-expands-business-centres-across-canada/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Winnipeg leads major Canadian cities in housing growth",
+        "url": "https://www.winnipeg.ca/news/2026-08-20-winnipeg-leads-major-canadian-cities-housing-growth",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Altus Group: Cautious in 2026, optimistic for 2027, Cost Guide insights",
+        "url": "https://www.altusgroup.com/insights/caution-in-2026-optimistic-for-2027-cost-guide-insights/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Bank of Canada raises the policy rate to 2.5% (Oct 28, 2026)",
+        "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Storefront Success grant news release (Aug 11, 2026)",
+        "url": "https://news.gov.mb.ca/news/index.html?item=74757&posted=2026-08-11",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Occupancy permits",
+        "url": "https://legacy.winnipeg.ca/PPD/permits/Commercial/OccupancyPermits.stm",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Commercial alteration design summary guide",
+        "url": "https://legacy.winnipeg.ca/ppd/Documents/Permits/CommercialAlterationDesignSummary/Guide-Commercial-Alteration-Design-Summary.pdf",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2026-12-31"
+  },
+  {
+    "slug": "manitoba-hydro-rate-increase-building-envelope",
+    "title": "Manitoba Hydro Rate Increase to 2028: Seal the Envelope",
+    "metaTitle": "Manitoba Hydro Rate Increase to 2028: Seal the Envelope",
+    "metaDescription": "Manitoba Hydro's rate increase path: 4.0% in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028. Why drafty doors are worth fixing.",
+    "excerpt": "Manitoba Hydro's rate increase path: 4.0% in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028. Why drafty doors are worth fixing.",
+    "category": "Winnipeg Market News",
+    "categories": [
+      "Winnipeg Market News"
+    ],
+    "date": "2026-12-17",
+    "updated": "2026-12-17",
+    "readMinutes": 7,
+    "hero": null,
+    "heroSrc": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-880.a2953323.webp",
+    "heroSrcSet": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-480.d2f9d61a.webp 480w, /images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-880.a2953323.webp 880w, /images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-1320.0a1c7080.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-480.d1a36912.avif 480w, /images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-880.e719db6e.avif 880w, /images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-1320.4992aad7.avif 1320w",
+    "ogImage": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-1200x630.870e49b9.jpg",
+    "schemaImages": [
+      "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-1200x675.afb4efa4.jpg",
+      "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-1200x900.0f634663.jpg",
+      "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028-1200x1200.d32974a4.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Gloved hand sealing a window frame with caulk on a brick building in winter",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/windows-and-doors"
+    ],
+    "ctaService": "/services/windows-and-doors",
+    "ctaPrimary": "visit",
+    "cluster": "energy-rebates",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "The rate path"
+      },
+      {
+        "t": "p",
+        "x": "According to the [Manitoba Public Utilities Board, Order 43/26](https://www.pubmanitoba.ca/v1/proceedings-decisions/orders/pubs/26-orders/43-26.pdf), the Manitoba Hydro rate increase path to 2028 looks like this:"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Effective date",
+          "Increase"
+        ],
+        "rows": [
+          [
+            "January 1, 2026",
+            "4.0% general rate increase"
+          ],
+          [
+            "January 1, 2027",
+            "3.5% average revenue increase"
+          ],
+          [
+            "January 1, 2028",
+            "3.0% average revenue increase"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "x": "[The 4.0% applied to nearly all customers](https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2026-nr/nr-mh-gra-fiscal-2026-2028-march-19-2026-english.pdf). The 3.5% and 3.0% are what the Board calls general revenue increases, which average out across customer classes: it expects some classes, including residential, to pay about 3.8% and 3.3%, and the largest industrial classes about 1% less."
+      },
+      {
+        "t": "p",
+        "x": "Exact percentages come from a later compliance order, and [the Board's list of orders](https://www.pubmanitoba.ca/v1/proceedings-decisions/orders/electricity-26.html) showed none as of November 5, 2026. Compounded, the headline figures come to roughly 10.9% on average over three years."
+      },
+      {
+        "t": "p",
+        "x": "These are electric rates. For buildings heated electrically, or with significant electric loads, electricity costs will rise steadily. A building heated with natural gas sees them mainly on its non-heating electricity, because gas rates are set separately."
+      },
+      {
+        "t": "h2",
+        "x": "Why doors matter as Manitoba Hydro rates rise"
+      },
+      {
+        "t": "p",
+        "x": "The envelope also means walls, roofs and windows. Windows get most of the attention in energy discussions, but doors deserve a look too, and they are the focus here:"
+      },
+      {
+        "t": "li",
+        "x": "**Main entrances** open all day, and worn closers and weatherstripping can let cold air pour in."
+      },
+      {
+        "t": "li",
+        "x": "**Service and back doors** can be old, uninsulated steel or wood with damaged seals."
+      },
+      {
+        "t": "li",
+        "x": "**Overhead and loading doors** in commercial buildings can leak a lot of air, so have a door specialist check them."
+      },
+      {
+        "t": "li",
+        "x": "**Suite and unit entry doors** in apartment buildings can affect corridor pressure and comfort. They are often part of the fire separation, so check requirements before replacing them."
+      },
+      {
+        "t": "p",
+        "x": "In Winnipeg's climate, a door with a visible gap or worn seals can be a constant drain on the heating system, and a source of complaints from occupants nearby."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: start with the openings people complain about"
+      },
+      {
+        "t": "p",
+        "x": "Energy audits are useful, but often the quickest guide is the people in the building. Staff and tenants know which doors are drafty, which ones frost over, and which ones do not close properly. Those are the doors to look at first."
+      },
+      {
+        "t": "p",
+        "x": "Professional [exterior door installation](/services/windows-and-doors) can address several problems at once:"
+      },
+      {
+        "t": "oli",
+        "x": "**Air sealing:** new frames, thresholds and weatherstripping can reduce drafts."
+      },
+      {
+        "t": "oli",
+        "x": "**Insulation:** modern insulated doors perform better than old uninsulated units."
+      },
+      {
+        "t": "oli",
+        "x": "**Security:** better hardware and stronger frames."
+      },
+      {
+        "t": "oli",
+        "x": "**Appearance:** a new entrance improves first impressions."
+      },
+      {
+        "t": "oli",
+        "x": "**Accessibility:** a chance to address thresholds and widths, though a wider opening can need a building permit."
+      },
+      {
+        "t": "h2",
+        "x": "Incentives"
+      },
+      {
+        "t": "p",
+        "x": "For larger projects that reduce energy use by at least 20%, [Efficiency Manitoba's Commercial Deep Energy Retrofit Program](https://efficiencymb.ca/business/deep-energy-retrofit/) offers up to $12,000 for energy modelling and a performance incentive of $2.25 to $6.00 per square foot. Applicants need approval before starting work."
+      },
+      {
+        "t": "p",
+        "x": "Door replacement alone will not meet the deep retrofit rules, but Efficiency Manitoba's [Building Envelope Program](https://efficiencymb.ca/business/building-envelope/) offers incentives for efficient windows and for [doors with glazing](https://efficiencymb.ca/business/building-envelope/incentive-details/), so a door with no glass does not qualify. Your contractor must be registered with Efficiency Manitoba, so ask any contractor you are considering, and get approval before you buy or install."
+      },
+      {
+        "t": "p",
+        "x": "For houses, our [window and door replacement guide](/blog/window-and-door-replacement-winnipeg) covers [Efficiency Manitoba's rebate of $100 per qualifying ENERGY STAR triple-pane window or door](https://efficiencymb.ca/my-home/windows-and-doors-rebate/). Apartments are not eligible. Owners should check current program details before planning, and our [commercial rebates guide](/blog/efficiency-manitoba-commercial-rebates) explains how the business programs work."
+      },
+      {
+        "t": "h2",
+        "x": "Practical steps before winter deepens"
+      },
+      {
+        "t": "li",
+        "x": "**Walk the building** and note doors with visible gaps, frost, damaged frames or failing closers."
+      },
+      {
+        "t": "li",
+        "x": "**Fix quick items now:** weatherstripping and closer adjustments can help this winter."
+      },
+      {
+        "t": "li",
+        "x": "**Plan replacements** for the worst doors. Many door installations can be done in cold weather with proper planning, though some exterior work is easier in milder conditions."
+      },
+      {
+        "t": "li",
+        "x": "**Price doors and windows together** where both need work, so you can compare doing them at once."
+      },
+      {
+        "t": "h2",
+        "x": "Beyond energy"
+      },
+      {
+        "t": "p",
+        "x": "Rising Hydro rates are a good reason to act, but door upgrades can pay off in other ways: more comfortable tenants and staff, better security, better-looking entrances, and less water and snow getting in."
+      },
+      {
+        "t": "h2",
+        "x": "How to estimate the payback"
+      },
+      {
+        "t": "p",
+        "x": "For owners who want numbers before committing, a simple approach helps. Start with the building's annual heating cost. Estimate the share lost through doors, based on an energy audit or on the number, condition and use of exterior doors."
+      },
+      {
+        "t": "p",
+        "x": "If the building heats with electricity, apply the Hydro increases for your customer class to project that cost forward. Then compare the projected savings with the cost of replacement."
+      },
+      {
+        "t": "p",
+        "x": "For most buildings, energy savings alone will not justify replacing every door. But for the worst-performing doors, especially high-traffic entrances, savings combined with comfort, security and reduced maintenance can make a strong case."
+      },
+      {
+        "t": "h2",
+        "x": "Don't forget the frame and threshold"
+      },
+      {
+        "t": "p",
+        "x": "Replacing a door slab without addressing the frame and threshold can leave the main source of leakage in place. Rotted or bent frames, gaps between the frame and the wall, and worn thresholds let air and water in regardless of how good the door is."
+      },
+      {
+        "t": "p",
+        "x": "A complete installation includes the frame, proper insulation and sealing between the frame and the wall, a new threshold and properly adjusted hardware. That is what turns a new door into a real improvement in comfort and energy use."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "With Manitoba Hydro's electricity revenue increases running every year to 2028, air leakage in electrically heated buildings is becoming more expensive. Exterior door installation is a straightforward way to seal the envelope, improve comfort and security, and limit the impact of rising energy costs."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders replaces windows and exterior doors in Winnipeg homes and commercial spaces, with each unit set level and square, insulated around the frame and sealed to the wall. At a free on-site visit we look at each window and door, measure the openings and check the frames, then follow up with a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "**Feeling the draft?** [**Book a Free On-Site Visit**](/book-online) from Bridgeland Builders for exterior door installation."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Exterior door installation](/services/windows-and-doors) · [Window and door replacement in Winnipeg](/blog/window-and-door-replacement-winnipeg) · [The Cost of Tenant Turnover: Retention Math for Winnipeg](/blog/cost-of-tenant-turnover-winnipeg)"
+      }
+    ],
+    "faqsTitle": "Manitoba Hydro rate questions",
+    "faqs": [
+      {
+        "q": "How much will Manitoba Hydro rates go up in 2027 and 2028?",
+        "a": "Under Manitoba Public Utilities Board Order 43/26, average revenue increases are 3.5% on January 1, 2027 and 3.0% on January 1, 2028. The Board expects some classes, including residential, to pay about 3.8% and 3.3%. Exact percentages come from a later compliance order, and the Board's list of orders showed none as of November 5, 2026."
+      },
+      {
+        "q": "Do Manitoba Hydro rate increases affect buildings heated with natural gas?",
+        "a": "Yes, but mainly on their non-heating electricity, because gas rates are set separately. The Manitoba Hydro increases are electric rates, so buildings heated electrically, or with significant electric loads, will see electricity costs rise steadily. With increases running every year to 2028, air leakage in electrically heated buildings is becoming more expensive."
+      },
+      {
+        "q": "How do I reduce heat loss through exterior doors?",
+        "a": "Start with quick items such as weatherstripping and closer adjustments, then plan replacements for the worst doors. A complete installation includes the frame, proper insulation and sealing between the frame and the wall, a new threshold and properly adjusted hardware, because replacing only the door slab can leave the main source of leakage in place."
+      },
+      {
+        "q": "Can I get an Efficiency Manitoba rebate for a new exterior door?",
+        "a": "Doors with glazing can qualify for incentives under Efficiency Manitoba's Building Envelope Program, but a door with no glass does not. Your contractor must be registered with Efficiency Manitoba, and you need approval before you buy or install. For houses, Efficiency Manitoba offers a $100 rebate per qualifying ENERGY STAR triple-pane window or door. Check current program details first."
+      }
+    ],
+    "answer": "The Manitoba Hydro rate increase path runs to 2028: a 4.0% general rate increase in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028 that vary by customer class. In electrically heated buildings, air leakage costs more each year, and drafty doors are a practical place to start sealing the envelope.",
+    "sources": [
+      {
+        "label": "Manitoba Public Utilities Board: Order 43/26 (Mar 19, 2026)",
+        "url": "https://www.pubmanitoba.ca/v1/proceedings-decisions/orders/pubs/26-orders/43-26.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Public Utilities Board: Notice of decision on Manitoba Hydro's 2026 to 2028 rates (Mar 19, 2026)",
+        "url": "https://www.pubmanitoba.ca/v1/contact-us/media/pubs/2026-nr/nr-mh-gra-fiscal-2026-2028-march-19-2026-english.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Public Utilities Board: 2026 electricity orders",
+        "url": "https://www.pubmanitoba.ca/v1/proceedings-decisions/orders/electricity-26.html",
+        "accessed": "2026-11-05"
+      },
+      {
+        "label": "Efficiency Manitoba: Commercial Deep Energy Retrofit Program",
+        "url": "https://efficiencymb.ca/business/deep-energy-retrofit/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Efficiency Manitoba: Building Envelope Program",
+        "url": "https://efficiencymb.ca/business/building-envelope/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Efficiency Manitoba: Building Envelope incentive details",
+        "url": "https://efficiencymb.ca/business/building-envelope/incentive-details/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Efficiency Manitoba: Windows and doors rebate",
+        "url": "https://efficiencymb.ca/my-home/windows-and-doors-rebate/",
+        "accessed": "2026-11-04"
+      }
+    ],
+    "reviewBy": "2027-01-01"
+  },
+  {
     "slug": "winnipeg-housing-starts-older-rental-buildings",
     "title": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
     "metaTitle": "Winnipeg's Housing Starts Boom and the Older Rental Problem",
@@ -532,7 +1561,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Window and door installations in Winnipeg](/services/windows-and-doors) · [Window condensation in Winnipeg winters](/blog/window-condensation-winnipeg-winter)"
+        "x": "**Related reading:** [Window and door installations in Winnipeg](/services/windows-and-doors) · [Window condensation in Winnipeg winters](/blog/window-condensation-winnipeg-winter) · [Manitoba Hydro Rate Increase to 2028: Seal the Envelope](/blog/manitoba-hydro-rate-increase-building-envelope)"
       }
     ],
     "faqsTitle": "Tenant turnover and retention questions",
@@ -782,7 +1811,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Commercial renovation services](/services/commercial-renovations) · [Commercial renovation planning guide](/blog/how-to-prepare-your-business-for-a-major-renovation)"
+        "x": "**Related reading:** [Commercial renovation services](/services/commercial-renovations) · [Commercial renovation planning guide](/blog/how-to-prepare-your-business-for-a-major-renovation) · [Commercial Renovation Cost per Square Foot in Winnipeg](/blog/commercial-renovation-cost-per-square-foot-winnipeg)"
       }
     ],
     "faqsTitle": "Commercial renovation process questions",
@@ -5434,7 +6463,7 @@ export const BLOG_POSTS = [
       },
       {
         "t": "p",
-        "x": "**Related reading:** [Retail renovation in Winnipeg](/services/retail-renovations) · [Occupancy permits and change of use](/blog/occupancy-permit-change-of-use-winnipeg)"
+        "x": "**Related reading:** [Retail renovation in Winnipeg](/services/retail-renovations) · [Occupancy permits and change of use](/blog/occupancy-permit-change-of-use-winnipeg) · [Winnipeg Retail Market 2026: Where It Is Growing](/blog/winnipeg-retail-market-2026)"
       }
     ],
     "faqsTitle": "Vacant storefront questions",

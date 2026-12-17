@@ -340,28 +340,28 @@ export default {
       "thumbnail": true
     },
     {
-      "slug": "commercial-interior-demolition-winnipeg",
-      "title": "Commercial Interior Demolition: Step One in Repositioning",
-      "excerpt": "From vacant retail units to Class B office floors, Winnipeg repositioning often starts with commercial interior demolition. How to plan a strip-out.",
+      "slug": "small-commercial-renovation-ideas",
+      "title": "10 Small Commercial Renovation Ideas With Big Impact",
+      "excerpt": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
       "category": "Commercial",
-      "date": "2026-11-05",
-      "readMinutes": 7,
+      "date": "2026-12-17",
+      "readMinutes": 5,
       "image": {
-        "base": "/images/blog/commercial-interior-demolition-winnipeg/commercial-interior-demolition-step",
+        "base": "/images/blog/small-commercial-renovation-ideas/10-small-commercial-renovation-ideas",
         "widths": [
           480,
           880,
           1320
         ],
         "webp": [
-          "3b109ed7",
-          "c87d25f3",
-          "7228bc67"
+          "9a890ac5",
+          "d66e2bb5",
+          "840efabb"
         ],
         "avif": [
-          "578983c8",
-          "90399ab6",
-          "a6941ef7"
+          "709e9828",
+          "e531e5fb",
+          "2a7bc8bd"
         ],
         "main": 1
       },

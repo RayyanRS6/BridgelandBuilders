@@ -369,6 +369,34 @@ export default {
   ],
   "related": [
     {
+      "slug": "manitoba-hydro-rate-increase-building-envelope",
+      "title": "Manitoba Hydro Rate Increase to 2028: Seal the Envelope",
+      "excerpt": "Manitoba Hydro's rate increase path: 4.0% in 2026, then average revenue increases of 3.5% in 2027 and 3.0% in 2028. Why drafty doors are worth fixing.",
+      "category": "Winnipeg Market News",
+      "date": "2026-12-17",
+      "readMinutes": 7,
+      "image": {
+        "base": "/images/blog/manitoba-hydro-rate-increase-building/manitoba-hydro-rate-increase-to-2028",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "d2f9d61a",
+          "a2953323",
+          "0a1c7080"
+        ],
+        "avif": [
+          "d1a36912",
+          "e719db6e",
+          "4992aad7"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "commercial-property-appraisal-capital-projects",
       "title": "Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value",
       "excerpt": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
@@ -423,34 +451,6 @@ export default {
         "main": 1
       },
       "thumbnail": true
-    },
-    {
-      "slug": "window-condensation-winnipeg-winter",
-      "title": "Window Condensation in Winter: Humidity, Frost and Failed Seals in Winnipeg",
-      "excerpt": "Frost and water on the inside of your windows are usually a humidity problem first. Using Natural Resources Canada's humidity table and Health Canada's moisture advice, this guide explains how humid a Winnipeg house can be in a cold snap, what fog between the panes means and when replacement makes sense.",
-      "category": "Older Homes",
-      "date": "2026-10-15",
-      "readMinutes": 10,
-      "image": {
-        "base": "/images/blog/window-condensation-winnipeg-winter/title-card-window-condensation",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "94567594",
-          "96a34dae",
-          "6c520be8"
-        ],
-        "avif": [
-          "939ce55c",
-          "6a8c29ad",
-          "8433cb61"
-        ],
-        "main": 1
-      },
-      "titleCard": true
     }
   ]
 };
