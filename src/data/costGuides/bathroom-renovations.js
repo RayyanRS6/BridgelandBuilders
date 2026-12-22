@@ -26,7 +26,7 @@ export default {
       'Bathroom renovation costs in Winnipeg: starting ranges from $16,000 to $36,000 by size in our estimator, plus what a new shower, tub, tile and vanity add.',
     primaryKeyword: 'bathroom renovation cost Winnipeg',
     published: '2026-10-13',
-    updated: '2026-10-15',
+    updated: '2026-12-22',
   },
 
   eyebrow: 'Bathroom Renovation Cost',

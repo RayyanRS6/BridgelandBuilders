@@ -1,0 +1,22 @@
+Winnipeg renovation quote comparison (CAD),Quote A,Quote B,Quote C,Instructions
+Contractor,,,,Use one column per written quote
+Quote date and expiry,,,,Check how long pricing is valid
+Scope and drawings,,,,Use the same plans and specifications for each bid
+Demolition and disposal,,,,Mark included or excluded or unclear for each scope item
+Site protection and cleanup,,,,Confirm dust control and final cleaning
+Permits and inspections,,,,Who applies and pays?
+Electrical and plumbing,,,,Check fixture counts and any relocation
+Finishes and fixtures,,,,Record brands and quantities
+Allowances included in bid,,,,List the amounts already included
+Warranty and exclusions,,,,Request terms in writing
+Start and completion dates,,,,Confirm lead times and access requirements
+Payment milestones,,,,Record deposit and when progress payments are due
+Change orders,,,,How are changes priced and approved?
+Written quote total (CAD),,,,Enter numbers only in rows 15 to 19
+Taxes missing from total (CAD),,,,Enter 0 if already included
+Excluded work to match scope (CAD),,,,Include owner purchases and fees only if missing
+Allowance adjustments (CAD),,,,Enter only the difference from the included allowance
+Other adjustments (CAD),,,,Enter 0 for no change or leave unknown costs blank
+Comparable total (CAD),"=IF(COUNT(B15:B19)=5,SUM(B15:B19),""Incomplete"")","=IF(COUNT(C15:C19)=5,SUM(C15:C19),""Incomplete"")","=IF(COUNT(D15:D19)=5,SUM(D15:D19),""Incomplete"")",Enter 0 for every confirmed zero cost. Keep a separate contingency.
+Questions to resolve,,,,Request written clarification before comparing totals
+Bridgeland Builders,,,,https://bridgelandbuilders.com/renovation-cost-winnipeg#compare-quotes

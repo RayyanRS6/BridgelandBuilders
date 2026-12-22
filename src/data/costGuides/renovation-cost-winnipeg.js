@@ -34,7 +34,7 @@ export default {
       'Winnipeg renovation costs from our instant estimator: bathrooms from $16,000, basements from $25,000, kitchens from $40,000, and what moves the price.',
     primaryKeyword: 'home renovation cost Winnipeg',
     published: '2026-10-13',
-    updated: '2026-10-15',
+    updated: '2026-12-22',
   },
 
   eyebrow: 'Renovation Costs',
@@ -234,7 +234,7 @@ export default {
         },
         {
           t: 'li',
-          x: '**The scope of the fit-up:** walls, ceilings, lighting, washrooms, finishes and services for the new layout.',
+          x: '**The scope of the fit-up:** separate [interior demolition](/blog/commercial-interior-demolition-winnipeg) from the cost of new walls, ceilings, lighting, washrooms and finishes.',
         },
         {
           t: 'li',
@@ -247,6 +247,10 @@ export default {
         {
           t: 'li',
           x: '**Working hours:** evening, weekend or phased work, so you can keep trading through as much of the project as possible.',
+        },
+        {
+          t: 'p',
+          x: 'If you’re considering a [vacant storefront in Winnipeg](/blog/vacant-storefront-renovation-winnipeg), check which upgrades the landlord will cover. If an architect is drawing up the layout, [involving a contractor early](/blog/early-contractor-involvement-architects) can help you compare design options against your budget.',
         },
         {
           t: 'p',

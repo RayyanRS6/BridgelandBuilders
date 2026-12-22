@@ -232,6 +232,21 @@ function CostGuideView({ guide }) {
             )}
 
             {tableBlocks.length > 0 && <RichBody blocks={tableBlocks} />}
+
+            <section id="compare-quotes" aria-labelledby="compare-quotes-title">
+              <h2 id="compare-quotes-title">Compare renovation quotes side by side</h2>
+              <p>
+                If one quote includes demolition and another leaves it to you, the totals
+                can be misleading. Use this worksheet to compare up to three bids, record
+                allowances and flag missing costs before choosing a contractor.
+              </p>
+              <p>
+                <a className="blog-inline-link" href="/renovation-quote-comparison.csv" download>
+                  Download the free quote comparison worksheet (CSV)
+                </a>
+                {' '}for Excel or Google Sheets.
+              </p>
+            </section>
           </div>
         </div>
       </article>
