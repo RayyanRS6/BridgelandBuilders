@@ -341,6 +341,34 @@ export default {
       "thumbnail": true
     },
     {
+      "slug": "winnipeg-landlords-longer-tenancies",
+      "title": "Slower Sales, Longer Holds: Why Winnipeg Landlords Should Plan for Longer Tenancies",
+      "excerpt": "Slower resale markets can mean longer holds. Why Winnipeg landlords should renovate for the tenant they want to keep, not quick turns.",
+      "category": "Landlords & Property Managers",
+      "date": "2026-12-24",
+      "readMinutes": 7,
+      "image": {
+        "base": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "83e054d4",
+          "c181ff00",
+          "1280a911"
+        ],
+        "avif": [
+          "43bc052f",
+          "2b8e6163",
+          "55b68bc4"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "manitoba-rent-control-threshold-2000",
       "title": "Manitoba's $2,000 Rent Control Threshold: What Changes",
       "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
@@ -363,34 +391,6 @@ export default {
           "e4ee3a68",
           "a69ae0be",
           "f86dbf7a"
-        ],
-        "main": 1
-      },
-      "thumbnail": true
-    },
-    {
-      "slug": "winter-unit-turnover-checklist-winnipeg",
-      "title": "Winter Unit Turnover Checklist for Winnipeg Rentals",
-      "excerpt": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
-      "category": "Landlords & Property Managers",
-      "date": "2026-11-19",
-      "readMinutes": 5,
-      "image": {
-        "base": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "e5763651",
-          "31f92b81",
-          "d0942f83"
-        ],
-        "avif": [
-          "6ace35ea",
-          "6c6e1c9b",
-          "6a482139"
         ],
         "main": 1
       },

@@ -23,6 +23,1045 @@ export const BLOG_CATEGORIES = [
 /** Published posts only (blog-raw status "published"), newest first, with bodies. */
 export const BLOG_POSTS = [
   {
+    "slug": "how-to-vet-commercial-renovation-contractors-winnipeg",
+    "title": "How to Find and Vet Commercial Renovation Contractors in Winnipeg",
+    "metaTitle": "How to Vet Commercial Renovation Contractors in Winnipeg",
+    "metaDescription": "How to find, shortlist and vet commercial renovation contractors in Winnipeg: where to look, documents to request, smart questions and red flags.",
+    "excerpt": "How to find, shortlist and vet commercial renovation contractors in Winnipeg: where to look, documents to request, smart questions and red flags.",
+    "category": "Hiring a Contractor",
+    "categories": [
+      "Hiring a Contractor"
+    ],
+    "date": "2026-12-24",
+    "updated": "2026-12-24",
+    "readMinutes": 5,
+    "hero": null,
+    "heroSrc": "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-880.abfd0e4b.webp",
+    "heroSrcSet": "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-480.f7088b6c.webp 480w, /images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-880.abfd0e4b.webp 880w, /images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-1320.d0e6be5e.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-480.32515d10.avif 480w, /images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-880.9f12c4df.avif 880w, /images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-1320.01529b80.avif 1320w",
+    "ogImage": "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-1200x630.9ea63fbd.jpg",
+    "schemaImages": [
+      "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-1200x675.6c3f5306.jpg",
+      "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-1200x900.af0cef92.jpg",
+      "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-1200x1200.c4758c4e.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Checklist on a clipboard and a white hard hat on a desk, for vetting a commercial contractor",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "hiring-a-contractor",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Finding commercial renovation contractors used to mean asking around. Today, many business owners start with a Google search, a review site or even an AI assistant like ChatGPT. That makes it easy to get a list of names, and harder to know how to vet a commercial contractor in Winnipeg before you hand over a deposit."
+      },
+      {
+        "t": "h2",
+        "x": "Where to look"
+      },
+      {
+        "t": "p",
+        "x": "**Referrals.** Ask property managers, commercial real estate agents, architects and other business owners who renovated recently. A referral from someone with a similar project is still the best starting point."
+      },
+      {
+        "t": "p",
+        "x": "**Google and maps.** Search for your project type plus Winnipeg (for example, \"office renovation Winnipeg\" or \"restaurant renovation Winnipeg\"). Look past the ads, and don't judge a company by its website alone. Ask for references and run the public-record checks below."
+      },
+      {
+        "t": "p",
+        "x": "**AI assistants.** Tools like ChatGPT can suggest names, but they draw on what's publicly written online. Treat their suggestions as a starting list, not a recommendation, and verify everything."
+      },
+      {
+        "t": "p",
+        "x": "**Industry groups.** Local construction and home builders' associations list their members."
+      },
+      {
+        "t": "h2",
+        "x": "Build a shortlist of three"
+      },
+      {
+        "t": "p",
+        "x": "For each candidate, check:"
+      },
+      {
+        "t": "li",
+        "x": "**Commercial work like yours:** offices, retail, clinics, restaurants. Ask how many they've finished recently. Residential-only experience isn't the same."
+      },
+      {
+        "t": "li",
+        "x": "**Reviews that mention specifics:** schedules met, communication, cleanliness, working around customers."
+      },
+      {
+        "t": "li",
+        "x": "**Public records:** look the business up in the [Manitoba Companies Office](https://companiesoffice.gov.mb.ca/) registry, and make sure the name there is the one on the quote."
+      },
+      {
+        "t": "li",
+        "x": "**How quickly they respond** to your first inquiry. It's a preview of the project."
+      },
+      {
+        "t": "h2",
+        "x": "How to vet a commercial contractor before you sign"
+      },
+      {
+        "t": "oli",
+        "x": "**WCB Manitoba clearance.** Hire a firm that isn't in good standing and you might be liable for its assessment costs, WCB Manitoba warns. A [clearance letter](/blog/how-to-check-a-contractors-wcb-clearance-manitoba) is open to anyone through WCB's public Clearance Request System, so pull one before work starts and again before each payment."
+      },
+      {
+        "t": "oli",
+        "x": "**Liability insurance.** Request a certificate of insurance with you named as certificate holder, and confirm it with the listed insurer or broker."
+      },
+      {
+        "t": "oli",
+        "x": "**References** from two or three commercial clients. Call them."
+      },
+      {
+        "t": "oli",
+        "x": "**Permit experience** on projects like yours in Winnipeg. You can look up a property's issued permits in the [City's permit search](https://ppdportal.winnipeg.ca/Permits/PropertyPermitSearch/Start.jsp)."
+      },
+      {
+        "t": "oli",
+        "x": "**A detailed written quote** with scope, allowances, schedule, payment terms and warranty. The payment terms should allow for [Manitoba's 7.5% builders' lien holdback](/blog/builders-lien-holdback-manitoba)."
+      },
+      {
+        "t": "oli",
+        "x": "**Site visit first.** A serious contractor won't give a firm commercial price without seeing the space."
+      },
+      {
+        "t": "h2",
+        "x": "Questions that reveal experience"
+      },
+      {
+        "t": "li",
+        "x": "How will you keep my business open during construction?"
+      },
+      {
+        "t": "li",
+        "x": "What permits will we need, and how long does review usually take?"
+      },
+      {
+        "t": "li",
+        "x": "What surprises do you typically find in buildings like mine?"
+      },
+      {
+        "t": "li",
+        "x": "Who is my single point of contact on site?"
+      },
+      {
+        "t": "h2",
+        "x": "Red flags"
+      },
+      {
+        "t": "li",
+        "x": "Pressure to sign quickly or pay large cash deposits"
+      },
+      {
+        "t": "li",
+        "x": "No written contract"
+      },
+      {
+        "t": "li",
+        "x": "Suggestions to skip permits"
+      },
+      {
+        "t": "li",
+        "x": "Reluctance to provide clearance, insurance or references"
+      },
+      {
+        "t": "li",
+        "x": "Payment instructions that change by email"
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Search tools make it easy to find commercial renovation contractors. Vetting them on experience, references and clear written terms is what protects your project."
+      },
+      {
+        "t": "p",
+        "x": "**Planning a commercial renovation?** Bridgeland Builders is a commercial renovation contractor for offices, stores, restaurants, cafés, bars, hotels and clinics in Winnipeg and nearby communities. We walk the space with you and put the scope in a free written quote. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "General information, not legal advice. Ask a lawyer how these rules apply to your contract."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial renovation contractors](/services/commercial-renovations) · [How to choose a renovation contractor in Winnipeg](/blog/how-to-choose-the-right-contractor-for-your-renovation-project)"
+      }
+    ],
+    "faqsTitle": "Commercial contractor vetting questions",
+    "faqs": [
+      {
+        "q": "How do I find commercial contractors in Winnipeg?",
+        "a": "Start with referrals from property managers, commercial real estate agents, architects and other business owners who renovated recently; a referral from someone with a similar project is still the best starting point. You can also search your project type plus Winnipeg, looking past the ads, and check the member lists of local construction and home builders' associations."
+      },
+      {
+        "q": "Can I use ChatGPT to find a commercial renovation contractor?",
+        "a": "You can use it for names, but not as a recommendation. Tools like ChatGPT can suggest names, but they draw on what's publicly written online, so treat their suggestions as a starting list and verify everything. Ask for references and run public-record checks, such as the Manitoba Companies Office registry."
+      },
+      {
+        "q": "Why check a commercial contractor's WCB clearance and insurance in Manitoba?",
+        "a": "If you hire a firm that isn't in good standing, you might be liable for its assessment costs, WCB Manitoba warns. Pull a clearance letter from WCB's public Clearance Request System before work starts and before each payment. Ask for a certificate of insurance naming you as certificate holder, and confirm it with the insurer or broker."
+      },
+      {
+        "q": "What should I ask a commercial renovation contractor before signing?",
+        "a": "Ask how they will keep your business open during construction, what permits you will need and how long review usually takes, what surprises they typically find in buildings like yours, and who your single point of contact on site will be. Also ask how many commercial jobs like yours they've finished recently."
+      }
+    ],
+    "answer": "Shortlist three companies through referrals and targeted searches, then vet each one: pull its WCB clearance, ask for a certificate of liability insurance, search its name in the Companies Office, call two or three commercial references, and get a detailed written quote after a site visit. Walk away from pressure, large cash deposits or skipped permits.",
+    "sources": [
+      {
+        "label": "WCB Manitoba: Clearances FAQ",
+        "url": "https://www.wcb.mb.ca/clearances-faq",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "WCB Manitoba: Clearances",
+        "url": "https://www.wcb.mb.ca/clearances",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Companies Office",
+        "url": "https://companiesoffice.gov.mb.ca/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Property information and records, permit search by address",
+        "url": "https://www.winnipeg.ca/building-development/property-information-records",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: The Builders' Liens Act, C.C.S.M. c. B91, s. 24",
+        "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/b091.php",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Winnipeg Construction Association: Directory",
+        "url": "https://winnipegconstruction.ca/membership/directory/",
+        "accessed": "2026-11-05"
+      },
+      {
+        "label": "Manitoba Home Builders' Association: Our Members",
+        "url": "https://www.homebuilders.mb.ca/our-membership/our-members/",
+        "accessed": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "slug": "how-to-choose-a-commercial-construction-company-winnipeg",
+    "title": "How to Choose a Commercial Construction Company in Winnipeg",
+    "metaTitle": "How to Choose a Commercial Construction Company in Winnipeg",
+    "metaDescription": "A step-by-step way to compare construction companies in Winnipeg, Manitoba for rental, office and retail projects: credentials, WCB, insurance and quotes.",
+    "excerpt": "A step-by-step way to compare construction companies in Winnipeg, Manitoba for rental, office and retail projects: credentials, WCB, insurance and quotes.",
+    "category": "Hiring a Contractor",
+    "categories": [
+      "Hiring a Contractor"
+    ],
+    "date": "2026-12-24",
+    "updated": "2026-12-24",
+    "readMinutes": 4,
+    "hero": null,
+    "heroSrc": "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-880.17ee54cb.webp",
+    "heroSrcSet": "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-480.b7142da9.webp 480w, /images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-880.17ee54cb.webp 880w, /images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-1320.dddffeba.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-480.14c85a77.avif 480w, /images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-880.d9a11f81.avif 880w, /images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-1320.15a16cb0.avif 1320w",
+    "ogImage": "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-1200x630.696dbb1e.jpg",
+    "schemaImages": [
+      "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-1200x675.75d4e676.jpg",
+      "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-1200x900.694fc73c.jpg",
+      "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-1200x1200.0c48a71c.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Project manager in a hard hat reviewing blueprints at a commercial construction site with a steel frame building",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/general-contracting"
+    ],
+    "ctaService": "/services/general-contracting",
+    "ctaPrimary": "visit",
+    "cluster": "hiring-a-contractor",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "p",
+        "x": "Search for construction companies in Winnipeg, Manitoba and you'll find a long list of results: general contractors, renovation firms and specialty trades. Knowing how to choose a commercial construction company matters, because for a rental building, office or storefront, picking the wrong one can mean delays, cost overruns and liability you didn't expect."
+      },
+      {
+        "t": "h2",
+        "x": "Step 1: Match the company to the project"
+      },
+      {
+        "t": "table",
+        "head": [
+          "Project",
+          "Look for"
+        ],
+        "rows": [
+          [
+            "Unit turns, paint, flooring",
+            "Renovation contractor that takes on multi-unit work"
+          ],
+          [
+            "Office, retail or clinic renovation",
+            "Commercial renovation contractor with permit and code experience"
+          ],
+          [
+            "Structural changes or additions",
+            "General contractor working with engineers"
+          ],
+          [
+            "Masonry, windows, demolition",
+            "Specialty trade, or a general contractor who coordinates those trades"
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "x": "A company that's great at new homes may not be the right fit for an occupied apartment building, and vice versa."
+      },
+      {
+        "t": "h2",
+        "x": "Step 2: Check the essentials"
+      },
+      {
+        "t": "p",
+        "x": "Before you request a quote, confirm the items below. Our [contractor checklist](/blog/how-to-choose-the-right-contractor-for-your-renovation-project) shows where to verify each one."
+      },
+      {
+        "t": "li",
+        "x": "**WCB Manitoba clearance.** WCB Manitoba warns that if you hire a firm that isn't in good standing, you might be liable for its assessment costs. Anyone can pull a clearance letter from WCB's public Clearance Request System, so check before work starts and before each payment."
+      },
+      {
+        "t": "li",
+        "x": "**Liability insurance.** Ask for a certificate of insurance that names you as the certificate holder, then confirm it with the insurer or broker listed."
+      },
+      {
+        "t": "li",
+        "x": "**Business registration.** Search the name on the quote in the [Manitoba Companies Office](https://companiesoffice.gov.mb.ca/) registry and check that it matches."
+      },
+      {
+        "t": "li",
+        "x": "**Permit experience** with the City of Winnipeg for your type of project. The [City's permit search](https://ppdportal.winnipeg.ca/Permits/PropertyPermitSearch/Start.jsp) shows permits issued for a property."
+      },
+      {
+        "t": "li",
+        "x": "**References** from similar projects, ideally in the last two years."
+      },
+      {
+        "t": "h2",
+        "x": "Step 3: Compare construction quotes properly"
+      },
+      {
+        "t": "p",
+        "x": "The lowest number isn't always the cheapest job. Compare:"
+      },
+      {
+        "t": "oli",
+        "x": "**Scope:** does each quote include the same work, materials and finishes?"
+      },
+      {
+        "t": "oli",
+        "x": "**Allowances:** what's included vs. left as an allowance that may grow?"
+      },
+      {
+        "t": "oli",
+        "x": "**Schedule:** start date, duration, and how they'll work around tenants."
+      },
+      {
+        "t": "oli",
+        "x": "**Payment terms:** reasonable deposits and progress payments tied to completed work, with room for [Manitoba's 7.5% builders' lien holdback](/blog/builders-lien-holdback-manitoba)."
+      },
+      {
+        "t": "oli",
+        "x": "**Change orders:** how extra work is priced and approved."
+      },
+      {
+        "t": "oli",
+        "x": "**Warranty** on workmanship."
+      },
+      {
+        "t": "h2",
+        "x": "Step 4: Ask the right questions"
+      },
+      {
+        "t": "li",
+        "x": "Who will be my day-to-day contact on site?"
+      },
+      {
+        "t": "li",
+        "x": "How do you protect occupied units and common areas?"
+      },
+      {
+        "t": "li",
+        "x": "How do you handle surprises like asbestos, hidden damage or code issues?"
+      },
+      {
+        "t": "li",
+        "x": "Will you pull the permits, and who books inspections?"
+      },
+      {
+        "t": "li",
+        "x": "What does cleanup look like at the end of each day?"
+      },
+      {
+        "t": "h2",
+        "x": "Red flags"
+      },
+      {
+        "t": "li",
+        "x": "Large cash deposits before any work starts"
+      },
+      {
+        "t": "li",
+        "x": "No written contract or vague scope"
+      },
+      {
+        "t": "li",
+        "x": "Pressure to skip permits"
+      },
+      {
+        "t": "li",
+        "x": "No WCB clearance or certificate of liability insurance"
+      },
+      {
+        "t": "li",
+        "x": "Payment details that change by email"
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "The best construction companies in Winnipeg, Manitoba for your property are the ones that fit your project, answer these questions plainly, and put scope, schedule and price in writing."
+      },
+      {
+        "t": "p",
+        "x": "**Planning a rental, office or retail project?** Bridgeland Builders runs renovations and fit-ups in Winnipeg and nearby communities, starting with a free on-site visit and a free written quote. [**Book a Free On-Site Visit**](/book-online)."
+      },
+      {
+        "t": "p",
+        "x": "General information, not legal advice. Ask a lawyer how these rules apply to your contract."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [General contracting](/services/general-contracting) · [How to check a contractor's WCB clearance in Manitoba](/blog/how-to-check-a-contractors-wcb-clearance-manitoba) · [How to Vet Commercial Renovation Contractors in Winnipeg](/blog/how-to-vet-commercial-renovation-contractors-winnipeg)"
+      }
+    ],
+    "faqsTitle": "Commercial contractor questions",
+    "faqs": [
+      {
+        "q": "What type of contractor do I need for an office or retail renovation in Winnipeg?",
+        "a": "For an office, retail or clinic renovation, look for a commercial renovation contractor with permit and code experience. Structural changes or additions call for a general contractor working with engineers, while masonry, windows or demolition suit a specialty trade or a general contractor who coordinates those trades."
+      },
+      {
+        "q": "Should I pick the lowest bid when comparing construction quotes?",
+        "a": "Not automatically. The lowest number isn't always the cheapest job, so compare quotes line by line. Check that each includes the same work, materials and finishes, what's left as an allowance that may grow, how extra work is priced and approved through change orders, and whether there's a warranty on workmanship."
+      },
+      {
+        "q": "How can I check a construction company's permit experience in Winnipeg?",
+        "a": "Start with the City's permit search, which shows permits issued for a property, and ask for references from similar projects, ideally in the last two years. You want permit experience with the City of Winnipeg on your type of project. Treat any pressure to skip permits as a red flag."
+      },
+      {
+        "q": "What questions should I ask a commercial contractor before hiring?",
+        "a": "Ask who will be your day-to-day contact on site, how they protect occupied units and common areas, and how they handle surprises like asbestos, hidden damage or code issues. Also ask whether they will pull the permits, who books inspections and what cleanup looks like at the end of each day."
+      }
+    ],
+    "answer": "To choose a commercial construction company, match the company to your project, then check its WCB clearance, liability insurance, business registration, City permit experience and references. Compare written quotes line by line for scope, allowances, schedule, payment terms and change orders. Walk away from large cash deposits, vague contracts or pressure to skip permits.",
+    "sources": [
+      {
+        "label": "WCB Manitoba: Clearances FAQ",
+        "url": "https://www.wcb.mb.ca/clearances-faq",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "WCB Manitoba: Clearances",
+        "url": "https://www.wcb.mb.ca/clearances",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Companies Office",
+        "url": "https://companiesoffice.gov.mb.ca/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Property information and records, permit search by address",
+        "url": "https://www.winnipeg.ca/building-development/property-information-records",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: The Builders' Liens Act, C.C.S.M. c. B91, s. 24",
+        "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/b091.php",
+        "accessed": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "slug": "winnipeg-landlords-longer-tenancies",
+    "title": "Slower Sales, Longer Holds: Why Winnipeg Landlords Should Plan for Longer Tenancies",
+    "metaTitle": "Why Winnipeg Landlords Should Plan for Longer Tenancies",
+    "metaDescription": "Slower resale markets can mean longer holds. Why Winnipeg landlords should renovate for the tenant they want to keep, not quick turns.",
+    "excerpt": "Slower resale markets can mean longer holds. Why Winnipeg landlords should renovate for the tenant they want to keep, not quick turns.",
+    "category": "Landlords & Property Managers",
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "date": "2026-12-24",
+    "updated": "2026-12-24",
+    "readMinutes": 7,
+    "hero": null,
+    "heroSrc": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-880.c181ff00.webp",
+    "heroSrcSet": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-480.83e054d4.webp 480w, /images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-880.c181ff00.webp 880w, /images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-1320.1280a911.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-480.43bc052f.avif 480w, /images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-880.2b8e6163.avif 880w, /images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-1320.55b68bc4.avif 1320w",
+    "ogImage": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-1200x630.55094b7d.jpg",
+    "schemaImages": [
+      "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-1200x675.01252492.jpg",
+      "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-1200x900.6c03c5d0.jpg",
+      "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-1200x1200.230a7cd5.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Lived-in apartment living room with a navy sofa, plants and bookshelves",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "ctaService": "/services/commercial-renovations",
+    "ctaPrimary": "visit",
+    "cluster": "rental-buildings",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "The signals"
+      },
+      {
+        "t": "p",
+        "x": "Three data points from September and October 2026 matter to Winnipeg landlords thinking about longer holds and longer tenancies:"
+      },
+      {
+        "t": "li",
+        "x": "**Sales slowed.** The [Winnipeg Regional Real Estate Board](https://www.winnipegregionalrealestatenews.com/market-statistics/market-releases/article/629/more-choice-record-average-prices-and-softer-sales-defined-september-results) reported September sales down about 10% year over year, level with the five-year average, with listings up about 14%."
+      },
+      {
+        "t": "li",
+        "x": "**Borrowing costs rose.** The Bank of Canada [raised its policy rate to 2.50%](https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/) on October 28, 2026, which can make borrowing to buy or refinance more expensive."
+      },
+      {
+        "t": "li",
+        "x": "**Rents flattened.** [liv.rent's October 2026 Winnipeg rent report](https://liv.rent/blog/?p=69631) showed the average unfurnished one-bedroom asking rent at $1,319, with three straight monthly declines since the July peak of $1,353, though it was still up 1.7% from a year earlier."
+      },
+      {
+        "t": "p",
+        "x": "Put together, investors who might have sold in 2027 may have reasons to wait. None of these numbers measures how long tenants stay, and [CMHC's 2025 rental report](https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf) says more vacant options drove turnover in Winnipeg. So a longer tenancy is not something the market will hand you. It is something to plan and renovate for."
+      },
+      {
+        "t": "h2",
+        "x": "Why longer tenancies change a landlord's renovation strategy"
+      },
+      {
+        "t": "p",
+        "x": "The traditional unit-turn model assumes a tenant leaves every year or two and the landlord refreshes the unit in between. That model rewards cheap, fast cosmetics: a coat of paint, a deep clean, maybe a new faucet."
+      },
+      {
+        "t": "p",
+        "x": "Longer tenancies flip the logic. If a good tenant stays four or five years, the landlord's biggest risk is not a slow turn. It is losing that tenant to a newer building because the unit, the hallway or the windows feel worn."
+      },
+      {
+        "t": "p",
+        "x": "And when that tenant does eventually leave, the unit needs more than a coat of paint, because five years of wear has accumulated."
+      },
+      {
+        "t": "p",
+        "x": "That shifts the value toward property renovation services that last:"
+      },
+      {
+        "t": "li",
+        "x": "**Durable flooring** (luxury vinyl plank or similar) that survives years of wear rather than carpet that needs replacing every turn."
+      },
+      {
+        "t": "li",
+        "x": "**Quality paint systems** in scrubbable finishes, especially in hallways and common areas."
+      },
+      {
+        "t": "li",
+        "x": "**Windows and doors** that cut drafts and noise, which tenants notice every day in a Winnipeg winter."
+      },
+      {
+        "t": "li",
+        "x": "**Masonry and envelope repairs** that help prevent the water damage that makes units unrentable."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: renovate for the tenant you want to keep"
+      },
+      {
+        "t": "p",
+        "x": "Longer holds are an opportunity to change how landlords think about capital spending. Instead of asking \"what is the cheapest way to get this unit rented,\" the better question is \"what would make my best tenant stay another three years?\""
+      },
+      {
+        "t": "p",
+        "x": "That question leads to different priorities. Common areas matter more, because every tenant uses them every day. Comfort matters more: a drafty window or a door that will not latch is a daily reminder that the building is not cared for."
+      },
+      {
+        "t": "p",
+        "x": "And timing matters: upgrades made while the tenant is still there build loyalty, while upgrades made only between tenants are invisible to the people who would have stayed."
+      },
+      {
+        "t": "h2",
+        "x": "The rent-rule backdrop"
+      },
+      {
+        "t": "p",
+        "x": "Manitoba's rent guideline for 2027 is 3%, and the province announced it was [expanding rent regulation](https://news.gov.mb.ca/news/?archive=&item=75138) by raising the exemption threshold from $1,670 to $2,000 per month on January 1, 2027. That brings more units under the guideline. Landlords wanting to recover part of their capital costs may need to apply for an [above-guideline increase](https://www.gov.mb.ca/cca/rtb/landlord/aboveguide.html) through the Residential Tenancies Branch."
+      },
+      {
+        "t": "p",
+        "x": "[On October 30, 2026](https://web2.gov.mb.ca/laws/regs/annual/2026/116.php), Manitoba reduced by 40% how much of a capital cost counts in an above-guideline application. Depending on the item, 20%, 15%, 10% or 7.5% of the cost counts from that date. Also, as of October 20, 2026, a tenant pays nothing toward a proposed above-guideline increase until the Branch rules."
+      },
+      {
+        "t": "p",
+        "x": "Only costs already paid or billed can be claimed, and rebates have to be listed. That makes good records and clear scopes from contractors more valuable. Itemized invoices, before-and-after photos and clear descriptions of work help support any application."
+      },
+      {
+        "t": "h2",
+        "x": "A longer-hold renovation plan"
+      },
+      {
+        "t": "oli",
+        "x": "**Audit your building like a tenant would.** Walk the entrance, hallways, laundry and a typical unit. Note what feels dated or uncomfortable."
+      },
+      {
+        "t": "oli",
+        "x": "**Fix the envelope first.** [Windows, doors](/services/windows-and-doors) and [masonry](/services/masonry-stucco) protect everything inside."
+      },
+      {
+        "t": "oli",
+        "x": "**Upgrade common areas next.** Paint, flooring and lighting in shared spaces affect every resident."
+      },
+      {
+        "t": "oli",
+        "x": "**Plan unit upgrades by durability.** Choose finishes that will last through a five-year tenancy."
+      },
+      {
+        "t": "oli",
+        "x": "**Document everything** in case you pursue an above-guideline increase."
+      },
+      {
+        "t": "p",
+        "x": "Check for asbestos before old materials are disturbed. The Province says it was used in buildings built or renovated before 1990, and our guide covers [asbestos testing before you renovate](/blog/asbestos-testing-before-renovating-manitoba)."
+      },
+      {
+        "t": "h2",
+        "x": "What to watch in the next six months"
+      },
+      {
+        "t": "p",
+        "x": "Three signals will tell landlords whether the longer-hold thesis is playing out. First, the Bank of Canada's rate decisions in 2027: another increase could further slow resale activity and make holding even more attractive than selling."
+      },
+      {
+        "t": "p",
+        "x": "Second, the Winnipeg Regional Real Estate Board's monthly listing counts. If listings grow faster than sales through winter, spring sellers will face more competition and more investors may choose to wait."
+      },
+      {
+        "t": "p",
+        "x": "Third, renewal rates in your own portfolio. If more tenants are renewing than a year ago, that is the clearest sign tenancies are lengthening."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Longer holds reward durable decisions. A cheap fix that has to be redone at every turn made sense when units turned over every year and resale was the exit plan. When you plan to hold longer and want good tenants to stay, the better investment is work that lasts, from the envelope inward."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders quotes vacant-unit turnovers, common areas, washrooms and multi-unit upgrades for property managers and building owners in Winnipeg and nearby communities, along with [flooring](/services/flooring) and [interior demolition](/services/demolition). Each job starts with a free on-site visit and a written quote, and the weekly progress update gives you something to pass on to owners and tenants."
+      },
+      {
+        "t": "p",
+        "x": "**Holding longer?** [**Book a Free On-Site Visit**](/book-online) with Bridgeland Builders to talk through upgrades for the tenants you want to keep."
+      },
+      {
+        "t": "p",
+        "x": "General information, not legal, tax or financial advice. Have the Manitoba Residential Tenancies Branch, an accountant or a lawyer confirm how the rules apply to your building."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Commercial property renovation](/services/commercial-renovations) · [The Cost of Tenant Turnover: Retention Math for Winnipeg](/blog/cost-of-tenant-turnover-winnipeg)"
+      }
+    ],
+    "faqsTitle": "Longer tenancy questions",
+    "faqs": [
+      {
+        "q": "Why might Winnipeg landlords hold rental properties longer in 2027?",
+        "a": "Investors who might have sold in 2027 may have reasons to wait. The Winnipeg Regional Real Estate Board reported September 2026 sales down about 10% year over year with listings up about 14%, and the Bank of Canada raised its policy rate to 2.50% on October 28, 2026, which can make borrowing more expensive. Rents also flattened."
+      },
+      {
+        "q": "Which durable rental upgrades make sense for Winnipeg landlords planning longer tenancies?",
+        "a": "Longer tenancies shift the value from cheap, fast cosmetics to upgrades that last: durable flooring such as luxury vinyl plank, quality paint systems in scrubbable finishes, windows and doors that cut drafts and noise, and masonry and envelope repairs that help prevent the water damage that makes units unrentable."
+      },
+      {
+        "q": "Should Winnipeg landlords upgrade units while tenants still live there?",
+        "a": "It can help keep good tenants. Upgrades made while the tenant is still there build loyalty, while upgrades made only between tenants are invisible to the people who would have stayed. Comfort matters more: a drafty window or a door that will not latch is a daily reminder that the building is not cared for."
+      },
+      {
+        "q": "How much of a renovation's cost counts toward an above-guideline rent increase in Manitoba?",
+        "a": "Since October 30, 2026, when Manitoba reduced the share by 40%, only 20%, 15%, 10% or 7.5% of a capital cost counts in an above-guideline application, depending on the item. Only costs already paid or billed can be claimed, and rebates have to be listed. Have the Residential Tenancies Branch confirm how the rules apply to your building."
+      }
+    ],
+    "answer": "When the resale market slows, investors may hold properties longer, and that changes the renovation math. Instead of quick cosmetic flips before a sale, Winnipeg landlords should plan for longer tenancies by investing in durable upgrades that give good tenants a reason to stay.",
+    "sources": [
+      {
+        "label": "Winnipeg Regional Real Estate Board: September 2026 market results",
+        "url": "https://www.winnipegregionalrealestatenews.com/market-statistics/market-releases/article/629/more-choice-record-average-prices-and-softer-sales-defined-september-results",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Bank of Canada: Bank of Canada raises the policy rate to 2.5% (Oct 28, 2026)",
+        "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "liv.rent: October 2026 Winnipeg rent report",
+        "url": "https://liv.rent/blog/?p=69631",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CMHC: 2025 Rental Market Report, Winnipeg section (PDF)",
+        "url": "https://eppd1strscr01.blob.core.windows.net/cmhcprdcontainer/sf/project/archive/housing_markets/rentalmarketreportcanadaandselectedmarkets/rental-market-report-2025-fall-en.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Historic Expansion of Rent Control Effective Jan. 1, 2027 (Sept 3, 2026)",
+        "url": "https://news.gov.mb.ca/news/?archive=&item=75138",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Changes Regulations to Limit Rent Hikes and Expand Rent Control (Oct 20, 2026)",
+        "url": "https://news.gov.mb.ca/news/?archive=&item=75837",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Laws: M.R. 116/2026, amending the Residential Rent Regulation",
+        "url": "https://web2.gov.mb.ca/laws/regs/annual/2026/116.php",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: home page notices",
+        "url": "https://www.gov.mb.ca/cca/rtb/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: above-guideline increases",
+        "url": "https://www.gov.mb.ca/cca/rtb/landlord/aboveguide.html",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: Above Guideline Rent Increases fact sheet",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aboveguidelinerentincr.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Residential Tenancies Branch: landlord's guide to above-guideline applications",
+        "url": "https://www.gov.mb.ca/cca/rtb/resource_list/aguideforlandlords_cover.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Manitoba Workplace Safety and Health: asbestos FAQs",
+        "url": "https://www.gov.mb.ca/labour/safety/faq/asbestos.html",
+        "accessed": "2026-11-05"
+      }
+    ],
+    "reviewBy": "2027-01-28"
+  },
+  {
+    "slug": "portage-place-redevelopment-downtown-buildings",
+    "title": "Portage Place Redevelopment: What It Means for Neighbours",
+    "metaTitle": "Portage Place Redevelopment: What It Means for Neighbours",
+    "metaDescription": "A grocery store, health centre and housing are coming to Portage Place. Why neighbouring Winnipeg buildings should plan façade upgrades to match.",
+    "excerpt": "A grocery store, health centre and housing are coming to Portage Place. Why neighbouring Winnipeg buildings should plan façade upgrades to match.",
+    "category": "Winnipeg Market News",
+    "categories": [
+      "Winnipeg Market News"
+    ],
+    "date": "2026-12-24",
+    "updated": "2026-12-24",
+    "readMinutes": 6,
+    "hero": null,
+    "heroSrc": "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-880.4d2f65d7.webp",
+    "heroSrcSet": "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-480.b3e1ae10.webp 480w, /images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-880.4d2f65d7.webp 880w, /images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-1320.03e5c917.webp 1320w",
+    "heroAvifSrcSet": "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-480.e0e03d9f.avif 480w, /images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-880.bbe94090.avif 880w, /images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-1320.3f37ea47.avif 1320w",
+    "ogImage": "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-1200x630.13f1514e.jpg",
+    "schemaImages": [
+      "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-1200x675.f4665ac6.jpg",
+      "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-1200x900.093a8878.jpg",
+      "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-1200x1200.278f13ab.jpg"
+    ],
+    "thumbnail": true,
+    "heroAlt": "Large concrete building with scaffolding on its façade and pedestrians on the sidewalk",
+    "author": "",
+    "reviewedBy": "",
+    "services": [
+      "/services/masonry-stucco"
+    ],
+    "ctaService": "/services/masonry-stucco",
+    "ctaPrimary": "visit",
+    "cluster": "masonry-envelope",
+    "memberOnly": false,
+    "status": "published",
+    "blocks": [
+      {
+        "t": "h2",
+        "x": "What is happening with the Portage Place redevelopment"
+      },
+      {
+        "t": "p",
+        "x": "The Portage Place redevelopment, led by True North Real Estate Development, is reshaping a key downtown block. According to [Global News](https://globalnews.ca/news/11936863/portage-place-grocery-store/) in June 2026 and earlier announcements, the plan includes:"
+      },
+      {
+        "t": "li",
+        "x": "A **Red River Co-op grocery store**, expected to open in 2029, filling a long-standing gap in downtown food retail."
+      },
+      {
+        "t": "li",
+        "x": "A **health centre** bringing clinical services downtown."
+      },
+      {
+        "t": "li",
+        "x": "A **15-storey residential tower**, with about 40% of units designated affordable."
+      },
+      {
+        "t": "li",
+        "x": "**Provincial support**, including a long-term lease for the health centre. The [full plan was valued at about $650 million in 2024](https://news.gov.mb.ca/news/index.html?item=65297&posted=2024-09-27)."
+      },
+      {
+        "t": "p",
+        "x": "Global reported in June 2026 that work was underway, and the project is expected to bring new residents, workers and shoppers to the area once complete."
+      },
+      {
+        "t": "h2",
+        "x": "The neighbour effect"
+      },
+      {
+        "t": "p",
+        "x": "Large redevelopments change the economics of the blocks around them. New residents create demand for retail and services. Better foot traffic makes ground-floor space more valuable. And investors and tenants start comparing nearby buildings with the new benchmark."
+      },
+      {
+        "t": "p",
+        "x": "That comparison cuts both ways. Buildings that upgrade can attract new tenants and higher rents. Buildings that do not can look even more dated next to new construction."
+      },
+      {
+        "t": "p",
+        "x": "Downtown office conditions add urgency. [CBRE puts downtown office vacancy at 17.3% in Q3 2026](https://mktgdocs.cbre.com/2299/635166d3-3766-4bba-836b-1640e9e191dc-610961676/Winnipeg_Office_Figures_Q3_202.pdf), [down from 18.6% at the end of 2025](https://www.cbre.com/insights/articles/whats-ahead-for-winnipeg-commercial-real-estate-in-2026). In January 2026, CBRE's Winnipeg managing director also described a flight to quality, with businesses wanting a Skywalk connection. Older buildings need to give tenants a reason to choose them."
+      },
+      {
+        "t": "h2",
+        "x": "Our view: the façade is a building's lease pitch"
+      },
+      {
+        "t": "p",
+        "x": "Prospective tenants, residents and shoppers judge a building from the street before they walk in. A stained, cracked or dated façade signals deferred maintenance, even if the interior is in good shape."
+      },
+      {
+        "t": "p",
+        "x": "**Exterior façade renovation** can change that perception. Depending on the building, a façade project might include:"
+      },
+      {
+        "t": "li",
+        "x": "**Masonry repair and repointing** to fix cracks, spalling brick and failed mortar joints."
+      },
+      {
+        "t": "li",
+        "x": "**Stucco repair and refinishing** on damaged or tired surfaces."
+      },
+      {
+        "t": "li",
+        "x": "**Window and entrance replacement**, especially at street level."
+      },
+      {
+        "t": "li",
+        "x": "**Exterior painting** of trim, storefronts and previously painted surfaces."
+      },
+      {
+        "t": "li",
+        "x": "**Storefront upgrades** that make ground-floor retail more attractive to tenants."
+      },
+      {
+        "t": "p",
+        "x": "Façade work also protects the building. Water entering through failed masonry or windows causes interior damage that is expensive to fix and can affect tenants."
+      },
+      {
+        "t": "h2",
+        "x": "Timing and planning"
+      },
+      {
+        "t": "p",
+        "x": "Portage Place's major components are years away, but owners should not wait until 2029. Façade projects take time to design, approve and schedule, and much of the work depends on Winnipeg's construction season. Owners who plan over the winter can start work in spring and have upgraded buildings ready as the area changes."
+      },
+      {
+        "t": "p",
+        "x": "Street-level businesses may also qualify for the [Storefront Success grant](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank), which covers storefront, façade, lighting, signage, entrance and accessibility work in its downtown program area. Two deadlines remain, December 31, 2026 and March 31, 2027, though funding may run out first. Bridgeland Builders has no role in the program."
+      },
+      {
+        "t": "p",
+        "x": "Older downtown buildings may also have heritage considerations. Owners should check whether their building is on the City's [List of Historical Resources](https://www.winnipeg.ca/people-culture/winnipegs-history/heritage-conservation/list-historical-resources) and whether a [heritage permit](https://www.winnipeg.ca/people-culture/winnipegs-history/heritage-conservation/heritage-permits) is required before altering the exterior."
+      },
+      {
+        "t": "h2",
+        "x": "A practical checklist for nearby owners"
+      },
+      {
+        "t": "oli",
+        "x": "**Walk your building's exterior** and photograph every elevation."
+      },
+      {
+        "t": "oli",
+        "x": "**Identify safety and water issues first:** loose masonry, cracks, failed sealants and leaking windows. A crack that is widening, leaking or offset needs a structural engineer's assessment first. In a building from before 1990, have suspect materials [tested for asbestos](/blog/asbestos-testing-before-renovating-manitoba) before they are disturbed."
+      },
+      {
+        "t": "oli",
+        "x": "**Check heritage status** and permit requirements."
+      },
+      {
+        "t": "oli",
+        "x": "**Prioritize street-facing elevations** for appearance upgrades."
+      },
+      {
+        "t": "oli",
+        "x": "**Get a phased scope and budget** so work can be spread over more than one season if needed."
+      },
+      {
+        "t": "h2",
+        "x": "What agents and investors should watch"
+      },
+      {
+        "t": "p",
+        "x": "For commercial agents and investors, the blocks around Portage Place are worth watching closely. Signals of momentum include new retail and service leases on Portage Avenue, residential conversions or new construction nearby, and rising inquiries for ground-floor space. Buildings that have already invested in their exteriors may benefit first from that interest."
+      },
+      {
+        "t": "p",
+        "x": "Investors evaluating older downtown buildings should budget for façade work as part of acquisition. A building with sound structure but a tired exterior may be priced at a discount, so compare that discount with a written quote for the repairs."
+      },
+      {
+        "t": "h2",
+        "x": "Common façade mistakes"
+      },
+      {
+        "t": "p",
+        "x": "Owners sometimes make façade decisions that create new problems. Sealing old brick with the wrong product can trap moisture and accelerate damage. Hard mortar is another: [National Research Council guidance](https://nrc-publications.canada.ca/eng/view/ft/?id=cf8bdb19-c68d-4a05-83b2-a7545a2a7422) warns that masonry can spall if repointing mortar is stronger than the existing mortar, or isn't weaker than the brick or stone."
+      },
+      {
+        "t": "p",
+        "x": "Replacing original windows without considering heritage requirements can delay permits. And cosmetic cleaning without repairing failed joints only hides the problem. A proper assessment helps avoid these mistakes and makes sure the money goes into lasting repairs."
+      },
+      {
+        "t": "h2",
+        "x": "The bottom line"
+      },
+      {
+        "t": "p",
+        "x": "Portage Place is a long-term project, but its effects could start to show as construction progresses. Owners nearby who invest in their façades and street presence may be better positioned to capture new demand, rather than be left behind by it."
+      },
+      {
+        "t": "h2",
+        "x": "How Bridgeland helps"
+      },
+      {
+        "t": "p",
+        "x": "Bridgeland Builders provides masonry repair and repointing, stucco, exterior painting, storefronts, and window and door installation for commercial and residential buildings in Winnipeg. At a free on-site visit we look at the damage and its cause, and commercial exterior repairs can be scheduled after hours or on weekends when the business stays open."
+      },
+      {
+        "t": "p",
+        "x": "**Own a building near the downtown core?** [**Book a Free On-Site Visit**](/book-online) with Bridgeland Builders to look at your façade. You'll get a free written quote."
+      },
+      {
+        "t": "p",
+        "x": "**Related reading:** [Masonry and stucco repair](/services/masonry-stucco) · [Commercial renovation financing in Manitoba](/blog/how-to-finance-a-commercial-renovation-without-breaking-the-bank)"
+      }
+    ],
+    "faqsTitle": "Portage Place redevelopment questions",
+    "faqs": [
+      {
+        "q": "What is being built in the Portage Place redevelopment?",
+        "a": "The plan includes a Red River Co-op grocery store expected to open in 2029, a health centre bringing clinical services downtown, and a 15-storey residential tower with about 40% of units designated affordable. That's according to Global News in June 2026 and earlier announcements; True North Real Estate Development leads the project."
+      },
+      {
+        "q": "When should owners near Portage Place plan façade upgrades?",
+        "a": "Owners should not wait until 2029. Portage Place's major components are years away, but façade projects take time to design, approve and schedule, and much of the work depends on Winnipeg's construction season. Planning over the winter lets work start in spring, with upgraded buildings ready as the area changes."
+      },
+      {
+        "q": "What does an exterior façade renovation include?",
+        "a": "Depending on the building, a façade project might include masonry repair and repointing, stucco repair and refinishing, window and entrance replacement, especially at street level, exterior painting of trim, storefronts and previously painted surfaces, and storefront upgrades. Façade work also protects the building, because water entering through failed masonry or windows causes interior damage."
+      },
+      {
+        "q": "What façade repair mistakes should building owners avoid?",
+        "a": "Sealing old brick with the wrong product can trap moisture and accelerate damage, and National Research Council guidance warns that masonry can spall if repointing mortar is stronger than the existing mortar, or isn't weaker than the brick or stone. Cosmetic cleaning without repairing failed joints only hides the problem."
+      }
+    ],
+    "answer": "The Portage Place redevelopment, valued at about $650 million in 2024, is a major bet on downtown Winnipeg. When a major anchor transforms, neighbouring buildings face a choice: upgrade to match, or look worse by comparison. For owners nearby, façade and street-level improvements may be the best way to capture the benefit.",
+    "sources": [
+      {
+        "label": "Global News: Portage Place grocery store",
+        "url": "https://globalnews.ca/news/11936863/portage-place-grocery-store/",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Portage Place redevelopment news release (Sept 27, 2024)",
+        "url": "https://news.gov.mb.ca/news/index.html?item=65297&posted=2024-09-27",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CBRE: Winnipeg Office Figures Q3 2026",
+        "url": "https://mktgdocs.cbre.com/2299/635166d3-3766-4bba-836b-1640e9e191dc-610961676/Winnipeg_Office_Figures_Q3_202.pdf",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "CBRE: What's ahead for Winnipeg commercial real estate in 2026",
+        "url": "https://www.cbre.com/insights/articles/whats-ahead-for-winnipeg-commercial-real-estate-in-2026",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "Province of Manitoba: Storefront Success grant news release (Aug 11, 2026)",
+        "url": "https://news.gov.mb.ca/news/index.html?item=74757&posted=2026-08-11",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: List of Historical Resources",
+        "url": "https://www.winnipeg.ca/people-culture/winnipegs-history/heritage-conservation/list-historical-resources",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "City of Winnipeg: Heritage permits",
+        "url": "https://www.winnipeg.ca/people-culture/winnipegs-history/heritage-conservation/heritage-permits",
+        "accessed": "2026-11-04"
+      },
+      {
+        "label": "National Research Council Canada: Repointing mortars for older masonry buildings (Construction Technology Update No. 67)",
+        "url": "https://nrc-publications.canada.ca/eng/view/ft/?id=cf8bdb19-c68d-4a05-83b2-a7545a2a7422",
+        "accessed": "2026-11-04"
+      }
+    ],
+    "reviewBy": "2026-12-31"
+  },
+  {
     "slug": "small-commercial-renovation-ideas",
     "title": "10 Small Commercial Renovation Ideas With Big Impact",
     "metaTitle": "10 Small Commercial Renovation Ideas With Big Impact",

@@ -8,7 +8,7 @@
     "updated": "2026-12-02"
   },
   "/blog": {
-    "hash": "01affac42868dae7",
+    "hash": "e1a94dde952016be",
     "updated": "2026-11-05"
   },
   "/blog/agent-scripts-homes-that-need-work-winnipeg": {
@@ -123,6 +123,10 @@
     "hash": "12b692507a9e5bfa",
     "updated": "2026-10-13"
   },
+  "/blog/how-to-choose-a-commercial-construction-company-winnipeg": {
+    "hash": "007ca08c31204ee5",
+    "updated": "2026-12-24"
+  },
   "/blog/how-to-choose-between-a-full-renovation-and-partial-upgrades": {
     "hash": "6975a13378469899",
     "updated": "2026-10-15"
@@ -138,6 +142,10 @@
   "/blog/how-to-prepare-your-business-for-a-major-renovation": {
     "hash": "a072bc28e9459a48",
     "updated": "2026-10-23"
+  },
+  "/blog/how-to-vet-commercial-renovation-contractors-winnipeg": {
+    "hash": "00a848299511ee1c",
+    "updated": "2026-12-24"
   },
   "/blog/insulation-rebates-during-a-renovation-manitoba": {
     "hash": "bd88cf5f543a7815",
@@ -171,6 +179,10 @@
     "hash": "3bddab4c8f8f0722",
     "updated": "2026-10-13"
   },
+  "/blog/portage-place-redevelopment-downtown-buildings": {
+    "hash": "7169fe57d707cad6",
+    "updated": "2026-12-24"
+  },
   "/blog/pre-listing-renovations-winnipeg": {
     "hash": "88ffd7b17c3f2179",
     "updated": "2026-12-02"
@@ -196,7 +208,7 @@
     "updated": "2026-12-02"
   },
   "/blog/rent-concessions-vs-renovations-winnipeg": {
-    "hash": "f76a9f8b1cfa10ae",
+    "hash": "b0a512c6b35fa4ec",
     "updated": "2026-12-10"
   },
   "/blog/restaurant-renovation-permits-winnipeg": {
@@ -260,8 +272,12 @@
     "updated": "2026-12-02"
   },
   "/blog/winnipeg-housing-starts-older-rental-buildings": {
-    "hash": "fb3112cb49eed8fe",
+    "hash": "6cc731059f3ec396",
     "updated": "2026-12-10"
+  },
+  "/blog/winnipeg-landlords-longer-tenancies": {
+    "hash": "482fed14c8ebe70c",
+    "updated": "2026-12-24"
   },
   "/blog/winnipeg-renovation-permits": {
     "hash": "89754652a6a29f40",

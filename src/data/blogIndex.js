@@ -10,6 +10,146 @@
 /** Published posts only (blog-raw status "published"), newest first, card and ranking fields. */
 export const BLOG_CARDS = [
   {
+    "slug": "how-to-vet-commercial-renovation-contractors-winnipeg",
+    "title": "How to Find and Vet Commercial Renovation Contractors in Winnipeg",
+    "excerpt": "How to find, shortlist and vet commercial renovation contractors in Winnipeg: where to look, documents to request, smart questions and red flags.",
+    "category": "Hiring a Contractor",
+    "date": "2026-12-24",
+    "readMinutes": 5,
+    "image": {
+      "base": "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "f7088b6c",
+        "abfd0e4b",
+        "d0e6be5e"
+      ],
+      "avif": [
+        "32515d10",
+        "9f12c4df",
+        "01529b80"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Hiring a Contractor"
+    ],
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "cluster": "hiring-a-contractor"
+  },
+  {
+    "slug": "how-to-choose-a-commercial-construction-company-winnipeg",
+    "title": "How to Choose a Commercial Construction Company in Winnipeg",
+    "excerpt": "A step-by-step way to compare construction companies in Winnipeg, Manitoba for rental, office and retail projects: credentials, WCB, insurance and quotes.",
+    "category": "Hiring a Contractor",
+    "date": "2026-12-24",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "b7142da9",
+        "17ee54cb",
+        "dddffeba"
+      ],
+      "avif": [
+        "14c85a77",
+        "d9a11f81",
+        "15a16cb0"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Hiring a Contractor"
+    ],
+    "services": [
+      "/services/general-contracting"
+    ],
+    "cluster": "hiring-a-contractor"
+  },
+  {
+    "slug": "winnipeg-landlords-longer-tenancies",
+    "title": "Slower Sales, Longer Holds: Why Winnipeg Landlords Should Plan for Longer Tenancies",
+    "excerpt": "Slower resale markets can mean longer holds. Why Winnipeg landlords should renovate for the tenant they want to keep, not quick turns.",
+    "category": "Landlords & Property Managers",
+    "date": "2026-12-24",
+    "readMinutes": 7,
+    "image": {
+      "base": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "83e054d4",
+        "c181ff00",
+        "1280a911"
+      ],
+      "avif": [
+        "43bc052f",
+        "2b8e6163",
+        "55b68bc4"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Landlords & Property Managers"
+    ],
+    "services": [
+      "/services/commercial-renovations"
+    ],
+    "cluster": "rental-buildings"
+  },
+  {
+    "slug": "portage-place-redevelopment-downtown-buildings",
+    "title": "Portage Place Redevelopment: What It Means for Neighbours",
+    "excerpt": "A grocery store, health centre and housing are coming to Portage Place. Why neighbouring Winnipeg buildings should plan façade upgrades to match.",
+    "category": "Winnipeg Market News",
+    "date": "2026-12-24",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "b3e1ae10",
+        "4d2f65d7",
+        "03e5c917"
+      ],
+      "avif": [
+        "e0e03d9f",
+        "bbe94090",
+        "3f37ea47"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Winnipeg Market News"
+    ],
+    "services": [
+      "/services/masonry-stucco"
+    ],
+    "cluster": "masonry-envelope"
+  },
+  {
     "slug": "small-commercial-renovation-ideas",
     "title": "10 Small Commercial Renovation Ideas With Big Impact",
     "excerpt": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",

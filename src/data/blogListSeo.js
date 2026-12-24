@@ -9,6 +9,34 @@
 /** The newest published posts (blog-raw status "published"), newest first. */
 export const BLOG_NODE_POSTS = [
   {
+    "slug": "how-to-vet-commercial-renovation-contractors-winnipeg",
+    "title": "How to Find and Vet Commercial Renovation Contractors in Winnipeg",
+    "metaDescription": "How to find, shortlist and vet commercial renovation contractors in Winnipeg: where to look, documents to request, smart questions and red flags.",
+    "date": "2026-12-24",
+    "ogImage": "/images/blog/how-to-vet-commercial-renovation/how-to-find-and-vet-commercial-1200x630.9ea63fbd.jpg"
+  },
+  {
+    "slug": "how-to-choose-a-commercial-construction-company-winnipeg",
+    "title": "How to Choose a Commercial Construction Company in Winnipeg",
+    "metaDescription": "A step-by-step way to compare construction companies in Winnipeg, Manitoba for rental, office and retail projects: credentials, WCB, insurance and quotes.",
+    "date": "2026-12-24",
+    "ogImage": "/images/blog/how-to-choose-a-commercial-construction/how-to-choose-a-commercial-1200x630.696dbb1e.jpg"
+  },
+  {
+    "slug": "winnipeg-landlords-longer-tenancies",
+    "title": "Slower Sales, Longer Holds: Why Winnipeg Landlords Should Plan for Longer Tenancies",
+    "metaDescription": "Slower resale markets can mean longer holds. Why Winnipeg landlords should renovate for the tenant they want to keep, not quick turns.",
+    "date": "2026-12-24",
+    "ogImage": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why-1200x630.55094b7d.jpg"
+  },
+  {
+    "slug": "portage-place-redevelopment-downtown-buildings",
+    "title": "Portage Place Redevelopment: What It Means for Neighbours",
+    "metaDescription": "A grocery store, health centre and housing are coming to Portage Place. Why neighbouring Winnipeg buildings should plan façade upgrades to match.",
+    "date": "2026-12-24",
+    "ogImage": "/images/blog/portage-place-redevelopment-downtown/portage-place-redevelopment-what-it-1200x630.13f1514e.jpg"
+  },
+  {
     "slug": "small-commercial-renovation-ideas",
     "title": "10 Small Commercial Renovation Ideas With Big Impact",
     "metaDescription": "Ten small commercial renovations for Winnipeg offices, shops, clinics and multi-unit buildings that change how a space feels, without a full renovation.",
@@ -119,33 +147,5 @@ export const BLOG_NODE_POSTS = [
     "metaDescription": "Is your renovation a current expense or a capital cost? A plain-language look at CRA rules for Canadian businesses and landlords, with year-end tips.",
     "date": "2026-11-26",
     "ogImage": "/images/blog/renovation-capital-vs-current-expense/renovations-capital-vs-current-1200x630.6b3e21b4.jpg"
-  },
-  {
-    "slug": "winter-unit-turnover-checklist-winnipeg",
-    "title": "Winter Unit Turnover Checklist for Winnipeg Rentals",
-    "metaDescription": "A winter unit turnover checklist for Winnipeg property managers: what to renovate first, how to schedule cold-weather work and how to keep the turn short.",
-    "date": "2026-11-19",
-    "ogImage": "/images/blog/winter-unit-turnover-checklist-winnipeg/winter-unit-turnover-checklist-1200x630.2755e97d.jpg"
-  },
-  {
-    "slug": "manitoba-rent-increase-guideline-2027",
-    "title": "Manitoba Rent Increase Guideline 2027: A Landlord's Guide",
-    "metaDescription": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
-    "date": "2026-11-19",
-    "ogImage": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline-1200x630.cb1eed5b.jpg"
-  },
-  {
-    "slug": "bank-of-canada-rate-hike-renovation-budgets",
-    "title": "Bank of Canada Rate Hike: What 2.50% Means for Renovations",
-    "metaDescription": "The Bank of Canada raised rates to 2.50% on Oct 28, 2026, its first hike since July 2023. What it means for Winnipeg renovation budgets and what to do now.",
-    "date": "2026-11-19",
-    "ogImage": "/images/blog/bank-of-canada-rate-hike-renovation/bank-of-canada-rate-hike-what-2-50-1200x630.1c559f16.jpg"
-  },
-  {
-    "slug": "winnipeg-rent-prices-falling-2026",
-    "title": "Winnipeg Rents Are Falling: Price Smarter, Upgrade Smarter",
-    "metaDescription": "In October 2026, Winnipeg's average one-bedroom asking rent fell to $1,319, a third monthly dip. Why updated units compete and why flooring comes first.",
-    "date": "2026-11-19",
-    "ogImage": "/images/blog/winnipeg-rent-prices-falling-2026/winnipeg-rents-are-falling-price-1200x630.1df60b5c.jpg"
   }
 ];

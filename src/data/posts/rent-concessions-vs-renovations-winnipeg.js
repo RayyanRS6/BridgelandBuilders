@@ -267,6 +267,34 @@ export default {
   ],
   "related": [
     {
+      "slug": "winnipeg-landlords-longer-tenancies",
+      "title": "Slower Sales, Longer Holds: Why Winnipeg Landlords Should Plan for Longer Tenancies",
+      "excerpt": "Slower resale markets can mean longer holds. Why Winnipeg landlords should renovate for the tenant they want to keep, not quick turns.",
+      "category": "Landlords & Property Managers",
+      "date": "2026-12-24",
+      "readMinutes": 7,
+      "image": {
+        "base": "/images/blog/winnipeg-landlords-longer-tenancies/slower-sales-longer-holds-why",
+        "widths": [
+          480,
+          880,
+          1320
+        ],
+        "webp": [
+          "83e054d4",
+          "c181ff00",
+          "1280a911"
+        ],
+        "avif": [
+          "43bc052f",
+          "2b8e6163",
+          "55b68bc4"
+        ],
+        "main": 1
+      },
+      "thumbnail": true
+    },
+    {
       "slug": "manitoba-rent-control-threshold-2000",
       "title": "Manitoba's $2,000 Rent Control Threshold: What Changes",
       "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
@@ -317,34 +345,6 @@ export default {
           "6ace35ea",
           "6c6e1c9b",
           "6a482139"
-        ],
-        "main": 1
-      },
-      "thumbnail": true
-    },
-    {
-      "slug": "manitoba-rent-increase-guideline-2027",
-      "title": "Manitoba Rent Increase Guideline 2027: A Landlord's Guide",
-      "excerpt": "Manitoba's 2027 rent guideline is 3% and the exemption rises to $2,000. Which renovations still pay now that capital pass-through was cut by 40%.",
-      "category": "Landlords & Property Managers",
-      "date": "2026-11-19",
-      "readMinutes": 8,
-      "image": {
-        "base": "/images/blog/manitoba-rent-increase-guideline-2027/manitoba-rent-increase-guideline",
-        "widths": [
-          480,
-          880,
-          1320
-        ],
-        "webp": [
-          "c1b743ab",
-          "00c30be1",
-          "3f007b2b"
-        ],
-        "avif": [
-          "381d3e94",
-          "74f6045e",
-          "df5bb90c"
         ],
         "main": 1
       },

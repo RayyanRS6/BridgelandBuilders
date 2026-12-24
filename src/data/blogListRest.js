@@ -7,6 +7,130 @@
 /** The published posts after BLOG_LIST, newest first, as cards. */
 export const BLOG_REST = [
   {
+    "slug": "commercial-mortgage-renewal-renovations-winnipeg",
+    "title": "Renovations Before a Commercial Mortgage Renewal or Sale",
+    "excerpt": "Lenders and buyers look closely at building condition. Which commercial building renovations in Winnipeg strengthen your position before a renewal or sale.",
+    "category": "Commercial",
+    "date": "2026-12-04",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/commercial-mortgage-renewal-renovations/renovations-before-a-commercial",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "eea485d3",
+        "9d331107",
+        "c6df1a2c"
+      ],
+      "avif": [
+        "ba98b92b",
+        "27799cf9",
+        "17c73a89"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ]
+  },
+  {
+    "slug": "commercial-property-appraisal-capital-projects",
+    "title": "Refinancing at Higher Rates: Capital Projects That Protect Commercial Property Value",
+    "excerpt": "Renewing a commercial mortgage soon? Failing windows, doors and masonry can lower your appraisal. Fix the visible risks first to protect property value.",
+    "category": "Commercial",
+    "date": "2026-12-04",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/commercial-property-appraisal-capital/refinancing-at-higher-rates-capital",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "0f0c714f",
+        "fe36a86a",
+        "4de52c47"
+      ],
+      "avif": [
+        "9d9e68b6",
+        "902a69ea",
+        "621ed5c9"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Commercial"
+    ]
+  },
+  {
+    "slug": "agent-scripts-homes-that-need-work-winnipeg",
+    "title": "7 Real Estate Agent Scripts for Homes That Need Work",
+    "excerpt": "Seven scripts Winnipeg real estate agents can use when buyers or sellers say a home needs too much work, plus how to get a written renovation quote.",
+    "category": "Hiring a Contractor",
+    "date": "2026-12-04",
+    "readMinutes": 4,
+    "image": {
+      "base": "/images/blog/agent-scripts-homes-that-need-work/7-real-estate-agent-scripts",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "23d79ad5",
+        "41f7011b",
+        "45825717"
+      ],
+      "avif": [
+        "9ddbcd12",
+        "307a8e15",
+        "a68c065b"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Hiring a Contractor"
+    ]
+  },
+  {
+    "slug": "efficiency-manitoba-commercial-rebates",
+    "title": "Efficiency Manitoba Commercial Rebates: 2027 Upgrade Guide",
+    "excerpt": "Which energy-efficient commercial renovations matter most in Manitoba, how Efficiency Manitoba incentives work and how to pair them with your project.",
+    "category": "Money & Rebates",
+    "date": "2026-11-26",
+    "readMinutes": 6,
+    "image": {
+      "base": "/images/blog/efficiency-manitoba-commercial-rebates/efficiency-manitoba-commercial",
+      "widths": [
+        480,
+        880,
+        1320
+      ],
+      "webp": [
+        "e945bac0",
+        "1d10ae70",
+        "a0b2a03d"
+      ],
+      "avif": [
+        "543c1373",
+        "b2998267",
+        "5926283d"
+      ],
+      "main": 1
+    },
+    "thumbnail": true,
+    "categories": [
+      "Money & Rebates"
+    ]
+  },
+  {
     "slug": "manitoba-rent-control-threshold-2000",
     "title": "Manitoba's $2,000 Rent Control Threshold: What Changes",
     "excerpt": "On January 1, 2027, Manitoba raises the rent-regulation exemption from $1,670 to $2,000. What it means for the rent you can set at turnover.",
